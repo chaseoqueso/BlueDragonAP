@@ -2,7 +2,9 @@ import json
 import sys
 import re
 
-sys.path.append('../..')
+if __name__ == "__main__":
+    sys.path.append('../..')
+
 from BaseClasses import Item, ItemClassification
 
 def generate_files():
@@ -33,34 +35,37 @@ def generate_files():
             if treasure["kind"] == "chest":
                 t_region_id = treasure["location"]
                 t_map_id = treasure["map"]
+                t_qty = treasure["qty"]
+
                 if "medals" in treasure and treasure["medals"]:
                     t_item_name = "Medals"
+                    # if we want medals to be a single AP item with a randomized amount when received
+                    # t_qty = 1
                 elif "gold" in treasure and treasure["gold"]:
                     t_item_name = "Gold"
                 else:
                     t_item_id = treasure["item"]
                     t_item = items["rows"][str(t_item_id)]
                     t_item_name = t_item["name"]
-                t_qty = treasure["qty"]
 
-                ap_item_name = f"{t_item_name}{f"x{t_qty}" if t_qty>1 else ""}"
+                ap_item_name = f"{t_item_name}{f" x{t_qty}" if t_qty>1 else ""}"
 
-                
-
-                t_region_name = "Missing Region"
-                if "warps" in locations["rows"][t_region_id]:
-                    for warp in locations["rows"][t_region_id]["warps"]:
-                        if warp["map"] == t_map_id and "name" in warp:
-                            t_region_name = warp["name"]
+                ap_region_name = "Missing Region"
+                if "rooms" in locations["rows"][t_region_id]:
+                    for room in locations["rows"][t_region_id]["rooms"]:
+                        if room["map"] == t_map_id and "name" in room:
+                            ap_region_name = f"{locations["rows"][t_region_id]["name"]} - {room["name"]}"
+                            break
                 else:
                     for map in locations["rows"][t_region_id]["maps"]:
                         if map["id"] == t_map_id:
-                            t_region_name = map["name"]
+                            ap_region_name = map["name"]
+                            break
 
-                if t_region_name not in region_list:
-                    region_list.append(t_region_name)
+                if ap_region_name not in region_list:
+                    region_list.append(ap_region_name)
 
-                location_name_to_id[f"\"{t_region_name}: {ap_item_name}\""] = item_counter
+                location_name_to_id[f"\"{ap_region_name} Chest Containing {ap_item_name}\""] = location_counter
                 location_counter += 1
 
                 if ap_item_name in item_name_to_id:
@@ -77,7 +82,7 @@ def generate_files():
             if "def create_all_regions" in line:
                 var_names = []
                 for region in region_list:
-                    var_name = "_".join([re.sub(r"[^a-zA-Z0-9]", "", s) for s in region.split(" ")]).lower()
+                    var_name = "_".join([re.sub(r"[^a-zA-Z0-9]", "", s) for s in region.split(" ") if s != "-"]).lower()
                     var_names.append(var_name)
                     regions_py.write(f"    {var_name} = Region(\"{region}\", world.player, world.multiworld)\n")
 
