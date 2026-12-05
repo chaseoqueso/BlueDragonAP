@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING
 
 from BaseClasses import ItemClassification, Location
 
-from . import example_items
+from . import items
 
 if TYPE_CHECKING:
     from .world import BlueDragonWorld
@@ -1103,7 +1103,1520 @@ def create_all_locations(world: BlueDragonWorld) -> None:
 
 
 def create_regular_locations(world: BlueDragonWorld) -> None:
-    pass
+    talta_village = world.get_region("Talta Village")
+    sheep_tribe_camp_wilderness = world.get_region("Sheep Tribe Camp - Wilderness")
+    lago_village = world.get_region("Lago Village")
+    sheep_tribe_camp_forest = world.get_region("Sheep Tribe Camp - Forest")
+    mechat_crash_site = world.get_region("Mechat Crash Site")
+    mural_town = world.get_region("Mural Town")
+    talta_village_camp = world.get_region("Talta Village Camp")
+    jibral_castle_town_bell_tower = world.get_region("Jibral Castle Town - Bell Tower")
+    jibral_castle_town = world.get_region("Jibral Castle Town")
+    jibral_castle_town_castle_gate = world.get_region("Jibral Castle Town - Castle Gate")
+    jibral_castle_basement_hallway = world.get_region("Jibral Castle - Basement Hallway")
+    jibral_castle_inner_courtyard = world.get_region("Jibral Castle - Inner Courtyard")
+    alumaru_village = world.get_region("Alumaru Village")
+    baroy_town = world.get_region("Baroy Town")
+    baroy_town_gate_room = world.get_region("Baroy Town - Gate Room")
+    baroy_town_temple_basement = world.get_region("Baroy Town - Temple Basement")
+    pachess_town = world.get_region("Pachess Town")
+    devour_village = world.get_region("Devour Village")
+    noluta_village = world.get_region("Noluta Village")
+    kelaso_village = world.get_region("Kelaso Village")
+    kelaso_village_underground = world.get_region("Kelaso Village - Underground")
+    mecha_robo_cube = world.get_region("Mecha Robo Cube")
+    sheep_tribe_camp_lal_mountains = world.get_region("Sheep Tribe Camp - Lal Mountains")
+    jibral_castle_1f_great_hall = world.get_region("Jibral Castle - 1F Great Hall")
+    lago_village_village_chiefs_house_basement = world.get_region("Lago Village - Village Chief's House - Basement")
+    lago_village_old_mans_house = world.get_region("Lago Village - Old Man's House")
+    lago_village_plantlovers_house_1f = world.get_region("Lago Village - Plant-Lover's House - 1F")
+    lago_village_town_hall = world.get_region("Lago Village - Town Hall")
+    lago_village_marumaros_house_1f = world.get_region("Lago Village - Marumaro's House - 1F")
+    talta_village_private_house = world.get_region("Talta Village - Private House")
+    talta_village_shus_house = world.get_region("Talta Village - Shu's House")
+    talta_village_jiros_house_1f = world.get_region("Talta Village - Jiro's House - 1F")
+    talta_village_jiros_house_2f = world.get_region("Talta Village - Jiro's House - 2F")
+    talta_village_klukes_house_1f = world.get_region("Talta Village - Kluke's House - 1F")
+    talta_village_item_shop = world.get_region("Talta Village - Item Shop")
+    jibral_castle_town_bell_tower_shady_room = world.get_region("Jibral Castle Town - Bell Tower - Shady Room")
+    jibral_castle_town_bell_tower_house_by_the_fountain = world.get_region("Jibral Castle Town - Bell Tower - House by the Fountain")
+    jibral_castle_town_bell_tower_bodyguards_office = world.get_region("Jibral Castle Town - Bell Tower - Bodyguard's Office")
+    jibral_castle_town_bell_tower_vase_workshop = world.get_region("Jibral Castle Town - Bell Tower - Vase Workshop")
+    jibral_castle_town_bell_tower_spell_and_accessory_shop = world.get_region("Jibral Castle Town - Bell Tower - Spell and Accessory Shop")
+    jibral_castle_town_bell_tower_inn_1f = world.get_region("Jibral Castle Town - Bell Tower - Inn - 1F")
+    jibral_castle_town_bell_tower_inn_2f = world.get_region("Jibral Castle Town - Bell Tower - Inn - 2F")
+    jibral_castle_town_bell_tower_item_shop = world.get_region("Jibral Castle Town - Bell Tower - Item Shop")
+    jibral_castle_town_bell_tower_cafe_jibral = world.get_region("Jibral Castle Town - Bell Tower - Cafe Jibral")
+    jibral_castle_1f_great_hall_kitchen = world.get_region("Jibral Castle - 1F Great Hall - Kitchen")
+    jibral_castle_1f_great_hall_guest_quarters = world.get_region("Jibral Castle - 1F Great Hall - Guest Quarters")
+    jibral_castle_1f_great_hall_blademasters_waiting_quarters = world.get_region("Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters")
+    jibral_castle_1f_great_hall_minister_of_states_hall = world.get_region("Jibral Castle - 1F Great Hall - Minister of State's Hall")
+    jibral_castle_1f_great_hall_senior_ministers_hall = world.get_region("Jibral Castle - 1F Great Hall - Senior Minister's Hall")
+    jibral_castle_1f_great_hall_zolas_quarters = world.get_region("Jibral Castle - 1F Great Hall - Zola's Quarters")
+    jibral_castle_1f_great_hall_kings_quarters = world.get_region("Jibral Castle - 1F Great Hall - King's Quarters")
+    jibral_castle_1f_great_hall_soldiers_waiting_quarters = world.get_region("Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters")
+    jibral_castle_1f_great_hall_eternal_engine_lab = world.get_region("Jibral Castle - 1F Great Hall - Eternal Engine Lab")
+    jibral_castle_1f_great_hall_lounge = world.get_region("Jibral Castle - 1F Great Hall - Lounge")
+    alumaru_village_surasuras_friends_house = world.get_region("Alumaru Village - Sura-Sura's Friend's House")
+    alumaru_village_scholars_house = world.get_region("Alumaru Village - Scholar's House")
+    alumaru_village_inn_2f = world.get_region("Alumaru Village - Inn - 2F")
+    baroy_town_waiting_room_1f = world.get_region("Baroy Town - Waiting Room - 1F")
+    baroy_town_waiting_room_2f = world.get_region("Baroy Town - Waiting Room - 2F")
+    baroy_town_house_near_temple = world.get_region("Baroy Town - House Near Temple")
+    baroy_town_house_by_general_store = world.get_region("Baroy Town - House by General Store")
+    baroy_town_rebuilding_garage = world.get_region("Baroy Town - Rebuilding Garage")
+    baroy_town_inn_2f = world.get_region("Baroy Town - Inn - 2F")
+    baroy_town_maintenance_room = world.get_region("Baroy Town - Maintenance Room")
+    baroy_town_control_room = world.get_region("Baroy Town - Control Room")
+    pachess_town_pacifists_house = world.get_region("Pachess Town - Pacifist's House")
+    pachess_town_mr_bederays_house = world.get_region("Pachess Town - Mr. Bederay's House")
+    pachess_town_large_familys_house = world.get_region("Pachess Town - Large Family's House")
+    pachess_town_inn = world.get_region("Pachess Town - Inn")
+    pachess_town_elders_house = world.get_region("Pachess Town - Elder's House")
+    devour_village_old_ladys_house_1f = world.get_region("Devour Village - Old Lady's House - 1F")
+    devour_village_old_ladys_house_2f = world.get_region("Devour Village - Old Lady's House - 2F")
+    devour_village_inn = world.get_region("Devour Village - Inn")
+    devour_village_private_house = world.get_region("Devour Village - Private House")
+    devour_village_private_house_village_outskirts = world.get_region("Devour Village - Private House - Village Outskirts")
+    noluta_village_old_mans_house = world.get_region("Noluta Village - Old Man's House")
+    noluta_village_frados_house = world.get_region("Noluta Village - Frado's House")
+    noluta_village_inn = world.get_region("Noluta Village - Inn")
+    kelaso_village_feenus_house = world.get_region("Kelaso Village - Feenu's House")
+    kelaso_village_inn = world.get_region("Kelaso Village - Inn")
+    kelaso_village_kelaso_lodge = world.get_region("Kelaso Village - Kelaso Lodge")
+    noluta_village_item_shop = world.get_region("Noluta Village - Item Shop")
+    noluta_village_spell_and_accessory_shop = world.get_region("Noluta Village - Spell and Accessory Shop")
+    pachess_town_big_familys_house = world.get_region("Pachess Town - Big Family's House")
+    talta_village_inn = world.get_region("Talta Village - Inn")
+    jibral_castle_town_inn_2f = world.get_region("Jibral Castle Town - Inn - 2F")
+    ancient_ruins_caverns = world.get_region("Ancient Ruins - Caverns")
+    flying_fortress = world.get_region("Flying Fortress")
+    lot_wilderness_east = world.get_region("Lot Wilderness - East")
+    lot_wilderness_west = world.get_region("Lot Wilderness - West")
+    drill_machine_1f = world.get_region("Drill Machine - 1F")
+    drill_machine_2f = world.get_region("Drill Machine - 2F")
+    ancient_hospital_ruins_1f = world.get_region("Ancient Hospital Ruins - 1F")
+    ancient_hospital_ruins_2f = world.get_region("Ancient Hospital Ruins - 2F")
+    head_doctors_room = world.get_region("Head Doctor's Room")
+    ancient_hospital_ruins_3f = world.get_region("Ancient Hospital Ruins - 3F")
+    ancient_hospital_ruins_hall = world.get_region("Ancient Hospital Ruins - Hall")
+    ancient_hospital_ruins_urn_room = world.get_region("Ancient Hospital Ruins - Urn Room")
+    ancient_hospital_ruins_entrance = world.get_region("Ancient Hospital Ruins - Entrance")
+    undersea_caverns = world.get_region("Undersea Caverns")
+    forest_of_the_dead = world.get_region("Forest of the Dead")
+    gul_mountains = world.get_region("Gul Mountains")
+    mural_valley_west = world.get_region("Mural Valley - West")
+    mural_valley_east = world.get_region("Mural Valley - East")
+    road_to_jibral = world.get_region("Road to Jibral")
+    flying_fortress_1f = world.get_region("Flying Fortress - 1F")
+    flying_fortress_2f = world.get_region("Flying Fortress - 2F")
+    laser_field = world.get_region("Laser Field")
+    underground_river = world.get_region("Underground River")
+    ancient_factory = world.get_region("Ancient Factory")
+    wire_highlands = world.get_region("Wire Highlands")
+    ancient_prison_moat = world.get_region("Ancient Prison - Moat")
+    pachess_town_underground = world.get_region("Pachess Town - Underground")
+    nenes_fortress_1f_hallway = world.get_region("Nene's Fortress - 1F Hallway")
+    nenes_fortress_2f_hallway = world.get_region("Nene's Fortress - 2F Hallway")
+    nenes_fortress_3f_hallway = world.get_region("Nene's Fortress - 3F Hallway")
+    nenes_fortress_4f_hallway = world.get_region("Nene's Fortress - 4F Hallway")
+    nenes_fortress_5f_hallway = world.get_region("Nene's Fortress - 5F Hallway")
+    devour_forest = world.get_region("Devour Forest")
+    ancient_ruins_forest = world.get_region("Ancient Ruins - Forest")
+    sea_cube_level_1 = world.get_region("Sea Cube - Level 1")
+    sea_cube_level_2 = world.get_region("Sea Cube - Level 2")
+    sea_cube_level_3 = world.get_region("Sea Cube - Level 3")
+    sea_cube_deepest_area = world.get_region("Sea Cube - Deepest Area")
+    sea_cube_hall = world.get_region("Sea Cube - Hall")
+    mecha_base_1f = world.get_region("Mecha Base - 1F")
+    mecha_base_2f = world.get_region("Mecha Base - 2F")
+    mecha_base_3f = world.get_region("Mecha Base - 3F")
+    mecha_base_4f = world.get_region("Mecha Base - 4F")
+    mecha_base_top_floor = world.get_region("Mecha Base - Top Floor")
+    upper_mecha_base_1f = world.get_region("Upper Mecha Base - 1F")
+    upper_mecha_base_2f = world.get_region("Upper Mecha Base - 2F")
+    upper_mecha_base_3f = world.get_region("Upper Mecha Base - 3F")
+    upper_mecha_base_4f = world.get_region("Upper Mecha Base - 4F")
+    upper_mecha_base_top_floor = world.get_region("Upper Mecha Base - Top Floor")
+    primitive_cube = world.get_region("Primitive Cube")
+    primitive_cube_level_1 = world.get_region("Primitive Cube - Level 1")
+    primitive_cube_level_2 = world.get_region("Primitive Cube - Level 2")
+    primitive_cube_cauldron_chamber = world.get_region("Primitive Cube - Cauldron Chamber")
+    aurora_ruins = world.get_region("Aurora Ruins")
+    exile_forest_caverns = world.get_region("Exile Forest - Caverns")
+    treasure_storehouse_1b = world.get_region("Treasure Storehouse - 1B")
+    treasure_storehouse_2b = world.get_region("Treasure Storehouse - 2B")
+    treasure_storehouse = world.get_region("Treasure Storehouse")
+    world_map = world.get_region("World Map")
+    talta_village.add_locations([
+        "Talta Village Chest #1",
+        "Talta Village Chest #2",
+        "Talta Village Chest #3",
+        "Talta Village Chest #4",
+        "Talta Village Chest #5",
+        "Talta Village Chest #6",
+        "Talta Village Chest #7",
+        "Talta Village Chest #8",
+        "Talta Village Chest #9",
+        "Talta Village Chest #10",
+        "Talta Village Chest #11",
+        "Talta Village Chest #12",
+        "Talta Village Chest #13",
+        "Talta Village Chest #14",
+        "Talta Village Chest #15",
+        "Talta Village Chest #16",
+        "Talta Village Chest #17",
+        "Talta Village Chest #18",
+        "Talta Village Chest #19",
+        "Talta Village Chest #20",
+        "Talta Village Chest #21",
+        "Talta Village Chest #22",
+        "Talta Village Chest #23",
+        "Talta Village Chest #24",
+        "Talta Village Chest #25",
+        "Talta Village Chest #26",
+        "Talta Village Chest #27",
+        "Talta Village Chest #28",
+        "Talta Village Chest #29",
+        "Talta Village Chest #30",
+        "Talta Village Chest #31",
+        "Talta Village Chest #32",
+        "Talta Village Chest #33",
+        "Talta Village Chest #34",
+        "Talta Village Chest #35",
+        "Talta Village Chest #36",
+        "Talta Village Chest #37",
+        "Talta Village Chest #38",
+        "Talta Village Chest #39",
+        "Talta Village Chest #40",
+        "Talta Village Chest #41",
+        "Talta Village Chest #42",
+        "Talta Village Chest #43",
+        "Talta Village Chest #44",
+        "Talta Village Chest #45",
+        "Talta Village Chest #46",
+        "Talta Village Chest #47",
+        "Talta Village Chest #48",
+        "Talta Village Chest #49",
+        "Talta Village Chest #50",
+        "Talta Village Chest #51",
+    ])
+    sheep_tribe_camp_wilderness.add_locations([
+        "Sheep Tribe Camp - Wilderness Chest #1",
+        "Sheep Tribe Camp - Wilderness Chest #2",
+        "Sheep Tribe Camp - Wilderness Chest #3",
+        "Sheep Tribe Camp - Wilderness Chest #4",
+        "Sheep Tribe Camp - Wilderness Chest #5",
+        "Sheep Tribe Camp - Wilderness Chest #6",
+    ])
+    lago_village.add_locations([
+        "Lago Village Chest #1",
+        "Lago Village Chest #2",
+        "Lago Village Chest #3",
+        "Lago Village Chest #4",
+        "Lago Village Chest #5",
+        "Lago Village Chest #6",
+        "Lago Village Chest #7",
+        "Lago Village Chest #8",
+        "Lago Village Chest #9",
+        "Lago Village Chest #10",
+        "Lago Village Chest #11",
+        "Lago Village Chest #12",
+        "Lago Village Chest #13",
+        "Lago Village Chest #14",
+        "Lago Village Chest #15",
+        "Lago Village Chest #16",
+        "Lago Village Chest #17",
+    ])
+    sheep_tribe_camp_forest.add_locations([
+        "Sheep Tribe Camp - Forest Chest #1",
+        "Sheep Tribe Camp - Forest Chest #2",
+        "Sheep Tribe Camp - Forest Chest #3",
+        "Sheep Tribe Camp - Forest Chest #4",
+    ])
+    mechat_crash_site.add_locations([
+        "Mechat Crash Site Chest #1",
+        "Mechat Crash Site Chest #2",
+        "Mechat Crash Site Chest #3",
+        "Mechat Crash Site Chest #4",
+        "Mechat Crash Site Chest #5",
+        "Mechat Crash Site Chest #6",
+    ])
+    mural_town.add_locations([
+        "Mural Town Chest #1",
+        "Mural Town Chest #2",
+        "Mural Town Chest #3",
+        "Mural Town Chest #4",
+        "Mural Town Chest #5",
+        "Mural Town Chest #6",
+        "Mural Town Chest #7",
+        "Mural Town Chest #8",
+        "Mural Town Chest #9",
+        "Mural Town Chest #10",
+    ])
+    talta_village_camp.add_locations([
+        "Talta Village Camp Chest #1",
+        "Talta Village Camp Chest #2",
+        "Talta Village Camp Chest #3",
+        "Talta Village Camp Chest #4",
+    ])
+    jibral_castle_town_bell_tower.add_locations([
+        "Jibral Castle Town - Bell Tower Chest #1",
+        "Jibral Castle Town - Bell Tower Chest #2",
+        "Jibral Castle Town - Bell Tower Chest #3",
+        "Jibral Castle Town - Bell Tower Chest #4",
+    ])
+    jibral_castle_town.add_locations([
+        "Jibral Castle Town Chest #1",
+        "Jibral Castle Town Chest #2",
+        "Jibral Castle Town Chest #3",
+        "Jibral Castle Town Chest #4",
+        "Jibral Castle Town Chest #5",
+        "Jibral Castle Town Chest #6",
+        "Jibral Castle Town Chest #7",
+        "Jibral Castle Town Chest #8",
+        "Jibral Castle Town Chest #9",
+        "Jibral Castle Town Chest #10",
+        "Jibral Castle Town Chest #11",
+        "Jibral Castle Town Chest #12",
+    ])
+    jibral_castle_town_castle_gate.add_locations([
+        "Jibral Castle Town - Castle Gate Chest #1",
+        "Jibral Castle Town - Castle Gate Chest #2",
+    ])
+    jibral_castle_basement_hallway.add_locations([
+        "Jibral Castle - Basement Hallway Chest #1",
+        "Jibral Castle - Basement Hallway Chest #2",
+        "Jibral Castle - Basement Hallway Chest #3",
+        "Jibral Castle - Basement Hallway Chest #4",
+    ])
+    jibral_castle_inner_courtyard.add_locations([
+        "Jibral Castle - Inner Courtyard Chest #1",
+        "Jibral Castle - Inner Courtyard Chest #2",
+    ])
+    alumaru_village.add_locations([
+        "Alumaru Village Chest #1",
+        "Alumaru Village Chest #2",
+        "Alumaru Village Chest #3",
+        "Alumaru Village Chest #4",
+        "Alumaru Village Chest #5",
+        "Alumaru Village Chest #6",
+        "Alumaru Village Chest #7",
+        "Alumaru Village Chest #8",
+    ])
+    baroy_town.add_locations([
+        "Baroy Town Chest #1",
+        "Baroy Town Chest #2",
+    ])
+    baroy_town_gate_room.add_locations([
+        "Baroy Town - Gate Room Chest #1",
+    ])
+    baroy_town_temple_basement.add_locations([
+        "Baroy Town - Temple Basement Chest #1",
+        "Baroy Town - Temple Basement Chest #2",
+    ])
+    pachess_town.add_locations([
+        "Pachess Town Chest #1",
+        "Pachess Town Chest #2",
+        "Pachess Town Chest #3",
+        "Pachess Town Chest #4",
+        "Pachess Town Chest #5",
+        "Pachess Town Chest #6",
+        "Pachess Town Chest #7",
+        "Pachess Town Chest #8",
+        "Pachess Town Chest #9",
+        "Pachess Town Chest #10",
+        "Pachess Town Chest #11",
+        "Pachess Town Chest #12",
+        "Pachess Town Chest #13",
+        "Pachess Town Chest #14",
+        "Pachess Town Chest #15",
+        "Pachess Town Chest #16",
+        "Pachess Town Chest #17",
+        "Pachess Town Chest #18",
+        "Pachess Town Chest #19",
+        "Pachess Town Chest #20",
+    ])
+    devour_village.add_locations([
+        "Devour Village Chest #1",
+        "Devour Village Chest #2",
+        "Devour Village Chest #3",
+        "Devour Village Chest #4",
+        "Devour Village Chest #5",
+        "Devour Village Chest #6",
+        "Devour Village Chest #7",
+        "Devour Village Chest #8",
+        "Devour Village Chest #9",
+        "Devour Village Chest #10",
+        "Devour Village Chest #11",
+        "Devour Village Chest #12",
+        "Devour Village Chest #13",
+        "Devour Village Chest #14",
+        "Devour Village Chest #15",
+        "Devour Village Chest #16",
+    ])
+    noluta_village.add_locations([
+        "Noluta Village Chest #1",
+        "Noluta Village Chest #2",
+        "Noluta Village Chest #3",
+        "Noluta Village Chest #4",
+        "Noluta Village Chest #5",
+        "Noluta Village Chest #6",
+        "Noluta Village Chest #7",
+        "Noluta Village Chest #8",
+        "Noluta Village Chest #9",
+        "Noluta Village Chest #10",
+        "Noluta Village Chest #11",
+        "Noluta Village Chest #12",
+        "Noluta Village Chest #13",
+        "Noluta Village Chest #14",
+    ])
+    kelaso_village.add_locations([
+        "Kelaso Village Chest #1",
+        "Kelaso Village Chest #2",
+    ])
+    kelaso_village_underground.add_locations([
+        "Kelaso Village - Underground Chest #1",
+        "Kelaso Village - Underground Chest #2",
+        "Kelaso Village - Underground Chest #3",
+    ])
+    mecha_robo_cube.add_locations([
+        "Mecha Robo Cube Chest #1",
+        "Mecha Robo Cube Chest #2",
+        "Mecha Robo Cube Chest #3",
+        "Mecha Robo Cube Chest #4",
+        "Mecha Robo Cube Chest #5",
+        "Mecha Robo Cube Chest #6",
+        "Mecha Robo Cube Chest #7",
+        "Mecha Robo Cube Chest #8",
+        "Mecha Robo Cube Chest #9",
+        "Mecha Robo Cube Chest #10",
+    ])
+    sheep_tribe_camp_lal_mountains.add_locations([
+        "Sheep Tribe Camp - Lal Mountains Chest #1",
+        "Sheep Tribe Camp - Lal Mountains Chest #2",
+        "Sheep Tribe Camp - Lal Mountains Chest #3",
+        "Sheep Tribe Camp - Lal Mountains Chest #4",
+        "Sheep Tribe Camp - Lal Mountains Chest #5",
+        "Sheep Tribe Camp - Lal Mountains Chest #6",
+        "Sheep Tribe Camp - Lal Mountains Chest #7",
+        "Sheep Tribe Camp - Lal Mountains Chest #8",
+        "Sheep Tribe Camp - Lal Mountains Chest #9",
+        "Sheep Tribe Camp - Lal Mountains Chest #10",
+        "Sheep Tribe Camp - Lal Mountains Chest #11",
+        "Sheep Tribe Camp - Lal Mountains Chest #12",
+        "Sheep Tribe Camp - Lal Mountains Chest #13",
+        "Sheep Tribe Camp - Lal Mountains Chest #14",
+        "Sheep Tribe Camp - Lal Mountains Chest #15",
+    ])
+    jibral_castle_1f_great_hall.add_locations([
+        "Jibral Castle - 1F Great Hall Chest #1",
+        "Jibral Castle - 1F Great Hall Chest #2",
+        "Jibral Castle - 1F Great Hall Chest #3",
+        "Jibral Castle - 1F Great Hall Chest #4",
+    ])
+    lago_village_village_chiefs_house_basement.add_locations([
+        "Lago Village - Village Chief's House - Basement Chest #1",
+    ])
+    lago_village_old_mans_house.add_locations([
+        "Lago Village - Old Man's House Chest #1",
+    ])
+    lago_village_plantlovers_house_1f.add_locations([
+        "Lago Village - Plant-Lover's House - 1F Chest #1",
+        "Lago Village - Plant-Lover's House - 1F Chest #2",
+        "Lago Village - Plant-Lover's House - 1F Chest #3",
+        "Lago Village - Plant-Lover's House - 1F Chest #4",
+    ])
+    lago_village_town_hall.add_locations([
+        "Lago Village - Town Hall Chest #1",
+        "Lago Village - Town Hall Chest #2",
+        "Lago Village - Town Hall Chest #3",
+        "Lago Village - Town Hall Chest #4",
+        "Lago Village - Town Hall Chest #5",
+        "Lago Village - Town Hall Chest #6",
+        "Lago Village - Town Hall Chest #7",
+        "Lago Village - Town Hall Chest #8",
+        "Lago Village - Town Hall Chest #9",
+        "Lago Village - Town Hall Chest #10",
+    ])
+    lago_village_marumaros_house_1f.add_locations([
+        "Lago Village - Marumaro's House - 1F Chest #1",
+        "Lago Village - Marumaro's House - 1F Chest #2",
+        "Lago Village - Marumaro's House - 1F Chest #3",
+        "Lago Village - Marumaro's House - 1F Chest #4",
+    ])
+    talta_village_private_house.add_locations([
+        "Talta Village - Private House Chest #1",
+        "Talta Village - Private House Chest #2",
+    ])
+    talta_village_shus_house.add_locations([
+        "Talta Village - Shu's House Chest #1",
+        "Talta Village - Shu's House Chest #2",
+        "Talta Village - Shu's House Chest #3",
+        "Talta Village - Shu's House Chest #4",
+    ])
+    talta_village_jiros_house_1f.add_locations([
+        "Talta Village - Jiro's House - 1F Chest #1",
+        "Talta Village - Jiro's House - 1F Chest #2",
+        "Talta Village - Jiro's House - 1F Chest #3",
+        "Talta Village - Jiro's House - 1F Chest #4",
+    ])
+    talta_village_jiros_house_2f.add_locations([
+        "Talta Village - Jiro's House - 2F Chest #1",
+        "Talta Village - Jiro's House - 2F Chest #2",
+    ])
+    talta_village_klukes_house_1f.add_locations([
+        "Talta Village - Kluke's House - 1F Chest #1",
+        "Talta Village - Kluke's House - 1F Chest #2",
+    ])
+    talta_village_item_shop.add_locations([
+        "Talta Village - Item Shop Chest #1",
+        "Talta Village - Item Shop Chest #2",
+        "Talta Village - Item Shop Chest #3",
+        "Talta Village - Item Shop Chest #4",
+        "Talta Village - Item Shop Chest #5",
+    ])
+    jibral_castle_town_bell_tower_shady_room.add_locations([
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #1",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #2",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #3",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #4",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #5",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #6",
+        "Jibral Castle Town - Bell Tower - Shady Room Chest #7",
+    ])
+    jibral_castle_town_bell_tower_house_by_the_fountain.add_locations([
+        "Jibral Castle Town - Bell Tower - House by the Fountain Chest #1",
+        "Jibral Castle Town - Bell Tower - House by the Fountain Chest #2",
+        "Jibral Castle Town - Bell Tower - House by the Fountain Chest #3",
+        "Jibral Castle Town - Bell Tower - House by the Fountain Chest #4",
+        "Jibral Castle Town - Bell Tower - House by the Fountain Chest #5",
+    ])
+    jibral_castle_town_bell_tower_bodyguards_office.add_locations([
+        "Jibral Castle Town - Bell Tower - Bodyguard's Office Chest #1",
+        "Jibral Castle Town - Bell Tower - Bodyguard's Office Chest #2",
+        "Jibral Castle Town - Bell Tower - Bodyguard's Office Chest #3",
+        "Jibral Castle Town - Bell Tower - Bodyguard's Office Chest #4",
+    ])
+    jibral_castle_town_bell_tower_vase_workshop.add_locations([
+        "Jibral Castle Town - Bell Tower - Vase Workshop Chest #1",
+    ])
+    jibral_castle_town_bell_tower_spell_and_accessory_shop.add_locations([
+        "Jibral Castle Town - Bell Tower - Spell and Accessory Shop Chest #1",
+        "Jibral Castle Town - Bell Tower - Spell and Accessory Shop Chest #2",
+        "Jibral Castle Town - Bell Tower - Spell and Accessory Shop Chest #3",
+        "Jibral Castle Town - Bell Tower - Spell and Accessory Shop Chest #4",
+    ])
+    jibral_castle_town_bell_tower_inn_1f.add_locations([
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #1",
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #2",
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #3",
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #4",
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #5",
+        "Jibral Castle Town - Bell Tower - Inn - 1F Chest #6",
+    ])
+    jibral_castle_town_bell_tower_inn_2f.add_locations([
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #1",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #2",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #3",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #4",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #5",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #6",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #7",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #8",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #9",
+        "Jibral Castle Town - Bell Tower - Inn - 2F Chest #10",
+    ])
+    jibral_castle_town_bell_tower_item_shop.add_locations([
+        "Jibral Castle Town - Bell Tower - Item Shop Chest #1",
+        "Jibral Castle Town - Bell Tower - Item Shop Chest #2",
+    ])
+    jibral_castle_town_bell_tower_cafe_jibral.add_locations([
+        "Jibral Castle Town - Bell Tower - Cafe Jibral Chest #1",
+        "Jibral Castle Town - Bell Tower - Cafe Jibral Chest #2",
+        "Jibral Castle Town - Bell Tower - Cafe Jibral Chest #3",
+        "Jibral Castle Town - Bell Tower - Cafe Jibral Chest #4",
+        "Jibral Castle Town - Bell Tower - Cafe Jibral Chest #5",
+    ])
+    jibral_castle_1f_great_hall_kitchen.add_locations([
+        "Jibral Castle - 1F Great Hall - Kitchen Chest #1",
+    ])
+    jibral_castle_1f_great_hall_guest_quarters.add_locations([
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #1",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #2",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #3",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #4",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #5",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #6",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #7",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #8",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #9",
+        "Jibral Castle - 1F Great Hall - Guest Quarters Chest #10",
+    ])
+    jibral_castle_1f_great_hall_blademasters_waiting_quarters.add_locations([
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #1",
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #2",
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #3",
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #4",
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #5",
+        "Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters Chest #6",
+    ])
+    jibral_castle_1f_great_hall_minister_of_states_hall.add_locations([
+        "Jibral Castle - 1F Great Hall - Minister of State's Hall Chest #1",
+        "Jibral Castle - 1F Great Hall - Minister of State's Hall Chest #2",
+    ])
+    jibral_castle_1f_great_hall_senior_ministers_hall.add_locations([
+        "Jibral Castle - 1F Great Hall - Senior Minister's Hall Chest #1",
+        "Jibral Castle - 1F Great Hall - Senior Minister's Hall Chest #2",
+        "Jibral Castle - 1F Great Hall - Senior Minister's Hall Chest #3",
+        "Jibral Castle - 1F Great Hall - Senior Minister's Hall Chest #4",
+        "Jibral Castle - 1F Great Hall - Senior Minister's Hall Chest #5",
+    ])
+    jibral_castle_1f_great_hall_zolas_quarters.add_locations([
+        "Jibral Castle - 1F Great Hall - Zola's Quarters Chest #1",
+        "Jibral Castle - 1F Great Hall - Zola's Quarters Chest #2",
+        "Jibral Castle - 1F Great Hall - Zola's Quarters Chest #3",
+        "Jibral Castle - 1F Great Hall - Zola's Quarters Chest #4",
+    ])
+    jibral_castle_1f_great_hall_kings_quarters.add_locations([
+        "Jibral Castle - 1F Great Hall - King's Quarters Chest #1",
+        "Jibral Castle - 1F Great Hall - King's Quarters Chest #2",
+    ])
+    jibral_castle_1f_great_hall_soldiers_waiting_quarters.add_locations([
+        "Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters Chest #1",
+        "Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters Chest #2",
+        "Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters Chest #3",
+        "Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters Chest #4",
+        "Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters Chest #5",
+    ])
+    jibral_castle_1f_great_hall_eternal_engine_lab.add_locations([
+        "Jibral Castle - 1F Great Hall - Eternal Engine Lab Chest #1",
+    ])
+    jibral_castle_1f_great_hall_lounge.add_locations([
+        "Jibral Castle - 1F Great Hall - Lounge Chest #1",
+    ])
+    alumaru_village_surasuras_friends_house.add_locations([
+        "Alumaru Village - Sura-Sura's Friend's House Chest #1",
+        "Alumaru Village - Sura-Sura's Friend's House Chest #2",
+        "Alumaru Village - Sura-Sura's Friend's House Chest #3",
+        "Alumaru Village - Sura-Sura's Friend's House Chest #4",
+    ])
+    alumaru_village_scholars_house.add_locations([
+        "Alumaru Village - Scholar's House Chest #1",
+    ])
+    alumaru_village_inn_2f.add_locations([
+        "Alumaru Village - Inn - 2F Chest #1",
+        "Alumaru Village - Inn - 2F Chest #2",
+        "Alumaru Village - Inn - 2F Chest #3",
+    ])
+    baroy_town_waiting_room_1f.add_locations([
+        "Baroy Town - Waiting Room - 1F Chest #1",
+        "Baroy Town - Waiting Room - 1F Chest #2",
+        "Baroy Town - Waiting Room - 1F Chest #3",
+    ])
+    baroy_town_waiting_room_2f.add_locations([
+        "Baroy Town - Waiting Room - 2F Chest #1",
+    ])
+    baroy_town_house_near_temple.add_locations([
+        "Baroy Town - House Near Temple Chest #1",
+        "Baroy Town - House Near Temple Chest #2",
+        "Baroy Town - House Near Temple Chest #3",
+    ])
+    baroy_town_house_by_general_store.add_locations([
+        "Baroy Town - House by General Store Chest #1",
+        "Baroy Town - House by General Store Chest #2",
+        "Baroy Town - House by General Store Chest #3",
+    ])
+    baroy_town_rebuilding_garage.add_locations([
+        "Baroy Town - Rebuilding Garage Chest #1",
+        "Baroy Town - Rebuilding Garage Chest #2",
+        "Baroy Town - Rebuilding Garage Chest #3",
+        "Baroy Town - Rebuilding Garage Chest #4",
+    ])
+    baroy_town_inn_2f.add_locations([
+        "Baroy Town - Inn - 2F Chest #1",
+        "Baroy Town - Inn - 2F Chest #2",
+        "Baroy Town - Inn - 2F Chest #3",
+        "Baroy Town - Inn - 2F Chest #4",
+    ])
+    baroy_town_maintenance_room.add_locations([
+        "Baroy Town - Maintenance Room Chest #1",
+    ])
+    baroy_town_control_room.add_locations([
+        "Baroy Town - Control Room Chest #1",
+    ])
+    pachess_town_pacifists_house.add_locations([
+        "Pachess Town - Pacifist's House Chest #1",
+        "Pachess Town - Pacifist's House Chest #2",
+    ])
+    pachess_town_mr_bederays_house.add_locations([
+        "Pachess Town - Mr. Bederay's House Chest #1",
+        "Pachess Town - Mr. Bederay's House Chest #2",
+    ])
+    pachess_town_large_familys_house.add_locations([
+        "Pachess Town - Large Family's House Chest #1",
+        "Pachess Town - Large Family's House Chest #2",
+    ])
+    pachess_town_inn.add_locations([
+        "Pachess Town - Inn Chest #1",
+        "Pachess Town - Inn Chest #2",
+        "Pachess Town - Inn Chest #3",
+        "Pachess Town - Inn Chest #4",
+        "Pachess Town - Inn Chest #5",
+        "Pachess Town - Inn Chest #6",
+        "Pachess Town - Inn Chest #7",
+        "Pachess Town - Inn Chest #8",
+        "Pachess Town - Inn Chest #9",
+        "Pachess Town - Inn Chest #10",
+        "Pachess Town - Inn Chest #11",
+        "Pachess Town - Inn Chest #12",
+    ])
+    pachess_town_elders_house.add_locations([
+        "Pachess Town - Elder's House Chest #1",
+        "Pachess Town - Elder's House Chest #2",
+        "Pachess Town - Elder's House Chest #3",
+        "Pachess Town - Elder's House Chest #4",
+        "Pachess Town - Elder's House Chest #5",
+        "Pachess Town - Elder's House Chest #6",
+    ])
+    devour_village_old_ladys_house_1f.add_locations([
+        "Devour Village - Old Lady's House - 1F Chest #1",
+        "Devour Village - Old Lady's House - 1F Chest #2",
+    ])
+    devour_village_old_ladys_house_2f.add_locations([
+        "Devour Village - Old Lady's House - 2F Chest #1",
+        "Devour Village - Old Lady's House - 2F Chest #2",
+    ])
+    devour_village_inn.add_locations([
+        "Devour Village - Inn Chest #1",
+        "Devour Village - Inn Chest #2",
+        "Devour Village - Inn Chest #3",
+        "Devour Village - Inn Chest #4",
+    ])
+    devour_village_private_house.add_locations([
+        "Devour Village - Private House Chest #1",
+        "Devour Village - Private House Chest #2",
+        "Devour Village - Private House Chest #3",
+        "Devour Village - Private House Chest #4",
+    ])
+    devour_village_private_house_village_outskirts.add_locations([
+        "Devour Village - Private House - Village Outskirts Chest #1",
+        "Devour Village - Private House - Village Outskirts Chest #2",
+        "Devour Village - Private House - Village Outskirts Chest #3",
+        "Devour Village - Private House - Village Outskirts Chest #4",
+    ])
+    noluta_village_old_mans_house.add_locations([
+        "Noluta Village - Old Man's House Chest #1",
+        "Noluta Village - Old Man's House Chest #2",
+        "Noluta Village - Old Man's House Chest #3",
+        "Noluta Village - Old Man's House Chest #4",
+        "Noluta Village - Old Man's House Chest #5",
+        "Noluta Village - Old Man's House Chest #6",
+        "Noluta Village - Old Man's House Chest #7",
+        "Noluta Village - Old Man's House Chest #8",
+    ])
+    noluta_village_frados_house.add_locations([
+        "Noluta Village - Frado's House Chest #1",
+        "Noluta Village - Frado's House Chest #2",
+    ])
+    noluta_village_inn.add_locations([
+        "Noluta Village - Inn Chest #1",
+        "Noluta Village - Inn Chest #2",
+    ])
+    kelaso_village_feenus_house.add_locations([
+        "Kelaso Village - Feenu's House Chest #1",
+        "Kelaso Village - Feenu's House Chest #2",
+    ])
+    kelaso_village_inn.add_locations([
+        "Kelaso Village - Inn Chest #1",
+        "Kelaso Village - Inn Chest #2",
+        "Kelaso Village - Inn Chest #3",
+        "Kelaso Village - Inn Chest #4",
+        "Kelaso Village - Inn Chest #5",
+    ])
+    kelaso_village_kelaso_lodge.add_locations([
+        "Kelaso Village - Kelaso Lodge Chest #1",
+    ])
+    noluta_village_item_shop.add_locations([
+        "Noluta Village - Item Shop Chest #1",
+        "Noluta Village - Item Shop Chest #2",
+    ])
+    noluta_village_spell_and_accessory_shop.add_locations([
+        "Noluta Village - Spell and Accessory Shop Chest #1",
+        "Noluta Village - Spell and Accessory Shop Chest #2",
+    ])
+    pachess_town_big_familys_house.add_locations([
+        "Pachess Town - Big Family's House Chest #1",
+        "Pachess Town - Big Family's House Chest #2",
+    ])
+    talta_village_inn.add_locations([
+        "Talta Village - Inn Chest #1",
+        "Talta Village - Inn Chest #2",
+        "Talta Village - Inn Chest #3",
+        "Talta Village - Inn Chest #4",
+        "Talta Village - Inn Chest #5",
+    ])
+    jibral_castle_town_inn_2f.add_locations([
+        "Jibral Castle Town - Inn - 2F Chest #1",
+        "Jibral Castle Town - Inn - 2F Chest #2",
+        "Jibral Castle Town - Inn - 2F Chest #3",
+        "Jibral Castle Town - Inn - 2F Chest #4",
+        "Jibral Castle Town - Inn - 2F Chest #5",
+    ])
+    ancient_ruins_caverns.add_locations([
+        "Ancient Ruins - Caverns Chest #1",
+        "Ancient Ruins - Caverns Chest #2",
+        "Ancient Ruins - Caverns Chest #3",
+        "Ancient Ruins - Caverns Chest #4",
+        "Ancient Ruins - Caverns Chest #5",
+        "Ancient Ruins - Caverns Chest #6",
+        "Ancient Ruins - Caverns Chest #7",
+        "Ancient Ruins - Caverns Chest #8",
+        "Ancient Ruins - Caverns Chest #9",
+        "Ancient Ruins - Caverns Chest #10",
+        "Ancient Ruins - Caverns Chest #11",
+        "Ancient Ruins - Caverns Chest #12",
+        "Ancient Ruins - Caverns Chest #13",
+        "Ancient Ruins - Caverns Chest #14",
+        "Ancient Ruins - Caverns Chest #15",
+        "Ancient Ruins - Caverns Chest #16",
+        "Ancient Ruins - Caverns Chest #17",
+        "Ancient Ruins - Caverns Chest #18",
+        "Ancient Ruins - Caverns Chest #19",
+    ])
+    flying_fortress.add_locations([
+        "Flying Fortress Chest #1",
+        "Flying Fortress Chest #2",
+        "Flying Fortress Chest #3",
+        "Flying Fortress Chest #4",
+        "Flying Fortress Chest #5",
+    ])
+    lot_wilderness_east.add_locations([
+        "Lot Wilderness - East Chest #1",
+        "Lot Wilderness - East Chest #2",
+        "Lot Wilderness - East Chest #3",
+        "Lot Wilderness - East Chest #4",
+        "Lot Wilderness - East Chest #5",
+        "Lot Wilderness - East Chest #6",
+        "Lot Wilderness - East Chest #7",
+        "Lot Wilderness - East Chest #8",
+        "Lot Wilderness - East Chest #9",
+        "Lot Wilderness - East Chest #10",
+        "Lot Wilderness - East Chest #11",
+        "Lot Wilderness - East Chest #12",
+        "Lot Wilderness - East Chest #13",
+        "Lot Wilderness - East Chest #14",
+        "Lot Wilderness - East Chest #15",
+    ])
+    lot_wilderness_west.add_locations([
+        "Lot Wilderness - West Chest #1",
+        "Lot Wilderness - West Chest #2",
+        "Lot Wilderness - West Chest #3",
+        "Lot Wilderness - West Chest #4",
+        "Lot Wilderness - West Chest #5",
+        "Lot Wilderness - West Chest #6",
+        "Lot Wilderness - West Chest #7",
+        "Lot Wilderness - West Chest #8",
+        "Lot Wilderness - West Chest #9",
+        "Lot Wilderness - West Chest #10",
+    ])
+    drill_machine_1f.add_locations([
+        "Drill Machine - 1F Chest #1",
+        "Drill Machine - 1F Chest #2",
+        "Drill Machine - 1F Chest #3",
+        "Drill Machine - 1F Chest #4",
+        "Drill Machine - 1F Chest #5",
+    ])
+    drill_machine_2f.add_locations([
+        "Drill Machine - 2F Chest #1",
+        "Drill Machine - 2F Chest #2",
+        "Drill Machine - 2F Chest #3",
+        "Drill Machine - 2F Chest #4",
+        "Drill Machine - 2F Chest #5",
+        "Drill Machine - 2F Chest #6",
+    ])
+    ancient_hospital_ruins_1f.add_locations([
+        "Ancient Hospital Ruins - 1F Chest #1",
+        "Ancient Hospital Ruins - 1F Chest #2",
+        "Ancient Hospital Ruins - 1F Chest #3",
+        "Ancient Hospital Ruins - 1F Chest #4",
+        "Ancient Hospital Ruins - 1F Chest #5",
+        "Ancient Hospital Ruins - 1F Chest #6",
+        "Ancient Hospital Ruins - 1F Chest #7",
+        "Ancient Hospital Ruins - 1F Chest #8",
+        "Ancient Hospital Ruins - 1F Chest #9",
+    ])
+    ancient_hospital_ruins_2f.add_locations([
+        "Ancient Hospital Ruins - 2F Chest #1",
+        "Ancient Hospital Ruins - 2F Chest #2",
+        "Ancient Hospital Ruins - 2F Chest #3",
+        "Ancient Hospital Ruins - 2F Chest #4",
+        "Ancient Hospital Ruins - 2F Chest #5",
+        "Ancient Hospital Ruins - 2F Chest #6",
+        "Ancient Hospital Ruins - 2F Chest #7",
+        "Ancient Hospital Ruins - 2F Chest #8",
+        "Ancient Hospital Ruins - 2F Chest #9",
+        "Ancient Hospital Ruins - 2F Chest #10",
+        "Ancient Hospital Ruins - 2F Chest #11",
+    ])
+    head_doctors_room.add_locations([
+        "Head Doctor's Room Chest #1",
+        "Head Doctor's Room Chest #2",
+        "Head Doctor's Room Chest #3",
+        "Head Doctor's Room Chest #4",
+        "Head Doctor's Room Chest #5",
+        "Head Doctor's Room Chest #6",
+    ])
+    ancient_hospital_ruins_3f.add_locations([
+        "Ancient Hospital Ruins - 3F Chest #1",
+        "Ancient Hospital Ruins - 3F Chest #2",
+        "Ancient Hospital Ruins - 3F Chest #3",
+        "Ancient Hospital Ruins - 3F Chest #4",
+        "Ancient Hospital Ruins - 3F Chest #5",
+        "Ancient Hospital Ruins - 3F Chest #6",
+        "Ancient Hospital Ruins - 3F Chest #7",
+        "Ancient Hospital Ruins - 3F Chest #8",
+        "Ancient Hospital Ruins - 3F Chest #9",
+        "Ancient Hospital Ruins - 3F Chest #10",
+        "Ancient Hospital Ruins - 3F Chest #11",
+    ])
+    ancient_hospital_ruins_hall.add_locations([
+        "Ancient Hospital Ruins - Hall Chest #1",
+        "Ancient Hospital Ruins - Hall Chest #2",
+        "Ancient Hospital Ruins - Hall Chest #3",
+    ])
+    ancient_hospital_ruins_urn_room.add_locations([
+        "Ancient Hospital Ruins - Urn Room Chest #1",
+        "Ancient Hospital Ruins - Urn Room Chest #2",
+        "Ancient Hospital Ruins - Urn Room Chest #3",
+    ])
+    ancient_hospital_ruins_entrance.add_locations([
+        "Ancient Hospital Ruins - Entrance Chest #1",
+        "Ancient Hospital Ruins - Entrance Chest #2",
+    ])
+    undersea_caverns.add_locations([
+        "Undersea Caverns Chest #1",
+        "Undersea Caverns Chest #2",
+        "Undersea Caverns Chest #3",
+        "Undersea Caverns Chest #4",
+        "Undersea Caverns Chest #5",
+        "Undersea Caverns Chest #6",
+        "Undersea Caverns Chest #7",
+        "Undersea Caverns Chest #8",
+        "Undersea Caverns Chest #9",
+        "Undersea Caverns Chest #10",
+        "Undersea Caverns Chest #11",
+        "Undersea Caverns Chest #12",
+    ])
+    forest_of_the_dead.add_locations([
+        "Forest of the Dead Chest #1",
+        "Forest of the Dead Chest #2",
+        "Forest of the Dead Chest #3",
+        "Forest of the Dead Chest #4",
+        "Forest of the Dead Chest #5",
+        "Forest of the Dead Chest #6",
+        "Forest of the Dead Chest #7",
+        "Forest of the Dead Chest #8",
+        "Forest of the Dead Chest #9",
+        "Forest of the Dead Chest #10",
+        "Forest of the Dead Chest #11",
+        "Forest of the Dead Chest #12",
+        "Forest of the Dead Chest #13",
+        "Forest of the Dead Chest #14",
+        "Forest of the Dead Chest #15",
+        "Forest of the Dead Chest #16",
+        "Forest of the Dead Chest #17",
+        "Forest of the Dead Chest #18",
+        "Forest of the Dead Chest #19",
+        "Forest of the Dead Chest #20",
+        "Forest of the Dead Chest #21",
+        "Forest of the Dead Chest #22",
+        "Forest of the Dead Chest #23",
+        "Forest of the Dead Chest #24",
+        "Forest of the Dead Chest #25",
+        "Forest of the Dead Chest #26",
+        "Forest of the Dead Chest #27",
+        "Forest of the Dead Chest #28",
+        "Forest of the Dead Chest #29",
+        "Forest of the Dead Chest #30",
+        "Forest of the Dead Chest #31",
+    ])
+    gul_mountains.add_locations([
+        "Gul Mountains Chest #1",
+        "Gul Mountains Chest #2",
+        "Gul Mountains Chest #3",
+        "Gul Mountains Chest #4",
+        "Gul Mountains Chest #5",
+        "Gul Mountains Chest #6",
+        "Gul Mountains Chest #7",
+        "Gul Mountains Chest #8",
+        "Gul Mountains Chest #9",
+        "Gul Mountains Chest #10",
+        "Gul Mountains Chest #11",
+        "Gul Mountains Chest #12",
+        "Gul Mountains Chest #13",
+        "Gul Mountains Chest #14",
+        "Gul Mountains Chest #15",
+        "Gul Mountains Chest #16",
+        "Gul Mountains Chest #17",
+        "Gul Mountains Chest #18",
+        "Gul Mountains Chest #19",
+        "Gul Mountains Chest #20",
+        "Gul Mountains Chest #21",
+        "Gul Mountains Chest #22",
+        "Gul Mountains Chest #23",
+        "Gul Mountains Chest #24",
+        "Gul Mountains Chest #25",
+    ])
+    mural_valley_west.add_locations([
+        "Mural Valley - West Chest #1",
+        "Mural Valley - West Chest #2",
+        "Mural Valley - West Chest #3",
+        "Mural Valley - West Chest #4",
+        "Mural Valley - West Chest #5",
+        "Mural Valley - West Chest #6",
+        "Mural Valley - West Chest #7",
+        "Mural Valley - West Chest #8",
+        "Mural Valley - West Chest #9",
+        "Mural Valley - West Chest #10",
+        "Mural Valley - West Chest #11",
+        "Mural Valley - West Chest #12",
+        "Mural Valley - West Chest #13",
+        "Mural Valley - West Chest #14",
+        "Mural Valley - West Chest #15",
+        "Mural Valley - West Chest #16",
+        "Mural Valley - West Chest #17",
+        "Mural Valley - West Chest #18",
+        "Mural Valley - West Chest #19",
+        "Mural Valley - West Chest #20",
+        "Mural Valley - West Chest #21",
+        "Mural Valley - West Chest #22",
+        "Mural Valley - West Chest #23",
+        "Mural Valley - West Chest #24",
+        "Mural Valley - West Chest #25",
+    ])
+    mural_valley_east.add_locations([
+        "Mural Valley - East Chest #1",
+        "Mural Valley - East Chest #2",
+        "Mural Valley - East Chest #3",
+        "Mural Valley - East Chest #4",
+        "Mural Valley - East Chest #5",
+        "Mural Valley - East Chest #6",
+        "Mural Valley - East Chest #7",
+        "Mural Valley - East Chest #8",
+        "Mural Valley - East Chest #9",
+        "Mural Valley - East Chest #10",
+        "Mural Valley - East Chest #11",
+        "Mural Valley - East Chest #12",
+        "Mural Valley - East Chest #13",
+        "Mural Valley - East Chest #14",
+        "Mural Valley - East Chest #15",
+        "Mural Valley - East Chest #16",
+        "Mural Valley - East Chest #17",
+        "Mural Valley - East Chest #18",
+        "Mural Valley - East Chest #19",
+        "Mural Valley - East Chest #20",
+        "Mural Valley - East Chest #21",
+        "Mural Valley - East Chest #22",
+        "Mural Valley - East Chest #23",
+        "Mural Valley - East Chest #24",
+        "Mural Valley - East Chest #25",
+        "Mural Valley - East Chest #26",
+        "Mural Valley - East Chest #27",
+    ])
+    road_to_jibral.add_locations([
+        "Road to Jibral Chest #1",
+        "Road to Jibral Chest #2",
+    ])
+    flying_fortress_1f.add_locations([
+        "Flying Fortress - 1F Chest #1",
+        "Flying Fortress - 1F Chest #2",
+        "Flying Fortress - 1F Chest #3",
+        "Flying Fortress - 1F Chest #4",
+    ])
+    flying_fortress_2f.add_locations([
+        "Flying Fortress - 2F Chest #1",
+        "Flying Fortress - 2F Chest #2",
+        "Flying Fortress - 2F Chest #3",
+        "Flying Fortress - 2F Chest #4",
+        "Flying Fortress - 2F Chest #5",
+        "Flying Fortress - 2F Chest #6",
+        "Flying Fortress - 2F Chest #7",
+        "Flying Fortress - 2F Chest #8",
+        "Flying Fortress - 2F Chest #9",
+        "Flying Fortress - 2F Chest #10",
+        "Flying Fortress - 2F Chest #11",
+        "Flying Fortress - 2F Chest #12",
+        "Flying Fortress - 2F Chest #13",
+        "Flying Fortress - 2F Chest #14",
+        "Flying Fortress - 2F Chest #15",
+        "Flying Fortress - 2F Chest #16",
+    ])
+    laser_field.add_locations([
+        "Laser Field Chest #1",
+        "Laser Field Chest #2",
+        "Laser Field Chest #3",
+        "Laser Field Chest #4",
+        "Laser Field Chest #5",
+        "Laser Field Chest #6",
+        "Laser Field Chest #7",
+        "Laser Field Chest #8",
+        "Laser Field Chest #9",
+        "Laser Field Chest #10",
+        "Laser Field Chest #11",
+        "Laser Field Chest #12",
+        "Laser Field Chest #13",
+        "Laser Field Chest #14",
+        "Laser Field Chest #15",
+        "Laser Field Chest #16",
+        "Laser Field Chest #17",
+        "Laser Field Chest #18",
+        "Laser Field Chest #19",
+        "Laser Field Chest #20",
+        "Laser Field Chest #21",
+    ])
+    underground_river.add_locations([
+        "Underground River Chest #1",
+        "Underground River Chest #2",
+        "Underground River Chest #3",
+        "Underground River Chest #4",
+        "Underground River Chest #5",
+        "Underground River Chest #6",
+        "Underground River Chest #7",
+        "Underground River Chest #8",
+        "Underground River Chest #9",
+        "Underground River Chest #10",
+    ])
+    ancient_factory.add_locations([
+        "Ancient Factory Chest #1",
+        "Ancient Factory Chest #2",
+        "Ancient Factory Chest #3",
+        "Ancient Factory Chest #4",
+        "Ancient Factory Chest #5",
+        "Ancient Factory Chest #6",
+        "Ancient Factory Chest #7",
+        "Ancient Factory Chest #8",
+        "Ancient Factory Chest #9",
+        "Ancient Factory Chest #10",
+        "Ancient Factory Chest #11",
+        "Ancient Factory Chest #12",
+        "Ancient Factory Chest #13",
+        "Ancient Factory Chest #14",
+        "Ancient Factory Chest #15",
+        "Ancient Factory Chest #16",
+        "Ancient Factory Chest #17",
+        "Ancient Factory Chest #18",
+        "Ancient Factory Chest #19",
+    ])
+    wire_highlands.add_locations([
+        "Wire Highlands Chest #1",
+        "Wire Highlands Chest #2",
+        "Wire Highlands Chest #3",
+        "Wire Highlands Chest #4",
+        "Wire Highlands Chest #5",
+    ])
+    ancient_prison_moat.add_locations([
+        "Ancient Prison - Moat Chest #1",
+        "Ancient Prison - Moat Chest #2",
+        "Ancient Prison - Moat Chest #3",
+        "Ancient Prison - Moat Chest #4",
+        "Ancient Prison - Moat Chest #5",
+    ])
+    pachess_town_underground.add_locations([
+        "Pachess Town - Underground Chest #1",
+        "Pachess Town - Underground Chest #2",
+        "Pachess Town - Underground Chest #3",
+        "Pachess Town - Underground Chest #4",
+        "Pachess Town - Underground Chest #5",
+    ])
+    nenes_fortress_1f_hallway.add_locations([
+        "Nene's Fortress - 1F Hallway Chest #1",
+        "Nene's Fortress - 1F Hallway Chest #2",
+        "Nene's Fortress - 1F Hallway Chest #3",
+    ])
+    nenes_fortress_2f_hallway.add_locations([
+        "Nene's Fortress - 2F Hallway Chest #1",
+        "Nene's Fortress - 2F Hallway Chest #2",
+        "Nene's Fortress - 2F Hallway Chest #3",
+    ])
+    nenes_fortress_3f_hallway.add_locations([
+        "Nene's Fortress - 3F Hallway Chest #1",
+        "Nene's Fortress - 3F Hallway Chest #2",
+    ])
+    nenes_fortress_4f_hallway.add_locations([
+        "Nene's Fortress - 4F Hallway Chest #1",
+        "Nene's Fortress - 4F Hallway Chest #2",
+    ])
+    nenes_fortress_5f_hallway.add_locations([
+        "Nene's Fortress - 5F Hallway Chest #1",
+        "Nene's Fortress - 5F Hallway Chest #2",
+        "Nene's Fortress - 5F Hallway Chest #3",
+        "Nene's Fortress - 5F Hallway Chest #4",
+    ])
+    devour_forest.add_locations([
+        "Devour Forest Chest #1",
+        "Devour Forest Chest #2",
+        "Devour Forest Chest #3",
+        "Devour Forest Chest #4",
+        "Devour Forest Chest #5",
+        "Devour Forest Chest #6",
+        "Devour Forest Chest #7",
+        "Devour Forest Chest #8",
+        "Devour Forest Chest #9",
+        "Devour Forest Chest #10",
+        "Devour Forest Chest #11",
+        "Devour Forest Chest #12",
+        "Devour Forest Chest #13",
+        "Devour Forest Chest #14",
+        "Devour Forest Chest #15",
+        "Devour Forest Chest #16",
+        "Devour Forest Chest #17",
+        "Devour Forest Chest #18",
+        "Devour Forest Chest #19",
+    ])
+    ancient_ruins_forest.add_locations([
+        "Ancient Ruins - Forest Chest #1",
+        "Ancient Ruins - Forest Chest #2",
+        "Ancient Ruins - Forest Chest #3",
+        "Ancient Ruins - Forest Chest #4",
+        "Ancient Ruins - Forest Chest #5",
+        "Ancient Ruins - Forest Chest #6",
+        "Ancient Ruins - Forest Chest #7",
+        "Ancient Ruins - Forest Chest #8",
+        "Ancient Ruins - Forest Chest #9",
+        "Ancient Ruins - Forest Chest #10",
+        "Ancient Ruins - Forest Chest #11",
+        "Ancient Ruins - Forest Chest #12",
+        "Ancient Ruins - Forest Chest #13",
+        "Ancient Ruins - Forest Chest #14",
+        "Ancient Ruins - Forest Chest #15",
+        "Ancient Ruins - Forest Chest #16",
+    ])
+    sea_cube_level_1.add_locations([
+        "Sea Cube - Level 1 Chest #1",
+        "Sea Cube - Level 1 Chest #2",
+        "Sea Cube - Level 1 Chest #3",
+    ])
+    sea_cube_level_2.add_locations([
+        "Sea Cube - Level 2 Chest #1",
+        "Sea Cube - Level 2 Chest #2",
+        "Sea Cube - Level 2 Chest #3",
+        "Sea Cube - Level 2 Chest #4",
+        "Sea Cube - Level 2 Chest #5",
+    ])
+    sea_cube_level_3.add_locations([
+        "Sea Cube - Level 3 Chest #1",
+        "Sea Cube - Level 3 Chest #2",
+        "Sea Cube - Level 3 Chest #3",
+        "Sea Cube - Level 3 Chest #4",
+        "Sea Cube - Level 3 Chest #5",
+        "Sea Cube - Level 3 Chest #6",
+        "Sea Cube - Level 3 Chest #7",
+    ])
+    sea_cube_deepest_area.add_locations([
+        "Sea Cube - Deepest Area Chest #1",
+        "Sea Cube - Deepest Area Chest #2",
+        "Sea Cube - Deepest Area Chest #3",
+        "Sea Cube - Deepest Area Chest #4",
+        "Sea Cube - Deepest Area Chest #5",
+        "Sea Cube - Deepest Area Chest #6",
+        "Sea Cube - Deepest Area Chest #7",
+        "Sea Cube - Deepest Area Chest #8",
+        "Sea Cube - Deepest Area Chest #9",
+    ])
+    sea_cube_hall.add_locations([
+        "Sea Cube - Hall Chest #1",
+    ])
+    mecha_base_1f.add_locations([
+        "Mecha Base - 1F Chest #1",
+        "Mecha Base - 1F Chest #2",
+        "Mecha Base - 1F Chest #3",
+        "Mecha Base - 1F Chest #4",
+        "Mecha Base - 1F Chest #5",
+        "Mecha Base - 1F Chest #6",
+    ])
+    mecha_base_2f.add_locations([
+        "Mecha Base - 2F Chest #1",
+        "Mecha Base - 2F Chest #2",
+        "Mecha Base - 2F Chest #3",
+        "Mecha Base - 2F Chest #4",
+    ])
+    mecha_base_3f.add_locations([
+        "Mecha Base - 3F Chest #1",
+        "Mecha Base - 3F Chest #2",
+        "Mecha Base - 3F Chest #3",
+        "Mecha Base - 3F Chest #4",
+        "Mecha Base - 3F Chest #5",
+        "Mecha Base - 3F Chest #6",
+        "Mecha Base - 3F Chest #7",
+        "Mecha Base - 3F Chest #8",
+        "Mecha Base - 3F Chest #9",
+    ])
+    mecha_base_4f.add_locations([
+        "Mecha Base - 4F Chest #1",
+        "Mecha Base - 4F Chest #2",
+        "Mecha Base - 4F Chest #3",
+        "Mecha Base - 4F Chest #4",
+        "Mecha Base - 4F Chest #5",
+        "Mecha Base - 4F Chest #6",
+    ])
+    mecha_base_top_floor.add_locations([
+        "Mecha Base - Top Floor Chest #1",
+    ])
+    upper_mecha_base_1f.add_locations([
+        "Upper Mecha Base - 1F Chest #1",
+        "Upper Mecha Base - 1F Chest #2",
+    ])
+    upper_mecha_base_2f.add_locations([
+        "Upper Mecha Base - 2F Chest #1",
+        "Upper Mecha Base - 2F Chest #2",
+        "Upper Mecha Base - 2F Chest #3",
+    ])
+    upper_mecha_base_3f.add_locations([
+        "Upper Mecha Base - 3F Chest #1",
+        "Upper Mecha Base - 3F Chest #2",
+        "Upper Mecha Base - 3F Chest #3",
+    ])
+    upper_mecha_base_4f.add_locations([
+        "Upper Mecha Base - 4F Chest #1",
+        "Upper Mecha Base - 4F Chest #2",
+    ])
+    upper_mecha_base_top_floor.add_locations([
+        "Upper Mecha Base - Top Floor Chest #1",
+    ])
+    primitive_cube.add_locations([
+        "Primitive Cube Chest #1",
+    ])
+    primitive_cube_level_1.add_locations([
+        "Primitive Cube - Level 1 Chest #1",
+        "Primitive Cube - Level 1 Chest #2",
+        "Primitive Cube - Level 1 Chest #3",
+        "Primitive Cube - Level 1 Chest #4",
+        "Primitive Cube - Level 1 Chest #5",
+        "Primitive Cube - Level 1 Chest #6",
+        "Primitive Cube - Level 1 Chest #7",
+        "Primitive Cube - Level 1 Chest #8",
+        "Primitive Cube - Level 1 Chest #9",
+        "Primitive Cube - Level 1 Chest #10",
+        "Primitive Cube - Level 1 Chest #11",
+        "Primitive Cube - Level 1 Chest #12",
+        "Primitive Cube - Level 1 Chest #13",
+        "Primitive Cube - Level 1 Chest #14",
+        "Primitive Cube - Level 1 Chest #15",
+        "Primitive Cube - Level 1 Chest #16",
+        "Primitive Cube - Level 1 Chest #17",
+        "Primitive Cube - Level 1 Chest #18",
+        "Primitive Cube - Level 1 Chest #19",
+        "Primitive Cube - Level 1 Chest #20",
+        "Primitive Cube - Level 1 Chest #21",
+        "Primitive Cube - Level 1 Chest #22",
+        "Primitive Cube - Level 1 Chest #23",
+        "Primitive Cube - Level 1 Chest #24",
+        "Primitive Cube - Level 1 Chest #25",
+        "Primitive Cube - Level 1 Chest #26",
+        "Primitive Cube - Level 1 Chest #27",
+        "Primitive Cube - Level 1 Chest #28",
+        "Primitive Cube - Level 1 Chest #29",
+        "Primitive Cube - Level 1 Chest #30",
+    ])
+    primitive_cube_level_2.add_locations([
+        "Primitive Cube - Level 2 Chest #1",
+        "Primitive Cube - Level 2 Chest #2",
+        "Primitive Cube - Level 2 Chest #3",
+        "Primitive Cube - Level 2 Chest #4",
+        "Primitive Cube - Level 2 Chest #5",
+        "Primitive Cube - Level 2 Chest #6",
+        "Primitive Cube - Level 2 Chest #7",
+        "Primitive Cube - Level 2 Chest #8",
+        "Primitive Cube - Level 2 Chest #9",
+    ])
+    primitive_cube_cauldron_chamber.add_locations([
+        "Primitive Cube - Cauldron Chamber Chest #1",
+        "Primitive Cube - Cauldron Chamber Chest #2",
+        "Primitive Cube - Cauldron Chamber Chest #3",
+        "Primitive Cube - Cauldron Chamber Chest #4",
+    ])
+    aurora_ruins.add_locations([
+        "Aurora Ruins Chest #1",
+        "Aurora Ruins Chest #2",
+    ])
+    exile_forest_caverns.add_locations([
+        "Exile Forest - Caverns Chest #1",
+        "Exile Forest - Caverns Chest #2",
+        "Exile Forest - Caverns Chest #3",
+    ])
+    treasure_storehouse_1b.add_locations([
+        "Treasure Storehouse - 1B Chest #1",
+        "Treasure Storehouse - 1B Chest #2",
+        "Treasure Storehouse - 1B Chest #3",
+        "Treasure Storehouse - 1B Chest #4",
+        "Treasure Storehouse - 1B Chest #5",
+        "Treasure Storehouse - 1B Chest #6",
+        "Treasure Storehouse - 1B Chest #7",
+        "Treasure Storehouse - 1B Chest #8",
+        "Treasure Storehouse - 1B Chest #9",
+        "Treasure Storehouse - 1B Chest #10",
+        "Treasure Storehouse - 1B Chest #11",
+        "Treasure Storehouse - 1B Chest #12",
+        "Treasure Storehouse - 1B Chest #13",
+        "Treasure Storehouse - 1B Chest #14",
+        "Treasure Storehouse - 1B Chest #15",
+        "Treasure Storehouse - 1B Chest #16",
+        "Treasure Storehouse - 1B Chest #17",
+    ])
+    treasure_storehouse_2b.add_locations([
+        "Treasure Storehouse - 2B Chest #1",
+        "Treasure Storehouse - 2B Chest #2",
+        "Treasure Storehouse - 2B Chest #3",
+        "Treasure Storehouse - 2B Chest #4",
+        "Treasure Storehouse - 2B Chest #5",
+    ])
+    treasure_storehouse.add_locations([
+        "Treasure Storehouse Chest #1",
+        "Treasure Storehouse Chest #2",
+        "Treasure Storehouse Chest #3",
+        "Treasure Storehouse Chest #4",
+        "Treasure Storehouse Chest #5",
+        "Treasure Storehouse Chest #6",
+        "Treasure Storehouse Chest #7",
+        "Treasure Storehouse Chest #8",
+        "Treasure Storehouse Chest #9",
+    ])
+    world_map.add_locations([
+        "World Map Chest ID #225",
+        "World Map Chest ID #226",
+        "World Map Chest ID #227",
+        "World Map Chest ID #228",
+        "World Map Chest ID #230",
+        "World Map Chest ID #232",
+        "World Map Chest ID #233",
+        "World Map Chest ID #234",
+        "World Map Chest ID #235",
+        "World Map Chest ID #237",
+        "World Map Chest ID #238",
+        "World Map Chest ID #239",
+        "World Map Chest ID #240",
+        "World Map Chest ID #241",
+        "World Map Chest ID #245",
+        "World Map Chest ID #246",
+        "World Map Chest ID #247",
+        "World Map Chest ID #248",
+        "World Map Chest ID #250",
+        "World Map Chest ID #253",
+        "World Map Chest ID #254",
+        "World Map Chest ID #256",
+        "World Map Chest ID #258",
+        "World Map Chest ID #261",
+        "World Map Chest ID #262",
+        "World Map Chest ID #263",
+        "World Map Chest ID #265",
+        "World Map Chest ID #266",
+        "World Map Chest ID #267",
+        "World Map Chest ID #269",
+        "World Map Chest ID #271",
+        "World Map Chest ID #272",
+        "World Map Chest ID #274",
+        "World Map Chest ID #275",
+        "World Map Chest ID #278",
+        "World Map Chest ID #279",
+        "World Map Chest ID #280",
+        "World Map Chest ID #281",
+        "World Map Chest ID #282",
+        "World Map Chest ID #283",
+        "World Map Chest ID #284",
+        "World Map Chest ID #285",
+        "World Map Chest ID #286",
+        "World Map Chest ID #287",
+        "World Map Chest ID #288",
+        "World Map Chest ID #289",
+        "World Map Chest ID #290",
+        "World Map Chest ID #291",
+        "World Map Chest ID #292",
+        "World Map Chest ID #293",
+        "World Map Chest ID #294",
+        "World Map Chest ID #295",
+        "World Map Chest ID #296",
+        "World Map Chest ID #297",
+        "World Map Chest ID #298",
+        "World Map Chest ID #299",
+        "World Map Chest ID #300",
+        "World Map Chest ID #301",
+        "World Map Chest ID #305",
+        "World Map Chest ID #306",
+        "World Map Chest ID #307",
+        "World Map Chest ID #308",
+        "World Map Chest ID #309",
+        "World Map Chest ID #311",
+        "World Map Chest ID #313",
+        "World Map Chest ID #317",
+        "World Map Chest ID #318",
+        "World Map Chest ID #319",
+        "World Map Chest ID #321",
+        "World Map Chest ID #322",
+        "World Map Chest ID #323",
+        "World Map Chest ID #331",
+        "World Map Chest ID #332",
+        "World Map Chest ID #334",
+        "World Map Chest ID #335",
+        "World Map Chest ID #337",
+        "World Map Chest ID #338",
+        "World Map Chest ID #340",
+        "World Map Chest ID #341",
+        "World Map Chest ID #342",
+        "World Map Chest ID #343",
+        "World Map Chest ID #344",
+        "World Map Chest ID #345",
+        "World Map Chest ID #346",
+        "World Map Chest ID #347",
+        "World Map Chest ID #348",
+        "World Map Chest ID #349",
+        "World Map Chest ID #350",
+        "World Map Chest ID #351",
+        "World Map Chest ID #352",
+        "World Map Chest ID #353",
+        "World Map Chest ID #356",
+        "World Map Chest ID #358",
+        "World Map Chest ID #359",
+        "World Map Chest ID #361",
+        "World Map Chest ID #390",
+        "World Map Chest ID #391",
+        "World Map Chest ID #392",
+        "World Map Chest ID #393",
+        "World Map Chest ID #394",
+        "World Map Chest ID #395",
+        "World Map Chest ID #396",
+        "World Map Chest ID #397",
+        "World Map Chest ID #398",
+        "World Map Chest ID #399",
+        "World Map Chest ID #400",
+        "World Map Chest ID #401",
+        "World Map Chest ID #402",
+        "World Map Chest ID #403",
+        "World Map Chest ID #404",
+        "World Map Chest ID #405",
+        "World Map Chest ID #406",
+        "World Map Chest ID #407",
+        "World Map Chest ID #408",
+        "World Map Chest ID #409",
+        "World Map Chest ID #410",
+        "World Map Chest ID #411",
+        "World Map Chest ID #412",
+        "World Map Chest ID #413",
+        "World Map Chest ID #414",
+        "World Map Chest ID #415",
+        "World Map Chest ID #416",
+        "World Map Chest ID #417",
+        "World Map Chest ID #418",
+        "World Map Chest ID #419",
+        "World Map Chest ID #420",
+        "World Map Chest ID #421",
+        "World Map Chest ID #422",
+        "World Map Chest ID #423",
+        "World Map Chest ID #424",
+        "World Map Chest ID #425",
+        "World Map Chest ID #426",
+    ])
     
 def create_events(world: BlueDragonWorld) -> None:
-    pass
+    primitive_cube_cauldron_chamber = world.get_region("Primitive Cube - Cauldron Chamber")
+    primitive_cube_cauldron_chamber.add_event("Destroy Defeated", "Victory", location_type=BlueDragonLocation, item_type=items.BlueDragonItem)

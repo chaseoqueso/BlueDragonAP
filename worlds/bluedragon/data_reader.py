@@ -22,6 +22,7 @@ def generate_files():
 
         location_name_to_id : dict[str, int] = {}
         location_counter = 1
+        locations_by_region : dict[str, list[str]] = {}
 
         item_name_to_id : dict[str, int] = {}
         item_counter = 1
@@ -40,6 +41,7 @@ def generate_files():
                 t_map_id = treasure["map"]
                 t_qty = treasure["qty"]
 
+                # Generate the item name for this treasure
                 if "medals" in treasure and treasure["medals"]:
                     t_item_name = "Medals"
                     # if we want medals to be a single AP item with a randomized amount when received
@@ -53,6 +55,8 @@ def generate_files():
 
                 ap_item_name = f"{t_item_name}{f" x {t_qty}" if t_qty>1 else ""}"
 
+
+                # Generate the region name for this treasure
                 ap_region_name = None
 
                 if t_location_id == "world":                # World Map
@@ -80,18 +84,29 @@ def generate_files():
                     ap_region_name = f"Missing Region {t_location_id} - {t_map_id}"
                     print(f"Missing: {t_location_id} - {t_map_id}:")
 
+                # Add the region if it didn't exist or increment the number of chests found in that region already
                 if ap_region_name not in regions_with_chest_count:
                     regions_with_chest_count[ap_region_name] = 1
                 else:
                     regions_with_chest_count[ap_region_name] += 1
 
+                # Generate the correct location name
                 if t_location_id == "world":
-                    location_name_to_id[f"\"World Map Chest ID #{treasure["entry"]}\""] = location_counter
+                    location_name = f"\"World Map Chest ID #{treasure["entry"]}\""
                 else:
-                    location_name_to_id[f"\"{ap_region_name} Chest #{regions_with_chest_count[ap_region_name]}\""] = location_counter
+                    location_name = f"\"{ap_region_name} Chest #{regions_with_chest_count[ap_region_name]}\""
+
+                # Add the location to the id dict and the id_table
+                location_name_to_id[location_name] = location_counter
                 id_table[f"{t_map_id}_{treasure["entry"]}"] = location_counter
                 location_counter += 1
 
+                # Add the location to the region dict
+                if ap_region_name not in locations_by_region:
+                    locations_by_region[ap_region_name] = []
+                locations_by_region[ap_region_name].append(location_name)
+
+                # Add the item to the id dict if not present, or increment the number of copies of the item
                 if ap_item_name in item_name_to_id:
                     item_quantities[ap_item_name] += 1
                 else:
@@ -104,23 +119,35 @@ def generate_files():
         for line in regions_templ:
             regions_py.write(line)
             if "def create_all_regions" in line:
-                var_names = []
+                region_var_names : dict[str, str] = {}
                 for region, _ in regions_with_chest_count.items():
                     var_name = "_".join([re.sub(r"[^a-zA-Z0-9]", "", s) for s in region.split(" ") if s != "-"]).lower()
-                    var_names.append(var_name)
+                    region_var_names[region] = var_name
                     regions_py.write(f"    {var_name} = Region(\"{region}\", world.player, world.multiworld)\n")
 
                 regions_py.write("\n    regions = [\n")
-                for var_name in var_names:
+                for _, var_name in region_var_names.items():
                     regions_py.write(f"        {var_name},\n")
                 regions_py.write("    ]\n")
 
         # generate locations.py
         for line in locations_templ:
-            locations_py.write(line)
+            if "pass" not in line:
+                locations_py.write(line)
             if "LOCATION_NAME_TO_ID = {" in line:
                 for location, id in location_name_to_id.items():
                     locations_py.write(f"    {location} : {id},\n")
+            if "def create_regular_locations" in line:
+                for region_name, var_name in region_var_names.items():
+                    locations_py.write(f"    {var_name} = world.get_region(\"{region_name}\")\n")
+                for region, locations in locations_by_region.items():
+                    var_name = region_var_names[region]
+                    locations_py.write(f"    {var_name}.add_locations([\n")
+                    for location in locations:
+                        locations_py.write(f"        {location},\n")
+                    locations_py.write(f"    ])\n")
+
+
 
         # generate items.py
         for line in items_templ:

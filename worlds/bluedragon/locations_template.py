@@ -4,7 +4,7 @@ from typing import TYPE_CHECKING
 
 from BaseClasses import ItemClassification, Location
 
-from . import example_items
+from . import items
 
 if TYPE_CHECKING:
     from .world import BlueDragonWorld
@@ -28,4 +28,5 @@ def create_regular_locations(world: BlueDragonWorld) -> None:
     pass
     
 def create_events(world: BlueDragonWorld) -> None:
-    pass
+    primitive_cube_cauldron_chamber = world.get_region("Primitive Cube - Cauldron Chamber")
+    primitive_cube_cauldron_chamber.add_event("Destroy Defeated", "Victory", location_type=BlueDragonLocation, item_type=items.BlueDragonItem)
