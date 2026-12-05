@@ -16,8 +16,9 @@ def generate_files():
       open("regions_template.py", "r") as regions_templ,\
       open("items.py", "w") as items_py,\
       open("locations.py", "w") as locations_py,\
-      open("regions.py", "w") as regions_py:
-        region_list : list[str] = []
+      open("regions.py", "w") as regions_py,\
+      open("id_table.json", "w") as id_table_json:
+        regions_with_chest_count : dict[str, int] = {}
 
         location_name_to_id : dict[str, int] = {}
         location_counter = 1
@@ -31,9 +32,11 @@ def generate_files():
         locations = json.load(l_file)
         items = json.load(i_file)
 
+        id_table : dict[str, int] = {}
+
         for treasure in treasures["rows"]:
             if treasure["kind"] == "chest":
-                t_region_id = treasure["location"]
+                t_location_id = treasure["location"]
                 t_map_id = treasure["map"]
                 t_qty = treasure["qty"]
 
@@ -48,24 +51,45 @@ def generate_files():
                     t_item = items["rows"][str(t_item_id)]
                     t_item_name = t_item["name"]
 
-                ap_item_name = f"{t_item_name}{f" x{t_qty}" if t_qty>1 else ""}"
+                ap_item_name = f"{t_item_name}{f" x {t_qty}" if t_qty>1 else ""}"
 
-                ap_region_name = "Missing Region"
-                if "rooms" in locations["rows"][t_region_id]:
-                    for room in locations["rows"][t_region_id]["rooms"]:
-                        if room["map"] == t_map_id and "name" in room:
-                            ap_region_name = f"{locations["rows"][t_region_id]["name"]} - {room["name"]}"
+                ap_region_name = None
+
+                if t_location_id == "world":                # World Map
+                    ap_region_name = "World Map"
+                elif t_location_id == "dg25_03":            # Sea Cube Level 3
+                    ap_region_name = "Sea Cube - Level 3" 
+
+                if ap_region_name == None and "rooms" in locations["rows"][t_location_id]:
+                    for room in locations["rows"][t_location_id]["rooms"]:
+                        if room["id"] == t_map_id and "name" in room:
+                            if t_location_id == "bi47":         # Jibral Inn
+                                ap_region_name = f"Jibral Castle Town - {room["name"]}"
+                            else:
+                                ap_region_name = f"{locations["rows"][t_location_id]["name"]} - {room["name"]}"
                             break
-                else:
-                    for map in locations["rows"][t_region_id]["maps"]:
+
+                if ap_region_name == None and "maps" in locations["rows"][t_location_id]:
+                    for map in locations["rows"][t_location_id]["maps"]:
                         if map["id"] == t_map_id:
-                            ap_region_name = map["name"]
+                            if "name" in map:
+                                ap_region_name = map["name"]
                             break
 
-                if ap_region_name not in region_list:
-                    region_list.append(ap_region_name)
+                if ap_region_name == None:
+                    ap_region_name = f"Missing Region {t_location_id} - {t_map_id}"
+                    print(f"Missing: {t_location_id} - {t_map_id}:")
 
-                location_name_to_id[f"\"{ap_region_name} Chest Containing {ap_item_name}\""] = location_counter
+                if ap_region_name not in regions_with_chest_count:
+                    regions_with_chest_count[ap_region_name] = 1
+                else:
+                    regions_with_chest_count[ap_region_name] += 1
+
+                if t_location_id == "world":
+                    location_name_to_id[f"\"World Map Chest ID #{treasure["entry"]}\""] = location_counter
+                else:
+                    location_name_to_id[f"\"{ap_region_name} Chest #{regions_with_chest_count[ap_region_name]}\""] = location_counter
+                id_table[f"{t_map_id}_{treasure["entry"]}"] = location_counter
                 location_counter += 1
 
                 if ap_item_name in item_name_to_id:
@@ -81,7 +105,7 @@ def generate_files():
             regions_py.write(line)
             if "def create_all_regions" in line:
                 var_names = []
-                for region in region_list:
+                for region, _ in regions_with_chest_count.items():
                     var_name = "_".join([re.sub(r"[^a-zA-Z0-9]", "", s) for s in region.split(" ") if s != "-"]).lower()
                     var_names.append(var_name)
                     regions_py.write(f"    {var_name} = Region(\"{region}\", world.player, world.multiworld)\n")
@@ -114,6 +138,11 @@ def generate_files():
                     for _ in range(item_quantities[item]):
                         items_py.write(f"        world.create_item(\"{item}\"),\n")
 
+        # generate id_table.json
+        id_table_json.write("{\n")
+        for ingame_id, ap_id in id_table.items():
+            id_table_json.write(f"\t\"{ingame_id}\": {ap_id},\n")
+        id_table_json.write("}")
 
 if __name__ == "__main__":
     generate_files()
