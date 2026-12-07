@@ -27,7 +27,7 @@ def generate_files():
         item_name_to_id : dict[str, int] = {}
         item_counter = 1
         item_quantities : dict[str, int] = {}
-        default_item_classifications : dict[str, ItemClassification] = {}
+        default_item_classifications : dict[str, str] = {}
 
         treasures = json.load(t_file)
         locations = json.load(l_file)
@@ -116,10 +116,10 @@ def generate_files():
                     item_quantities[ap_item_name] = 1
 
         # generate regions.py
+        region_var_names : dict[str, str] = {}
         for line in regions_templ:
             regions_py.write(line)
             if "def create_all_regions" in line:
-                region_var_names : dict[str, str] = {}
                 for region, _ in regions_with_chest_count.items():
                     var_name = "_".join([re.sub(r"[^a-zA-Z0-9]", "", s) for s in region.split(" ") if s != "-"]).lower()
                     region_var_names[region] = var_name
@@ -129,6 +129,11 @@ def generate_files():
                 for _, var_name in region_var_names.items():
                     regions_py.write(f"        {var_name},\n")
                 regions_py.write("    ]\n")
+
+            if "def connect_regions" in line:
+                for region_name, var_name in region_var_names.items():
+                    locations_py.write(f"    {var_name} = world.get_region(\"{region_name}\")\n")
+
 
         # generate locations.py
         for line in locations_templ:
@@ -142,10 +147,10 @@ def generate_files():
                     locations_py.write(f"    {var_name} = world.get_region(\"{region_name}\")\n")
                 for region, locations in locations_by_region.items():
                     var_name = region_var_names[region]
-                    locations_py.write(f"    {var_name}.add_locations([\n")
+                    locations_py.write(f"    {var_name}.add_locations(get_location_names_with_ids([\n")
                     for location in locations:
                         locations_py.write(f"        {location},\n")
-                    locations_py.write(f"    ])\n")
+                    locations_py.write(f"    ]))\n")
 
 
 
