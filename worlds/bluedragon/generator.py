@@ -99,6 +99,7 @@ def generate_files():
                     regions_to_var_names[ap_region_name] = var_name
                 else:
                     regions_with_chest_count[ap_region_name] += 1
+                    var_name = regions_to_var_names[ap_region_name]
 
                 # Generate the correct location name
                     
