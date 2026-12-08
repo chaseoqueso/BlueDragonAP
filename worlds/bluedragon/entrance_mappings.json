@@ -1,0 +1,300 @@
+{
+    "tv": {
+        "wm": [],
+        "ar_c": ["one-way"],
+        "tv_ph" : [],
+        "tv_sh": [],
+        "tv_jh_1f": [],
+        "tv_kh_1f": [],
+        "tv_is": [],
+        "tv_i" : []
+    },
+    "stc_w": {
+    },
+    "lv": {
+    },
+    "stc_f": {
+    },
+    "mcs": {
+    },
+    "mt": {
+    },
+    "tvc": {
+    },
+    "jct_bt": {
+    },
+    "jct": {
+    },
+    "jct_cg": {
+    },
+    "jc_bh": {
+    },
+    "jc_ic": {
+    },
+    "av": {
+    },
+    "bt": {
+    },
+    "bt_gr": {
+    },
+    "bt_tb": {
+    },
+    "pt": {
+    },
+    "dv": {
+    },
+    "nv": {
+    },
+    "kv": {
+    },
+    "kv_u": {
+    },
+    "mrc": {
+    },
+    "stc_lm": {
+    },
+    "jc_1fgh": {
+    },
+    "lv_vch_b": {
+    },
+    "lv_omh": {
+    },
+    "lv_ph_1f": {
+    },
+    "lv_th": {
+    },
+    "lv_mh_1f": {
+    },
+    "tv_ph": {
+    },
+    "tv_sh": {
+    },
+    "tv_jh_1f": {
+    },
+    "tv_jh_2f": {
+    },
+    "tv_kh_1f": {
+    },
+    "tv_is": {
+    },
+    "jct_bt_sr": {
+    },
+    "jct_bt_hbtf": {
+    },
+    "jct_bt_bo": {
+    },
+    "jct_bt_vw": {
+    },
+    "jct_bt_saas": {
+    },
+    "jct_bt_i_1f": {
+    },
+    "jct_bt_i_2f": {
+    },
+    "jct_bt_is": {
+    },
+    "jct_bt_cj": {
+    },
+    "jc_1fgh_k": {
+    },
+    "jc_1fgh_gq": {
+    },
+    "jc_1fgh_bwq": {
+    },
+    "jc_1fgh_mosh": {
+    },
+    "jc_1fgh_smh": {
+    },
+    "jc_1fgh_zq": {
+    },
+    "jc_1fgh_kq": {
+    },
+    "jc_1fgh_swq": {
+    },
+    "jc_1fgh_eel": {
+    },
+    "jc_1fgh_l": {
+    },
+    "av_sfh": {
+    },
+    "av_sh": {
+    },
+    "av_i_2f": {
+    },
+    "bt_wr_1f": {
+    },
+    "bt_wr_2f": {
+    },
+    "bt_hnt": {
+    },
+    "bt_hbgs": {
+    },
+    "bt_rg": {
+    },
+    "bt_i_2f": {
+    },
+    "bt_mr": {
+    },
+    "bt_cr": {
+    },
+    "pt_ph": {
+    },
+    "pt_mbh": {
+    },
+    "pt_lfh": {
+    },
+    "pt_i": {
+    },
+    "pt_eh": {
+    },
+    "dv_olh_1f": {
+    },
+    "dv_olh_2f": {
+    },
+    "dv_i": {
+    },
+    "dv_ph": {
+    },
+    "dv_ph_vo": {
+    },
+    "nv_omh": {
+    },
+    "nv_fh": {
+    },
+    "nv_i": {
+    },
+    "kv_fh": {
+    },
+    "kv_i": {
+    },
+    "kv_kl": {
+    },
+    "nv_is": {
+    },
+    "nv_saas": {
+    },
+    "pt_bfh": {
+    },
+    "tv_i": {
+    },
+    "jct_i_2f": {
+    },
+    "ar_c": {
+    },
+    "ff": {
+    },
+    "lw_e": {
+    },
+    "lw_w": {
+    },
+    "dm_1f": {
+    },
+    "dm_2f": {
+    },
+    "ahr_1f": {
+    },
+    "ahr_2f": {
+    },
+    "hdr": {
+    },
+    "ahr_3f": {
+    },
+    "ahr_h": {
+    },
+    "ahr_ur": {
+    },
+    "ahr_e": {
+    },
+    "uc": {
+    },
+    "fotd": {
+    },
+    "gm": {
+    },
+    "mv_w": {
+    },
+    "mv_e": {
+    },
+    "rtj": {
+    },
+    "ff_1f": {
+    },
+    "ff_2f": {
+    },
+    "lf": {
+    },
+    "ur": {
+    },
+    "af": {
+    },
+    "wh": {
+    },
+    "ap_m": {
+    },
+    "pt_u": {
+    },
+    "nf_1fh": {
+    },
+    "nf_2fh": {
+    },
+    "nf_3fh": {
+    },
+    "nf_4fh": {
+    },
+    "nf_5fh": {
+    },
+    "df": {
+    },
+    "ar_f": {
+    },
+    "sc_l1": {
+    },
+    "sc_l2": {
+    },
+    "sc_l3": {
+    },
+    "sc_da": {
+    },
+    "sc_h": {
+    },
+    "mb_1f": {
+    },
+    "mb_2f": {
+    },
+    "mb_3f": {
+    },
+    "mb_4f": {
+    },
+    "mb_tf": {
+    },
+    "umb_1f": {
+    },
+    "umb_2f": {
+    },
+    "umb_3f": {
+    },
+    "umb_4f": {
+    },
+    "umb_tf": {
+    },
+    "pc": {
+    },
+    "pc_l1": {
+    },
+    "pc_l2": {
+    },
+    "pc_cc": {
+    },
+    "ar": {
+    },
+    "ef_c": {
+    },
+    "ts_1b": {
+    },
+    "ts_2b": {
+    },
+    "ts": {
+    },
+    "wm": {
+    }
+}

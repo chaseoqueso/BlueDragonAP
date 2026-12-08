@@ -16,6 +16,8 @@ if TYPE_CHECKING:
 # Every location must be inside a region, and you must have at least one region.
 # This is why we create regions first, and then later we create the locations (in locations.py).
 
+REGION_ABBREVIATIONS : dict[str,str] = {
+}
 
 def create_and_connect_regions(world: BlueDragonWorld) -> None:
     create_all_regions(world)
