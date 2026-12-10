@@ -1,6 +1,16 @@
 from dataclasses import dataclass
+from enum import Enum
+import sys
 
+sys.path.append('../..')
 from Options import Choice, OptionGroup, OptionSet, PerGameCommonOptions, Range, Toggle, DefaultOnToggle
+
+class SanityType(Enum):
+    CHEST = 0
+    SHOP = 1
+    WARP = 2
+    SKILL = 3
+    HARD_CHEST = 4
 
 class Goal(Choice):
     """

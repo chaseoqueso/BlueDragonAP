@@ -677,1086 +677,1087 @@ def create_item_with_correct_classification(world: BlueDragonWorld, name: str) -
     return BlueDragonItem(name, classification, ITEM_NAME_TO_ID[name], world.player)
 
 def create_all_items(world: BlueDragonWorld) -> None:
-    itempool: list[Item] = [
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("HP Up Elixir"),
-        world.create_item("Mega Medicine"),
-        world.create_item("Mega Medicine"),
-        world.create_item("Mega Medicine"),
-        world.create_item("Mega Medicine"),
-        world.create_item("Mega Medicine"),
-        world.create_item("Ancient Warrior's Bracelet"),
-        world.create_item("Ancient Warrior's Bracelet"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("Magical Medicine"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("The Way of the Thief"),
-        world.create_item("Sapphire"),
-        world.create_item("Sapphire"),
-        world.create_item("Sapphire"),
-        world.create_item("Sapphire"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Sleep Powder"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Medals x 7"),
-        world.create_item("Ordeal Ring"),
-        world.create_item("Ordeal Ring"),
-        world.create_item("Ordeal Ring"),
-        world.create_item("Ordeal Ring"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Medals x 9"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Grand Shadow Crystal"),
-        world.create_item("Ordeal Earring"),
-        world.create_item("Ordeal Earring"),
-        world.create_item("Ordeal Earring"),
-        world.create_item("Ordeal Earring"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Medals x 3"),
-        world.create_item("Flame Bracelet"),
-        world.create_item("Flame Bracelet"),
-        world.create_item("Devee Idol"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Ultra Medicine"),
-        world.create_item("Invisibility Elixir"),
-        world.create_item("Invisibility Elixir"),
-        world.create_item("Invisibility Elixir"),
-        world.create_item("Invisibility Elixir"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Grand Ruby"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Mega Magical Medicine"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Medals x 8"),
-        world.create_item("Lv 3 - Winda"),
-        world.create_item("Lv 3 - Winda"),
-        world.create_item("Lv 3 - Winda"),
-        world.create_item("Lv 3 - Winda"),
-        world.create_item("Gold x 2000"),
-        world.create_item("Gold x 2000"),
-        world.create_item("Gold x 2000"),
-        world.create_item("Gold x 2000"),
-        world.create_item("Gold x 2000"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Broken Eternal Engine"),
-        world.create_item("Acorn Shoes"),
-        world.create_item("Eternal Engine Bracelet"),
-        world.create_item("Kimono Sash"),
-        world.create_item("Kimono Sash"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Thorn Branch"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Part of Eternal Engine"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Prismatic Crystal"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Wind"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Iridescent Cyclone"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Medicine"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Antidote"),
-        world.create_item("Ruby"),
-        world.create_item("Ruby"),
-        world.create_item("Ruby"),
-        world.create_item("Ruby"),
-        world.create_item("Ruby"),
-        world.create_item("Ruby"),
-        world.create_item("Stone Bracelet"),
-        world.create_item("Stone Bracelet"),
-        world.create_item("Stone Bracelet"),
-        world.create_item("Stone Bracelet"),
-        world.create_item("Lv 3 - Reflect"),
-        world.create_item("Mystery Part Alpha"),
-        world.create_item("Lv 3 - Anchor"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Gorgo Elixir"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Ancient Feather"),
-        world.create_item("Black Belt"),
-        world.create_item("Black Belt"),
-        world.create_item("Gravitic Ring"),
-        world.create_item("Eternity Earring"),
-        world.create_item("Lv 4 - Kelolon"),
-        world.create_item("Devee Elixir"),
-        world.create_item("Devee Elixir"),
-        world.create_item("Devee Elixir"),
-        world.create_item("Devee Elixir"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Grand Amethyst"),
-        world.create_item("Magic Elixir"),
-        world.create_item("Magic Elixir"),
-        world.create_item("Magic Elixir"),
-        world.create_item("Magic Elixir"),
-        world.create_item("Magic Elixir"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Grand Light Crystal"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Repeater Weed"),
-        world.create_item("Zephyr Chocolate"),
-        world.create_item("Bow Tie"),
-        world.create_item("Bow Tie"),
-        world.create_item("Bow Tie"),
-        world.create_item("Bow Tie"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 5"),
-        world.create_item("Medals x 10"),
-        world.create_item("Medals x 10"),
-        world.create_item("Medals x 10"),
-        world.create_item("Medals x 10"),
-        world.create_item("Poo Bracelet"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Cure-All"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Power-Swap Dart"),
-        world.create_item("Lv 6 - Groundus"),
-        world.create_item("Lv 5 - Waterus"),
-        world.create_item("Chain"),
-        world.create_item("Chain"),
-        world.create_item("Medals x 25"),
-        world.create_item("Grand Tribes' Necklace"),
-        world.create_item("Grand Tribes' Necklace"),
-        world.create_item("Alacrity Elixir"),
-        world.create_item("Mirror Earring"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Gold x 1000"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Flawless Sapphire"),
-        world.create_item("Scarf"),
-        world.create_item("Gem of Jibral"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("MP Boost Elixir"),
-        world.create_item("Generalist Heart"),
-        world.create_item("Generalist Heart"),
-        world.create_item("Generalist Heart"),
-        world.create_item("Generalist Heart"),
-        world.create_item("Generalist Heart"),
-        world.create_item("Mega MP Up Elixir"),
-        world.create_item("Mega MP Up Elixir"),
-        world.create_item("Mega MP Up Elixir"),
-        world.create_item("Mega MP Up Elixir"),
-        world.create_item("Mega MP Up Elixir"),
-        world.create_item("Magic Shoes"),
-        world.create_item("Magic Shoes"),
-        world.create_item("Magic Shoes"),
-        world.create_item("Magic Shoes"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Flawless Amethyst"),
-        world.create_item("Lv 6 - Quickus"),
-        world.create_item("Lv 6 - Quickus"),
-        world.create_item("Lv 6 - Quickus"),
-        world.create_item("Lv 6 - Zephyrus"),
-        world.create_item("Lv 6 - Zephyrus"),
-        world.create_item("Lv 6 - Zephyrus"),
-        world.create_item("Sahlia's Cookie"),
-        world.create_item("Sahlia's Cookie"),
-        world.create_item("Sahlia's Cookie"),
-        world.create_item("Sahlia's Cookie"),
-        world.create_item("Cookie Recipe"),
-        world.create_item("Cookie Recipe"),
-        world.create_item("Cookie Recipe"),
-        world.create_item("Cookie Recipe"),
-        world.create_item("Kelolon Necklace"),
-        world.create_item("Kelolon Necklace"),
-        world.create_item("Kelolon Necklace"),
-        world.create_item("Kelolon Necklace"),
-        world.create_item("Kelolon Necklace"),
-        world.create_item("Eternal Engine Necklace"),
-        world.create_item("Coating Part B"),
-        world.create_item("Ghost-Crusher Bracelet"),
-        world.create_item("Mega HP Up Elixir"),
-        world.create_item("Mega HP Up Elixir"),
-        world.create_item("Mega HP Up Elixir"),
-        world.create_item("Mega HP Up Elixir"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Ultra Magical Medicine"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Aurora Droplet"),
-        world.create_item("Fortification Elixir"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Medals x 2"),
-        world.create_item("Eyepatch"),
-        world.create_item("Forbidden Crystals"),
-        world.create_item("Forbidden Crystals"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Shadow Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Light Crystal"),
-        world.create_item("Missile Upgrade Part B"),
-        world.create_item("Mirror Bracelet"),
-        world.create_item("Special Gift Card"),
-        world.create_item("Special Gift Card"),
-        world.create_item("Fire Ring"),
-        world.create_item("Fire Ring"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Princess' Kiss"),
-        world.create_item("Deodorant"),
-        world.create_item("Deodorant"),
-        world.create_item("Deodorant"),
-        world.create_item("Deodorant"),
-        world.create_item("Deodorant"),
-        world.create_item("Lv 3 - Heala"),
-        world.create_item("Lv 3 - Heala"),
-        world.create_item("Mobility Balm"),
-        world.create_item("Mobility Balm"),
-        world.create_item("Mobility Balm"),
-        world.create_item("Mobility Balm"),
-        world.create_item("Mobility Balm"),
-        world.create_item("Ancient Phonograph"),
-        world.create_item("Ancient Phonograph"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Thorn Grass"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Kelolon Powder"),
-        world.create_item("Steadiness Salve"),
-        world.create_item("Steadiness Salve"),
-        world.create_item("Steadiness Salve"),
-        world.create_item("Steadiness Salve"),
-        world.create_item("Grand Tribes' Earring"),
-        world.create_item("Grand Tribes' Earring"),
-        world.create_item("Grand Tribes' Ring"),
-        world.create_item("Grand Tribes' Ring"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Mega Invisibility Elixir"),
-        world.create_item("Medals x 20"),
-        world.create_item("Body Builder's Elixir"),
-        world.create_item("Body Builder's Elixir"),
-        world.create_item("Banana"),
-        world.create_item("First-Aid Urn"),
-        world.create_item("War-Mage Elixir"),
-        world.create_item("War-Mage Elixir"),
-        world.create_item("Medals x 4"),
-        world.create_item("Medals x 4"),
-        world.create_item("Medals x 4"),
-        world.create_item("Medals x 4"),
-        world.create_item("Medals x 4"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Vitality Elixir"),
-        world.create_item("Dog Collar"),
-        world.create_item("Dog Collar"),
-        world.create_item("Dog Collar"),
-        world.create_item("Royal's Ring"),
-        world.create_item("Royal's Ring"),
-        world.create_item("Royal's Ring"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Thorn Vines"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Stout Garlic"),
-        world.create_item("Leather Belt"),
-        world.create_item("Leather Belt"),
-        world.create_item("Leather Belt"),
-        world.create_item("Leather Belt"),
-        world.create_item("Shield Earring"),
-        world.create_item("Water Earring"),
-        world.create_item("Water Earring"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Grand Emerald"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Ancient Fossil"),
-        world.create_item("Lv 4 - Resista"),
-        world.create_item("Lv 4 - Resista"),
-        world.create_item("Gold x 3000"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Grand Sapphire"),
-        world.create_item("Amethyst"),
-        world.create_item("Amethyst"),
-        world.create_item("Amethyst"),
-        world.create_item("Mental Surge"),
-        world.create_item("Mental Surge"),
-        world.create_item("Mental Surge"),
-        world.create_item("Shell Earring"),
-        world.create_item("Shell Badge"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Phoenix Talon"),
-        world.create_item("Barrier Magic Heart"),
-        world.create_item("Barrier Magic Heart"),
-        world.create_item("Barrier Magic Heart"),
-        world.create_item("Barrier Magic Heart"),
-        world.create_item("Barrier Magic Heart"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Gold x 100"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Phoenix Wing"),
-        world.create_item("Magical Fortification Elixir"),
-        world.create_item("Kelolon Elixir"),
-        world.create_item("Kelolon Elixir"),
-        world.create_item("Fireplace Key"),
-        world.create_item("Gold x 300"),
-        world.create_item("Gold x 300"),
-        world.create_item("Gold x 300"),
-        world.create_item("Stone Necklace"),
-        world.create_item("Stone Necklace"),
-        world.create_item("Stone Necklace"),
-        world.create_item("Bellybutton Ring of Fire"),
-        world.create_item("Bellybutton Ring of Fire"),
-        world.create_item("Creature Compendium"),
-        world.create_item("Lv 1 - Flare"),
-        world.create_item("Stone Earring"),
-        world.create_item("Cross Trainers"),
-        world.create_item("Cross Trainers"),
-        world.create_item("Stone Ring"),
-        world.create_item("Stone Ring"),
-        world.create_item("Emerald"),
-        world.create_item("Emerald"),
-        world.create_item("Fresh Garlic"),
-        world.create_item("Fresh Garlic"),
-        world.create_item("Gold x 200"),
-        world.create_item("Copper Bracelet"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Gold x 500"),
-        world.create_item("Copper Earring"),
-        world.create_item("Bellybutton Ring of Water"),
-        world.create_item("No-Ghost Device"),
-        world.create_item("No-Ghost Device"),
-        world.create_item("Ancient Warrior's Necklace"),
-        world.create_item("Ancient Warrior's Necklace"),
-        world.create_item("Ancient Warrior's Necklace"),
-        world.create_item("Lv 1 - Shine"),
-        world.create_item("Lv 5 - Slowus"),
-        world.create_item("Lv 6 - Trapfloorus"),
-        world.create_item("Ancient Warrior's Earring"),
-        world.create_item("Ancient Warrior's Earring"),
-        world.create_item("Head Doctor's Office Key"),
-        world.create_item("Silver Ring"),
-        world.create_item("Silver Bracelet"),
-        world.create_item("Magic Crystal Ring"),
-        world.create_item("Safe Key"),
-        world.create_item("Black Magic Heart"),
-        world.create_item("Black Magic Heart"),
-        world.create_item("Black Magic Heart"),
-        world.create_item("White Magic Heart"),
-        world.create_item("White Magic Heart"),
-        world.create_item("Silver Necklace"),
-        world.create_item("Magic Crystal Necklace"),
-        world.create_item("Lv 5 - Shellus"),
-        world.create_item("Treasure Chest Key"),
-        world.create_item("Poison Powder"),
-        world.create_item("Poison Powder"),
-        world.create_item("Poison Powder"),
-        world.create_item("Poison Powder"),
-        world.create_item("Silver Earring"),
-        world.create_item("Magic Crystal Bracelet"),
-        world.create_item("Medals x 6"),
-        world.create_item("Medals x 6"),
-        world.create_item("Hexagonal Crystal"),
-        world.create_item("Lv 3 - Flara"),
-        world.create_item("Water Necklace"),
-        world.create_item("Fish-Shaped Key"),
-        world.create_item("Flip-Flops"),
-        world.create_item("Earth Bracelet"),
-        world.create_item("Death Earring"),
-        world.create_item("Spirit of the Elder Tree"),
-        world.create_item("Water Ring"),
-        world.create_item("Lv 4 - Shina"),
-        world.create_item("Earth Necklace"),
-        world.create_item("Wind Earring"),
-        world.create_item("Earth Ring"),
-        world.create_item("Gabo Leaf"),
-        world.create_item("Gabo Leaf"),
-        world.create_item("Gabo Leaf"),
-        world.create_item("Wind Bracelet"),
-        world.create_item("Lv 2 - Dizzy"),
-        world.create_item("Lv 2 - Resist"),
-        world.create_item("Lv 5 - Windus"),
-        world.create_item("Medals x 40"),
-        world.create_item("Ordeal Necklace"),
-        world.create_item("Earth Earring"),
-        world.create_item("Spark Dragon's Fang"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Ruby"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Flawless Emerald"),
-        world.create_item("Lv 4 - Cure Paralysis"),
-        world.create_item("Fire Earring"),
-        world.create_item("Wind Necklace"),
-        world.create_item("Wind Necklace"),
-        world.create_item("Water Bracelet"),
-        world.create_item("Water Bracelet"),
-        world.create_item("Jibral Ring"),
-        world.create_item("Shabby Book"),
-        world.create_item("Jibral Earring"),
-        world.create_item("Lv 4 - Trapfloora"),
-        world.create_item("Lv 4 - Shadowa"),
-        world.create_item("Elevator Key"),
-        world.create_item("Jibral Bracelet"),
-        world.create_item("Supermetal Necklace"),
-        world.create_item("Supermetal Earring"),
-        world.create_item("Shoes of the Ancients"),
-        world.create_item("Bellybutton Ring of Wind"),
-        world.create_item("Stone Shoes"),
-        world.create_item("Stone Shoes"),
-        world.create_item("Ancient Sorcerer's Necklace"),
-        world.create_item("Moody Dragon's Fang"),
-        world.create_item("Crystal Ring"),
-        world.create_item("Crystal Ring"),
-        world.create_item("Renew Earring"),
-        world.create_item("Shoes of Hermes"),
-        world.create_item("Ballet Shoes"),
-        world.create_item("Ballet Shoes"),
-        world.create_item("Lv 5 - Shieldus"),
-        world.create_item("Mystery Part Beta"),
-        world.create_item("Golden Eternal Engine"),
-        world.create_item("Medals x 15"),
-        world.create_item("Medals x 15"),
-        world.create_item("Kerchief"),
-        world.create_item("Crystal Bracelet"),
-        world.create_item("Crystal Bracelet"),
-        world.create_item("Belt of Hermes"),
-        world.create_item("Belt of Hermes"),
-        world.create_item("Ancient Warrior's Ring"),
-        world.create_item("Ancient Warrior's Ring"),
-        world.create_item("Champion's Belt"),
-        world.create_item("Lv 5 - Flarus"),
-        world.create_item("Mirror Ring"),
-        world.create_item("Lv 5 - Regenera"),
-        world.create_item("Lv 6 - Resistus"),
-        world.create_item("Lv 6 - Cure-All"),
-        world.create_item("Lv 6 - Extractus"),
-        world.create_item("Lv 5 - Erase"),
-        world.create_item("Lv 5 - Healus"),
-        world.create_item("Lv 5 - Reflecta"),
-        world.create_item("Lv 5 - Paralyze"),
-        world.create_item("Lv 5 - HP Max Up"),
-        world.create_item("Mirror Necklace"),
-        world.create_item("Ribbon"),
-        world.create_item("Crystal Earring"),
-        world.create_item("Lv 6 - Curse"),
-        world.create_item("Flower Shard"),
-        world.create_item("Sacred Tree Shard"),
-        world.create_item("Gravitic Necklace"),
-        world.create_item("Magic Life-Crusher Bracelet"),
-        world.create_item("Ancient King's Ring"),
-        world.create_item("Shadowstep Shoes"),
-        world.create_item("Medals x 50"),
-        world.create_item("Gold x 10000"),
-        world.create_item("Weapon Parts"),
-        world.create_item("Key to Layer One"),
-        world.create_item("Tech-Crusher Bracelet"),
-        world.create_item("Key to Layer Two"),
-        world.create_item("Renew Bracelet"),
-        world.create_item("Key to Layer Three"),
-        world.create_item("Mystery Part Deux"),
-        world.create_item("Infinity Earring"),
-        world.create_item("Lv 6 - Shadowus"),
-        world.create_item("Deep Sea Key"),
-        world.create_item("Lv 6 - Wallus"),
-        world.create_item("Infinity Ring"),
-        world.create_item("Laser Barrier Parts"),
-        world.create_item("Lv 6 - Magic Atk Up"),
-        world.create_item("Ancient King's Necklace"),
-        world.create_item("Ancient King's Bracelet"),
-        world.create_item("Lv 6 - Previve"),
-        world.create_item("Ancient King's Earring"),
-        world.create_item("Brawler Elixir"),
-        world.create_item("Gravitic Earring"),
-        world.create_item("Eternity Bracelet"),
-        world.create_item("Gravitic Bracelet"),
-        world.create_item("Missile Upgrade Part A"),
-        world.create_item("Prismatic Cyclone Bracelet"),
-        world.create_item("Renew Ring"),
-        world.create_item("Mystery Part Gamma"),
-        world.create_item("Eternity Ring"),
-        world.create_item("Eternity Necklace"),
-        world.create_item("Life-Crusher Bracelet"),
-        world.create_item("Shield Badge"),
-        world.create_item("Lei"),
-        world.create_item("Infinity Bracelet"),
-        world.create_item("Infinity Necklace"),
-        world.create_item("Coating Part A"),
-        world.create_item("Renew Necklace"),
-        world.create_item("Monk Heart"),
-        world.create_item("Monk Heart"),
-        world.create_item("Prismatic Wind Bracelet"),
-        world.create_item("Himiko's Earring"),
-        world.create_item("Guardian Heart"),
-        world.create_item("Assassin Heart"),
-        world.create_item("Himiko's Necklace"),
-        world.create_item("Support Magic Heart"),
-        world.create_item("Ancient Emblem - Moon"),
-        world.create_item("Ancient Emblem - Sun"),
-        world.create_item("Ancient Emblem - Void"),
-        world.create_item("Sword Master Heart"),
-        world.create_item("Himiko's Bracelet"),
-        world.create_item("Nene's Bracelet"),
-        world.create_item("Nene's Necklace"),
-        world.create_item("Himiko's Ring"),
-        world.create_item("All-Heart"),
-        world.create_item("All-Heart"),
-        world.create_item("Lock-On Upgrade Part A"),
-        world.create_item("Epistle of the King Ghost"),
-        world.create_item("Lock-On Upgrade Part B"),
-        world.create_item("Stomach-Band"),
-        world.create_item("Medals x 30"),
-        world.create_item("Medals x 30"),
-        world.create_item("Bellybutton Ring of Earth"),
-        world.create_item("Mystery Part Un"),
-        world.create_item("Gold x 5000"),
-        world.create_item("Diamond-Encrusted Ring"),
-        world.create_item("Grand Tribes' Bracelet"),
-        world.create_item("Golden Poo"),
-        world.create_item("Golden Poo"),
-        world.create_item("Autograph Paper"),
-        world.create_item("Magic Crystal Earring"),
-        world.create_item("Stone-Be-Gone"),
-        world.create_item("Copper Necklace"),
-        world.create_item("Wind Ring"),
-        world.create_item("Ordeal Bracelet"),
-        world.create_item("Fire Necklace"),
-        world.create_item("Heatsink Parts"),
-        world.create_item("Medals x 13"),
-        world.create_item("Blizzard Dragon's Fang"),
-        world.create_item("Amethyst Dragon's Fang"),
-        world.create_item("Phantom Dragon's Fang"),
-        world.create_item("Autographed Manuscript"),
-        world.create_item("Sun Necklace"),
-        world.create_item("Mystery Part Trois"),
-    ]
+    itempool: list[Item] = []
+
+    if world.options.chestsanity:
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("HP Up Elixir"))
+        itempool.append(world.create_item("Mega Medicine"))
+        itempool.append(world.create_item("Mega Medicine"))
+        itempool.append(world.create_item("Mega Medicine"))
+        itempool.append(world.create_item("Mega Medicine"))
+        itempool.append(world.create_item("Mega Medicine"))
+        itempool.append(world.create_item("Ancient Warrior's Bracelet"))
+        itempool.append(world.create_item("Ancient Warrior's Bracelet"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("Magical Medicine"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("The Way of the Thief"))
+        itempool.append(world.create_item("Sapphire"))
+        itempool.append(world.create_item("Sapphire"))
+        itempool.append(world.create_item("Sapphire"))
+        itempool.append(world.create_item("Sapphire"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Sleep Powder"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Medals x 7"))
+        itempool.append(world.create_item("Ordeal Ring"))
+        itempool.append(world.create_item("Ordeal Ring"))
+        itempool.append(world.create_item("Ordeal Ring"))
+        itempool.append(world.create_item("Ordeal Ring"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Medals x 9"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Grand Shadow Crystal"))
+        itempool.append(world.create_item("Ordeal Earring"))
+        itempool.append(world.create_item("Ordeal Earring"))
+        itempool.append(world.create_item("Ordeal Earring"))
+        itempool.append(world.create_item("Ordeal Earring"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Medals x 3"))
+        itempool.append(world.create_item("Flame Bracelet"))
+        itempool.append(world.create_item("Flame Bracelet"))
+        itempool.append(world.create_item("Devee Idol"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Ultra Medicine"))
+        itempool.append(world.create_item("Invisibility Elixir"))
+        itempool.append(world.create_item("Invisibility Elixir"))
+        itempool.append(world.create_item("Invisibility Elixir"))
+        itempool.append(world.create_item("Invisibility Elixir"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Grand Ruby"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Mega Magical Medicine"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Medals x 8"))
+        itempool.append(world.create_item("Lv 3 - Winda"))
+        itempool.append(world.create_item("Lv 3 - Winda"))
+        itempool.append(world.create_item("Lv 3 - Winda"))
+        itempool.append(world.create_item("Lv 3 - Winda"))
+        itempool.append(world.create_item("Gold x 2000"))
+        itempool.append(world.create_item("Gold x 2000"))
+        itempool.append(world.create_item("Gold x 2000"))
+        itempool.append(world.create_item("Gold x 2000"))
+        itempool.append(world.create_item("Gold x 2000"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Broken Eternal Engine"))
+        itempool.append(world.create_item("Acorn Shoes"))
+        itempool.append(world.create_item("Eternal Engine Bracelet"))
+        itempool.append(world.create_item("Kimono Sash"))
+        itempool.append(world.create_item("Kimono Sash"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Thorn Branch"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Part of Eternal Engine"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Prismatic Crystal"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Wind"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Iridescent Cyclone"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Medicine"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Antidote"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Ruby"))
+        itempool.append(world.create_item("Stone Bracelet"))
+        itempool.append(world.create_item("Stone Bracelet"))
+        itempool.append(world.create_item("Stone Bracelet"))
+        itempool.append(world.create_item("Stone Bracelet"))
+        itempool.append(world.create_item("Lv 3 - Reflect"))
+        itempool.append(world.create_item("Mystery Part Alpha"))
+        itempool.append(world.create_item("Lv 3 - Anchor"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Gorgo Elixir"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Ancient Feather"))
+        itempool.append(world.create_item("Black Belt"))
+        itempool.append(world.create_item("Black Belt"))
+        itempool.append(world.create_item("Gravitic Ring"))
+        itempool.append(world.create_item("Eternity Earring"))
+        itempool.append(world.create_item("Lv 4 - Kelolon"))
+        itempool.append(world.create_item("Devee Elixir"))
+        itempool.append(world.create_item("Devee Elixir"))
+        itempool.append(world.create_item("Devee Elixir"))
+        itempool.append(world.create_item("Devee Elixir"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Grand Amethyst"))
+        itempool.append(world.create_item("Magic Elixir"))
+        itempool.append(world.create_item("Magic Elixir"))
+        itempool.append(world.create_item("Magic Elixir"))
+        itempool.append(world.create_item("Magic Elixir"))
+        itempool.append(world.create_item("Magic Elixir"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Grand Light Crystal"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Repeater Weed"))
+        itempool.append(world.create_item("Zephyr Chocolate"))
+        itempool.append(world.create_item("Bow Tie"))
+        itempool.append(world.create_item("Bow Tie"))
+        itempool.append(world.create_item("Bow Tie"))
+        itempool.append(world.create_item("Bow Tie"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 5"))
+        itempool.append(world.create_item("Medals x 10"))
+        itempool.append(world.create_item("Medals x 10"))
+        itempool.append(world.create_item("Medals x 10"))
+        itempool.append(world.create_item("Medals x 10"))
+        itempool.append(world.create_item("Poo Bracelet"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Cure-All"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Power-Swap Dart"))
+        itempool.append(world.create_item("Lv 6 - Groundus"))
+        itempool.append(world.create_item("Lv 5 - Waterus"))
+        itempool.append(world.create_item("Chain"))
+        itempool.append(world.create_item("Chain"))
+        itempool.append(world.create_item("Medals x 25"))
+        itempool.append(world.create_item("Grand Tribes' Necklace"))
+        itempool.append(world.create_item("Grand Tribes' Necklace"))
+        itempool.append(world.create_item("Alacrity Elixir"))
+        itempool.append(world.create_item("Mirror Earring"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Gold x 1000"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Flawless Sapphire"))
+        itempool.append(world.create_item("Scarf"))
+        itempool.append(world.create_item("Gem of Jibral"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("MP Boost Elixir"))
+        itempool.append(world.create_item("Generalist Heart"))
+        itempool.append(world.create_item("Generalist Heart"))
+        itempool.append(world.create_item("Generalist Heart"))
+        itempool.append(world.create_item("Generalist Heart"))
+        itempool.append(world.create_item("Generalist Heart"))
+        itempool.append(world.create_item("Mega MP Up Elixir"))
+        itempool.append(world.create_item("Mega MP Up Elixir"))
+        itempool.append(world.create_item("Mega MP Up Elixir"))
+        itempool.append(world.create_item("Mega MP Up Elixir"))
+        itempool.append(world.create_item("Mega MP Up Elixir"))
+        itempool.append(world.create_item("Magic Shoes"))
+        itempool.append(world.create_item("Magic Shoes"))
+        itempool.append(world.create_item("Magic Shoes"))
+        itempool.append(world.create_item("Magic Shoes"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Flawless Amethyst"))
+        itempool.append(world.create_item("Lv 6 - Quickus"))
+        itempool.append(world.create_item("Lv 6 - Quickus"))
+        itempool.append(world.create_item("Lv 6 - Quickus"))
+        itempool.append(world.create_item("Lv 6 - Zephyrus"))
+        itempool.append(world.create_item("Lv 6 - Zephyrus"))
+        itempool.append(world.create_item("Lv 6 - Zephyrus"))
+        itempool.append(world.create_item("Sahlia's Cookie"))
+        itempool.append(world.create_item("Sahlia's Cookie"))
+        itempool.append(world.create_item("Sahlia's Cookie"))
+        itempool.append(world.create_item("Sahlia's Cookie"))
+        itempool.append(world.create_item("Cookie Recipe"))
+        itempool.append(world.create_item("Cookie Recipe"))
+        itempool.append(world.create_item("Cookie Recipe"))
+        itempool.append(world.create_item("Cookie Recipe"))
+        itempool.append(world.create_item("Kelolon Necklace"))
+        itempool.append(world.create_item("Kelolon Necklace"))
+        itempool.append(world.create_item("Kelolon Necklace"))
+        itempool.append(world.create_item("Kelolon Necklace"))
+        itempool.append(world.create_item("Kelolon Necklace"))
+        itempool.append(world.create_item("Eternal Engine Necklace"))
+        itempool.append(world.create_item("Coating Part B"))
+        itempool.append(world.create_item("Ghost-Crusher Bracelet"))
+        itempool.append(world.create_item("Mega HP Up Elixir"))
+        itempool.append(world.create_item("Mega HP Up Elixir"))
+        itempool.append(world.create_item("Mega HP Up Elixir"))
+        itempool.append(world.create_item("Mega HP Up Elixir"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Ultra Magical Medicine"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Aurora Droplet"))
+        itempool.append(world.create_item("Fortification Elixir"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Medals x 2"))
+        itempool.append(world.create_item("Eyepatch"))
+        itempool.append(world.create_item("Forbidden Crystals"))
+        itempool.append(world.create_item("Forbidden Crystals"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Shadow Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Light Crystal"))
+        itempool.append(world.create_item("Missile Upgrade Part B"))
+        itempool.append(world.create_item("Mirror Bracelet"))
+        itempool.append(world.create_item("Special Gift Card"))
+        itempool.append(world.create_item("Special Gift Card"))
+        itempool.append(world.create_item("Fire Ring"))
+        itempool.append(world.create_item("Fire Ring"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Princess' Kiss"))
+        itempool.append(world.create_item("Deodorant"))
+        itempool.append(world.create_item("Deodorant"))
+        itempool.append(world.create_item("Deodorant"))
+        itempool.append(world.create_item("Deodorant"))
+        itempool.append(world.create_item("Deodorant"))
+        itempool.append(world.create_item("Lv 3 - Heala"))
+        itempool.append(world.create_item("Lv 3 - Heala"))
+        itempool.append(world.create_item("Mobility Balm"))
+        itempool.append(world.create_item("Mobility Balm"))
+        itempool.append(world.create_item("Mobility Balm"))
+        itempool.append(world.create_item("Mobility Balm"))
+        itempool.append(world.create_item("Mobility Balm"))
+        itempool.append(world.create_item("Ancient Phonograph"))
+        itempool.append(world.create_item("Ancient Phonograph"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Thorn Grass"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Kelolon Powder"))
+        itempool.append(world.create_item("Steadiness Salve"))
+        itempool.append(world.create_item("Steadiness Salve"))
+        itempool.append(world.create_item("Steadiness Salve"))
+        itempool.append(world.create_item("Steadiness Salve"))
+        itempool.append(world.create_item("Grand Tribes' Earring"))
+        itempool.append(world.create_item("Grand Tribes' Earring"))
+        itempool.append(world.create_item("Grand Tribes' Ring"))
+        itempool.append(world.create_item("Grand Tribes' Ring"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Mega Invisibility Elixir"))
+        itempool.append(world.create_item("Medals x 20"))
+        itempool.append(world.create_item("Body Builder's Elixir"))
+        itempool.append(world.create_item("Body Builder's Elixir"))
+        itempool.append(world.create_item("Banana"))
+        itempool.append(world.create_item("First-Aid Urn"))
+        itempool.append(world.create_item("War-Mage Elixir"))
+        itempool.append(world.create_item("War-Mage Elixir"))
+        itempool.append(world.create_item("Medals x 4"))
+        itempool.append(world.create_item("Medals x 4"))
+        itempool.append(world.create_item("Medals x 4"))
+        itempool.append(world.create_item("Medals x 4"))
+        itempool.append(world.create_item("Medals x 4"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Vitality Elixir"))
+        itempool.append(world.create_item("Dog Collar"))
+        itempool.append(world.create_item("Dog Collar"))
+        itempool.append(world.create_item("Dog Collar"))
+        itempool.append(world.create_item("Royal's Ring"))
+        itempool.append(world.create_item("Royal's Ring"))
+        itempool.append(world.create_item("Royal's Ring"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Thorn Vines"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Stout Garlic"))
+        itempool.append(world.create_item("Leather Belt"))
+        itempool.append(world.create_item("Leather Belt"))
+        itempool.append(world.create_item("Leather Belt"))
+        itempool.append(world.create_item("Leather Belt"))
+        itempool.append(world.create_item("Shield Earring"))
+        itempool.append(world.create_item("Water Earring"))
+        itempool.append(world.create_item("Water Earring"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Grand Emerald"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Ancient Fossil"))
+        itempool.append(world.create_item("Lv 4 - Resista"))
+        itempool.append(world.create_item("Lv 4 - Resista"))
+        itempool.append(world.create_item("Gold x 3000"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Grand Sapphire"))
+        itempool.append(world.create_item("Amethyst"))
+        itempool.append(world.create_item("Amethyst"))
+        itempool.append(world.create_item("Amethyst"))
+        itempool.append(world.create_item("Mental Surge"))
+        itempool.append(world.create_item("Mental Surge"))
+        itempool.append(world.create_item("Mental Surge"))
+        itempool.append(world.create_item("Shell Earring"))
+        itempool.append(world.create_item("Shell Badge"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Phoenix Talon"))
+        itempool.append(world.create_item("Barrier Magic Heart"))
+        itempool.append(world.create_item("Barrier Magic Heart"))
+        itempool.append(world.create_item("Barrier Magic Heart"))
+        itempool.append(world.create_item("Barrier Magic Heart"))
+        itempool.append(world.create_item("Barrier Magic Heart"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Gold x 100"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Phoenix Wing"))
+        itempool.append(world.create_item("Magical Fortification Elixir"))
+        itempool.append(world.create_item("Kelolon Elixir"))
+        itempool.append(world.create_item("Kelolon Elixir"))
+        itempool.append(world.create_item("Fireplace Key"))
+        itempool.append(world.create_item("Gold x 300"))
+        itempool.append(world.create_item("Gold x 300"))
+        itempool.append(world.create_item("Gold x 300"))
+        itempool.append(world.create_item("Stone Necklace"))
+        itempool.append(world.create_item("Stone Necklace"))
+        itempool.append(world.create_item("Stone Necklace"))
+        itempool.append(world.create_item("Bellybutton Ring of Fire"))
+        itempool.append(world.create_item("Bellybutton Ring of Fire"))
+        itempool.append(world.create_item("Creature Compendium"))
+        itempool.append(world.create_item("Lv 1 - Flare"))
+        itempool.append(world.create_item("Stone Earring"))
+        itempool.append(world.create_item("Cross Trainers"))
+        itempool.append(world.create_item("Cross Trainers"))
+        itempool.append(world.create_item("Stone Ring"))
+        itempool.append(world.create_item("Stone Ring"))
+        itempool.append(world.create_item("Emerald"))
+        itempool.append(world.create_item("Emerald"))
+        itempool.append(world.create_item("Fresh Garlic"))
+        itempool.append(world.create_item("Fresh Garlic"))
+        itempool.append(world.create_item("Gold x 200"))
+        itempool.append(world.create_item("Copper Bracelet"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Gold x 500"))
+        itempool.append(world.create_item("Copper Earring"))
+        itempool.append(world.create_item("Bellybutton Ring of Water"))
+        itempool.append(world.create_item("No-Ghost Device"))
+        itempool.append(world.create_item("No-Ghost Device"))
+        itempool.append(world.create_item("Ancient Warrior's Necklace"))
+        itempool.append(world.create_item("Ancient Warrior's Necklace"))
+        itempool.append(world.create_item("Ancient Warrior's Necklace"))
+        itempool.append(world.create_item("Lv 1 - Shine"))
+        itempool.append(world.create_item("Lv 5 - Slowus"))
+        itempool.append(world.create_item("Lv 6 - Trapfloorus"))
+        itempool.append(world.create_item("Ancient Warrior's Earring"))
+        itempool.append(world.create_item("Ancient Warrior's Earring"))
+        itempool.append(world.create_item("Head Doctor's Office Key"))
+        itempool.append(world.create_item("Silver Ring"))
+        itempool.append(world.create_item("Silver Bracelet"))
+        itempool.append(world.create_item("Magic Crystal Ring"))
+        itempool.append(world.create_item("Safe Key"))
+        itempool.append(world.create_item("Black Magic Heart"))
+        itempool.append(world.create_item("Black Magic Heart"))
+        itempool.append(world.create_item("Black Magic Heart"))
+        itempool.append(world.create_item("White Magic Heart"))
+        itempool.append(world.create_item("White Magic Heart"))
+        itempool.append(world.create_item("Silver Necklace"))
+        itempool.append(world.create_item("Magic Crystal Necklace"))
+        itempool.append(world.create_item("Lv 5 - Shellus"))
+        itempool.append(world.create_item("Treasure Chest Key"))
+        itempool.append(world.create_item("Poison Powder"))
+        itempool.append(world.create_item("Poison Powder"))
+        itempool.append(world.create_item("Poison Powder"))
+        itempool.append(world.create_item("Poison Powder"))
+        itempool.append(world.create_item("Silver Earring"))
+        itempool.append(world.create_item("Magic Crystal Bracelet"))
+        itempool.append(world.create_item("Medals x 6"))
+        itempool.append(world.create_item("Medals x 6"))
+        itempool.append(world.create_item("Hexagonal Crystal"))
+        itempool.append(world.create_item("Lv 3 - Flara"))
+        itempool.append(world.create_item("Water Necklace"))
+        itempool.append(world.create_item("Fish-Shaped Key"))
+        itempool.append(world.create_item("Flip-Flops"))
+        itempool.append(world.create_item("Earth Bracelet"))
+        itempool.append(world.create_item("Death Earring"))
+        itempool.append(world.create_item("Spirit of the Elder Tree"))
+        itempool.append(world.create_item("Water Ring"))
+        itempool.append(world.create_item("Lv 4 - Shina"))
+        itempool.append(world.create_item("Earth Necklace"))
+        itempool.append(world.create_item("Wind Earring"))
+        itempool.append(world.create_item("Earth Ring"))
+        itempool.append(world.create_item("Gabo Leaf"))
+        itempool.append(world.create_item("Gabo Leaf"))
+        itempool.append(world.create_item("Gabo Leaf"))
+        itempool.append(world.create_item("Wind Bracelet"))
+        itempool.append(world.create_item("Lv 2 - Dizzy"))
+        itempool.append(world.create_item("Lv 2 - Resist"))
+        itempool.append(world.create_item("Lv 5 - Windus"))
+        itempool.append(world.create_item("Medals x 40"))
+        itempool.append(world.create_item("Ordeal Necklace"))
+        itempool.append(world.create_item("Earth Earring"))
+        itempool.append(world.create_item("Spark Dragon's Fang"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Ruby"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Flawless Emerald"))
+        itempool.append(world.create_item("Lv 4 - Cure Paralysis"))
+        itempool.append(world.create_item("Fire Earring"))
+        itempool.append(world.create_item("Wind Necklace"))
+        itempool.append(world.create_item("Wind Necklace"))
+        itempool.append(world.create_item("Water Bracelet"))
+        itempool.append(world.create_item("Water Bracelet"))
+        itempool.append(world.create_item("Jibral Ring"))
+        itempool.append(world.create_item("Shabby Book"))
+        itempool.append(world.create_item("Jibral Earring"))
+        itempool.append(world.create_item("Lv 4 - Trapfloora"))
+        itempool.append(world.create_item("Lv 4 - Shadowa"))
+        itempool.append(world.create_item("Elevator Key"))
+        itempool.append(world.create_item("Jibral Bracelet"))
+        itempool.append(world.create_item("Supermetal Necklace"))
+        itempool.append(world.create_item("Supermetal Earring"))
+        itempool.append(world.create_item("Shoes of the Ancients"))
+        itempool.append(world.create_item("Bellybutton Ring of Wind"))
+        itempool.append(world.create_item("Stone Shoes"))
+        itempool.append(world.create_item("Stone Shoes"))
+        itempool.append(world.create_item("Ancient Sorcerer's Necklace"))
+        itempool.append(world.create_item("Moody Dragon's Fang"))
+        itempool.append(world.create_item("Crystal Ring"))
+        itempool.append(world.create_item("Crystal Ring"))
+        itempool.append(world.create_item("Renew Earring"))
+        itempool.append(world.create_item("Shoes of Hermes"))
+        itempool.append(world.create_item("Ballet Shoes"))
+        itempool.append(world.create_item("Ballet Shoes"))
+        itempool.append(world.create_item("Lv 5 - Shieldus"))
+        itempool.append(world.create_item("Mystery Part Beta"))
+        itempool.append(world.create_item("Golden Eternal Engine"))
+        itempool.append(world.create_item("Medals x 15"))
+        itempool.append(world.create_item("Medals x 15"))
+        itempool.append(world.create_item("Kerchief"))
+        itempool.append(world.create_item("Crystal Bracelet"))
+        itempool.append(world.create_item("Crystal Bracelet"))
+        itempool.append(world.create_item("Belt of Hermes"))
+        itempool.append(world.create_item("Belt of Hermes"))
+        itempool.append(world.create_item("Ancient Warrior's Ring"))
+        itempool.append(world.create_item("Ancient Warrior's Ring"))
+        itempool.append(world.create_item("Champion's Belt"))
+        itempool.append(world.create_item("Lv 5 - Flarus"))
+        itempool.append(world.create_item("Mirror Ring"))
+        itempool.append(world.create_item("Lv 5 - Regenera"))
+        itempool.append(world.create_item("Lv 6 - Resistus"))
+        itempool.append(world.create_item("Lv 6 - Cure-All"))
+        itempool.append(world.create_item("Lv 6 - Extractus"))
+        itempool.append(world.create_item("Lv 5 - Erase"))
+        itempool.append(world.create_item("Lv 5 - Healus"))
+        itempool.append(world.create_item("Lv 5 - Reflecta"))
+        itempool.append(world.create_item("Lv 5 - Paralyze"))
+        itempool.append(world.create_item("Lv 5 - HP Max Up"))
+        itempool.append(world.create_item("Mirror Necklace"))
+        itempool.append(world.create_item("Ribbon"))
+        itempool.append(world.create_item("Crystal Earring"))
+        itempool.append(world.create_item("Lv 6 - Curse"))
+        itempool.append(world.create_item("Flower Shard"))
+        itempool.append(world.create_item("Sacred Tree Shard"))
+        itempool.append(world.create_item("Gravitic Necklace"))
+        itempool.append(world.create_item("Magic Life-Crusher Bracelet"))
+        itempool.append(world.create_item("Ancient King's Ring"))
+        itempool.append(world.create_item("Shadowstep Shoes"))
+        itempool.append(world.create_item("Medals x 50"))
+        itempool.append(world.create_item("Gold x 10000"))
+        itempool.append(world.create_item("Weapon Parts"))
+        itempool.append(world.create_item("Key to Layer One"))
+        itempool.append(world.create_item("Tech-Crusher Bracelet"))
+        itempool.append(world.create_item("Key to Layer Two"))
+        itempool.append(world.create_item("Renew Bracelet"))
+        itempool.append(world.create_item("Key to Layer Three"))
+        itempool.append(world.create_item("Mystery Part Deux"))
+        itempool.append(world.create_item("Infinity Earring"))
+        itempool.append(world.create_item("Lv 6 - Shadowus"))
+        itempool.append(world.create_item("Deep Sea Key"))
+        itempool.append(world.create_item("Lv 6 - Wallus"))
+        itempool.append(world.create_item("Infinity Ring"))
+        itempool.append(world.create_item("Laser Barrier Parts"))
+        itempool.append(world.create_item("Lv 6 - Magic Atk Up"))
+        itempool.append(world.create_item("Ancient King's Necklace"))
+        itempool.append(world.create_item("Ancient King's Bracelet"))
+        itempool.append(world.create_item("Lv 6 - Previve"))
+        itempool.append(world.create_item("Ancient King's Earring"))
+        itempool.append(world.create_item("Brawler Elixir"))
+        itempool.append(world.create_item("Gravitic Earring"))
+        itempool.append(world.create_item("Eternity Bracelet"))
+        itempool.append(world.create_item("Gravitic Bracelet"))
+        itempool.append(world.create_item("Missile Upgrade Part A"))
+        itempool.append(world.create_item("Prismatic Cyclone Bracelet"))
+        itempool.append(world.create_item("Renew Ring"))
+        itempool.append(world.create_item("Mystery Part Gamma"))
+        itempool.append(world.create_item("Eternity Ring"))
+        itempool.append(world.create_item("Eternity Necklace"))
+        itempool.append(world.create_item("Life-Crusher Bracelet"))
+        itempool.append(world.create_item("Shield Badge"))
+        itempool.append(world.create_item("Lei"))
+        itempool.append(world.create_item("Infinity Bracelet"))
+        itempool.append(world.create_item("Infinity Necklace"))
+        itempool.append(world.create_item("Coating Part A"))
+        itempool.append(world.create_item("Renew Necklace"))
+        itempool.append(world.create_item("Monk Heart"))
+        itempool.append(world.create_item("Monk Heart"))
+        itempool.append(world.create_item("Prismatic Wind Bracelet"))
+        itempool.append(world.create_item("Himiko's Earring"))
+        itempool.append(world.create_item("Guardian Heart"))
+        itempool.append(world.create_item("Assassin Heart"))
+        itempool.append(world.create_item("Himiko's Necklace"))
+        itempool.append(world.create_item("Support Magic Heart"))
+        itempool.append(world.create_item("Ancient Emblem - Moon"))
+        itempool.append(world.create_item("Ancient Emblem - Sun"))
+        itempool.append(world.create_item("Ancient Emblem - Void"))
+        itempool.append(world.create_item("Sword Master Heart"))
+        itempool.append(world.create_item("Himiko's Bracelet"))
+        itempool.append(world.create_item("Nene's Bracelet"))
+        itempool.append(world.create_item("Nene's Necklace"))
+        itempool.append(world.create_item("Himiko's Ring"))
+        itempool.append(world.create_item("All-Heart"))
+        itempool.append(world.create_item("All-Heart"))
+        itempool.append(world.create_item("Lock-On Upgrade Part A"))
+        itempool.append(world.create_item("Epistle of the King Ghost"))
+        itempool.append(world.create_item("Lock-On Upgrade Part B"))
+        itempool.append(world.create_item("Stomach-Band"))
+        itempool.append(world.create_item("Medals x 30"))
+        itempool.append(world.create_item("Medals x 30"))
+        itempool.append(world.create_item("Bellybutton Ring of Earth"))
+        itempool.append(world.create_item("Mystery Part Un"))
+        itempool.append(world.create_item("Gold x 5000"))
+        itempool.append(world.create_item("Diamond-Encrusted Ring"))
+        itempool.append(world.create_item("Grand Tribes' Bracelet"))
+        itempool.append(world.create_item("Golden Poo"))
+        itempool.append(world.create_item("Golden Poo"))
+        itempool.append(world.create_item("Autograph Paper"))
+        itempool.append(world.create_item("Magic Crystal Earring"))
+        itempool.append(world.create_item("Stone-Be-Gone"))
+        itempool.append(world.create_item("Copper Necklace"))
+        itempool.append(world.create_item("Wind Ring"))
+        itempool.append(world.create_item("Ordeal Bracelet"))
+        itempool.append(world.create_item("Fire Necklace"))
+        itempool.append(world.create_item("Heatsink Parts"))
+        itempool.append(world.create_item("Medals x 13"))
+        itempool.append(world.create_item("Blizzard Dragon's Fang"))
+        itempool.append(world.create_item("Amethyst Dragon's Fang"))
+        itempool.append(world.create_item("Phantom Dragon's Fang"))
+        itempool.append(world.create_item("Autographed Manuscript"))
+        itempool.append(world.create_item("Sun Necklace"))
+        itempool.append(world.create_item("Mystery Part Trois"))
 
     number_of_items = len(itempool)
     number_of_unfilled_locations = len(world.multiworld.get_unfilled_locations(world.player))

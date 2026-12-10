@@ -170,299 +170,155 @@ def create_and_connect_regions(world: BlueDragonWorld) -> None:
 
 
 def create_all_regions(world: BlueDragonWorld) -> None:
-    tv = Region("Talta Village", world.player, world.multiworld)
-    stc_w = Region("Sheep Tribe Camp - Wilderness", world.player, world.multiworld)
-    lv = Region("Lago Village", world.player, world.multiworld)
-    stc_f = Region("Sheep Tribe Camp - Forest", world.player, world.multiworld)
-    mcs = Region("Mechat Crash Site", world.player, world.multiworld)
-    mt = Region("Mural Town", world.player, world.multiworld)
-    tvc = Region("Talta Village Camp", world.player, world.multiworld)
-    jct_bt = Region("Jibral Castle Town - Bell Tower", world.player, world.multiworld)
-    jct = Region("Jibral Castle Town", world.player, world.multiworld)
-    jct_cg = Region("Jibral Castle Town - Castle Gate", world.player, world.multiworld)
-    jc_bh = Region("Jibral Castle - Basement Hallway", world.player, world.multiworld)
-    jc_ic = Region("Jibral Castle - Inner Courtyard", world.player, world.multiworld)
-    av = Region("Alumaru Village", world.player, world.multiworld)
-    bt = Region("Baroy Town", world.player, world.multiworld)
-    bt_gr = Region("Baroy Town - Gate Room", world.player, world.multiworld)
-    bt_tb = Region("Baroy Town - Temple Basement", world.player, world.multiworld)
-    pt = Region("Pachess Town", world.player, world.multiworld)
-    dv = Region("Devour Village", world.player, world.multiworld)
-    nv = Region("Noluta Village", world.player, world.multiworld)
-    kv = Region("Kelaso Village", world.player, world.multiworld)
-    kv_u = Region("Kelaso Village - Underground", world.player, world.multiworld)
-    mrc = Region("Mecha Robo Cube", world.player, world.multiworld)
-    stc_lm = Region("Sheep Tribe Camp - Lal Mountains", world.player, world.multiworld)
-    jc_1fgh = Region("Jibral Castle - 1F Great Hall", world.player, world.multiworld)
-    lv_vch_b = Region("Lago Village - Village Chief's House - Basement", world.player, world.multiworld)
-    lv_omh = Region("Lago Village - Old Man's House", world.player, world.multiworld)
-    lv_ph_1f = Region("Lago Village - Plant-Lover's House - 1F", world.player, world.multiworld)
-    lv_th = Region("Lago Village - Town Hall", world.player, world.multiworld)
-    lv_mh_1f = Region("Lago Village - Marumaro's House - 1F", world.player, world.multiworld)
-    tv_ph = Region("Talta Village - Private House", world.player, world.multiworld)
-    tv_sh = Region("Talta Village - Shu's House", world.player, world.multiworld)
-    tv_jh_1f = Region("Talta Village - Jiro's House - 1F", world.player, world.multiworld)
-    tv_jh_2f = Region("Talta Village - Jiro's House - 2F", world.player, world.multiworld)
-    tv_kh_1f = Region("Talta Village - Kluke's House - 1F", world.player, world.multiworld)
-    tv_is = Region("Talta Village - Item Shop", world.player, world.multiworld)
-    jct_bt_sr = Region("Jibral Castle Town - Bell Tower - Shady Room", world.player, world.multiworld)
-    jct_bt_hbtf = Region("Jibral Castle Town - Bell Tower - House by the Fountain", world.player, world.multiworld)
-    jct_bt_bo = Region("Jibral Castle Town - Bell Tower - Bodyguard's Office", world.player, world.multiworld)
-    jct_bt_vw = Region("Jibral Castle Town - Bell Tower - Vase Workshop", world.player, world.multiworld)
-    jct_bt_saas = Region("Jibral Castle Town - Bell Tower - Spell and Accessory Shop", world.player, world.multiworld)
-    jct_bt_i_1f = Region("Jibral Castle Town - Bell Tower - Inn - 1F", world.player, world.multiworld)
-    jct_bt_i_2f = Region("Jibral Castle Town - Bell Tower - Inn - 2F", world.player, world.multiworld)
-    jct_bt_is = Region("Jibral Castle Town - Bell Tower - Item Shop", world.player, world.multiworld)
-    jct_bt_cj = Region("Jibral Castle Town - Bell Tower - Cafe Jibral", world.player, world.multiworld)
-    jc_1fgh_k = Region("Jibral Castle - 1F Great Hall - Kitchen", world.player, world.multiworld)
-    jc_1fgh_gq = Region("Jibral Castle - 1F Great Hall - Guest Quarters", world.player, world.multiworld)
-    jc_1fgh_bwq = Region("Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters", world.player, world.multiworld)
-    jc_1fgh_mosh = Region("Jibral Castle - 1F Great Hall - Minister of State's Hall", world.player, world.multiworld)
-    jc_1fgh_smh = Region("Jibral Castle - 1F Great Hall - Senior Minister's Hall", world.player, world.multiworld)
-    jc_1fgh_zq = Region("Jibral Castle - 1F Great Hall - Zola's Quarters", world.player, world.multiworld)
-    jc_1fgh_kq = Region("Jibral Castle - 1F Great Hall - King's Quarters", world.player, world.multiworld)
-    jc_1fgh_swq = Region("Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters", world.player, world.multiworld)
-    jc_1fgh_eel = Region("Jibral Castle - 1F Great Hall - Eternal Engine Lab", world.player, world.multiworld)
-    jc_1fgh_l = Region("Jibral Castle - 1F Great Hall - Lounge", world.player, world.multiworld)
-    av_sfh = Region("Alumaru Village - Sura-Sura's Friend's House", world.player, world.multiworld)
-    av_sh = Region("Alumaru Village - Scholar's House", world.player, world.multiworld)
-    av_i_2f = Region("Alumaru Village - Inn - 2F", world.player, world.multiworld)
-    bt_wr_1f = Region("Baroy Town - Waiting Room - 1F", world.player, world.multiworld)
-    bt_wr_2f = Region("Baroy Town - Waiting Room - 2F", world.player, world.multiworld)
-    bt_hnt = Region("Baroy Town - House Near Temple", world.player, world.multiworld)
-    bt_hbgs = Region("Baroy Town - House by General Store", world.player, world.multiworld)
-    bt_rg = Region("Baroy Town - Rebuilding Garage", world.player, world.multiworld)
-    bt_i_2f = Region("Baroy Town - Inn - 2F", world.player, world.multiworld)
-    bt_mr = Region("Baroy Town - Maintenance Room", world.player, world.multiworld)
-    bt_cr = Region("Baroy Town - Control Room", world.player, world.multiworld)
-    pt_ph = Region("Pachess Town - Pacifist's House", world.player, world.multiworld)
-    pt_mbh = Region("Pachess Town - Mr. Bederay's House", world.player, world.multiworld)
-    pt_lfh = Region("Pachess Town - Large Family's House", world.player, world.multiworld)
-    pt_i = Region("Pachess Town - Inn", world.player, world.multiworld)
-    pt_eh = Region("Pachess Town - Elder's House", world.player, world.multiworld)
-    dv_olh_1f = Region("Devour Village - Old Lady's House - 1F", world.player, world.multiworld)
-    dv_olh_2f = Region("Devour Village - Old Lady's House - 2F", world.player, world.multiworld)
-    dv_i = Region("Devour Village - Inn", world.player, world.multiworld)
-    dv_ph = Region("Devour Village - Private House", world.player, world.multiworld)
-    dv_ph_vo = Region("Devour Village - Private House - Village Outskirts", world.player, world.multiworld)
-    nv_omh = Region("Noluta Village - Old Man's House", world.player, world.multiworld)
-    nv_fh = Region("Noluta Village - Frado's House", world.player, world.multiworld)
-    nv_i = Region("Noluta Village - Inn", world.player, world.multiworld)
-    kv_fh = Region("Kelaso Village - Feenu's House", world.player, world.multiworld)
-    kv_i = Region("Kelaso Village - Inn", world.player, world.multiworld)
-    kv_kl = Region("Kelaso Village - Kelaso Lodge", world.player, world.multiworld)
-    nv_is = Region("Noluta Village - Item Shop", world.player, world.multiworld)
-    nv_saas = Region("Noluta Village - Spell and Accessory Shop", world.player, world.multiworld)
-    pt_bfh = Region("Pachess Town - Big Family's House", world.player, world.multiworld)
-    tv_i = Region("Talta Village - Inn", world.player, world.multiworld)
-    jct_i_2f = Region("Jibral Castle Town - Inn - 2F", world.player, world.multiworld)
-    ar_c = Region("Ancient Ruins - Caverns", world.player, world.multiworld)
-    ff = Region("Flying Fortress", world.player, world.multiworld)
-    lw_e = Region("Lot Wilderness - East", world.player, world.multiworld)
-    lw_w = Region("Lot Wilderness - West", world.player, world.multiworld)
-    dm_1f = Region("Drill Machine - 1F", world.player, world.multiworld)
-    dm_2f = Region("Drill Machine - 2F", world.player, world.multiworld)
-    ahr_1f = Region("Ancient Hospital Ruins - 1F", world.player, world.multiworld)
-    ahr_2f = Region("Ancient Hospital Ruins - 2F", world.player, world.multiworld)
-    hdr = Region("Head Doctor's Room", world.player, world.multiworld)
-    ahr_3f = Region("Ancient Hospital Ruins - 3F", world.player, world.multiworld)
-    ahr_h = Region("Ancient Hospital Ruins - Hall", world.player, world.multiworld)
-    ahr_ur = Region("Ancient Hospital Ruins - Urn Room", world.player, world.multiworld)
-    ahr_e = Region("Ancient Hospital Ruins - Entrance", world.player, world.multiworld)
-    uc = Region("Undersea Caverns", world.player, world.multiworld)
-    fotd = Region("Forest of the Dead", world.player, world.multiworld)
-    gm = Region("Gul Mountains", world.player, world.multiworld)
-    mv_w = Region("Mural Valley - West", world.player, world.multiworld)
-    mv_e = Region("Mural Valley - East", world.player, world.multiworld)
-    rtj = Region("Road to Jibral", world.player, world.multiworld)
-    ff_1f = Region("Flying Fortress - 1F", world.player, world.multiworld)
-    ff_2f = Region("Flying Fortress - 2F", world.player, world.multiworld)
-    lf = Region("Laser Field", world.player, world.multiworld)
-    ur = Region("Underground River", world.player, world.multiworld)
-    af = Region("Ancient Factory", world.player, world.multiworld)
-    wh = Region("Wire Highlands", world.player, world.multiworld)
-    ap_m = Region("Ancient Prison - Moat", world.player, world.multiworld)
-    pt_u = Region("Pachess Town - Underground", world.player, world.multiworld)
-    nf_1fh = Region("Nene's Fortress - 1F Hallway", world.player, world.multiworld)
-    nf_2fh = Region("Nene's Fortress - 2F Hallway", world.player, world.multiworld)
-    nf_3fh = Region("Nene's Fortress - 3F Hallway", world.player, world.multiworld)
-    nf_4fh = Region("Nene's Fortress - 4F Hallway", world.player, world.multiworld)
-    nf_5fh = Region("Nene's Fortress - 5F Hallway", world.player, world.multiworld)
-    df = Region("Devour Forest", world.player, world.multiworld)
-    ar_f = Region("Ancient Ruins - Forest", world.player, world.multiworld)
-    sc_l1 = Region("Sea Cube - Level 1", world.player, world.multiworld)
-    sc_l2 = Region("Sea Cube - Level 2", world.player, world.multiworld)
-    sc_l3 = Region("Sea Cube - Level 3", world.player, world.multiworld)
-    sc_da = Region("Sea Cube - Deepest Area", world.player, world.multiworld)
-    sc_h = Region("Sea Cube - Hall", world.player, world.multiworld)
-    mb_1f = Region("Mecha Base - 1F", world.player, world.multiworld)
-    mb_2f = Region("Mecha Base - 2F", world.player, world.multiworld)
-    mb_3f = Region("Mecha Base - 3F", world.player, world.multiworld)
-    mb_4f = Region("Mecha Base - 4F", world.player, world.multiworld)
-    mb_tf = Region("Mecha Base - Top Floor", world.player, world.multiworld)
-    umb_1f = Region("Upper Mecha Base - 1F", world.player, world.multiworld)
-    umb_2f = Region("Upper Mecha Base - 2F", world.player, world.multiworld)
-    umb_3f = Region("Upper Mecha Base - 3F", world.player, world.multiworld)
-    umb_4f = Region("Upper Mecha Base - 4F", world.player, world.multiworld)
-    umb_tf = Region("Upper Mecha Base - Top Floor", world.player, world.multiworld)
-    pc = Region("Primitive Cube", world.player, world.multiworld)
-    pc_l1 = Region("Primitive Cube - Level 1", world.player, world.multiworld)
-    pc_l2 = Region("Primitive Cube - Level 2", world.player, world.multiworld)
-    pc_cc = Region("Primitive Cube - Cauldron Chamber", world.player, world.multiworld)
-    ar = Region("Aurora Ruins", world.player, world.multiworld)
-    ef_c = Region("Exile Forest - Caverns", world.player, world.multiworld)
-    ts_1b = Region("Treasure Storehouse - 1B", world.player, world.multiworld)
-    ts_2b = Region("Treasure Storehouse - 2B", world.player, world.multiworld)
-    ts = Region("Treasure Storehouse", world.player, world.multiworld)
-    wm = Region("World Map", world.player, world.multiworld)
+    regions: set[Region] = set()
 
-    regions = [
-        tv,
-        stc_w,
-        lv,
-        stc_f,
-        mcs,
-        mt,
-        tvc,
-        jct_bt,
-        jct,
-        jct_cg,
-        jc_bh,
-        jc_ic,
-        av,
-        bt,
-        bt_gr,
-        bt_tb,
-        pt,
-        dv,
-        nv,
-        kv,
-        kv_u,
-        mrc,
-        stc_lm,
-        jc_1fgh,
-        lv_vch_b,
-        lv_omh,
-        lv_ph_1f,
-        lv_th,
-        lv_mh_1f,
-        tv_ph,
-        tv_sh,
-        tv_jh_1f,
-        tv_jh_2f,
-        tv_kh_1f,
-        tv_is,
-        jct_bt_sr,
-        jct_bt_hbtf,
-        jct_bt_bo,
-        jct_bt_vw,
-        jct_bt_saas,
-        jct_bt_i_1f,
-        jct_bt_i_2f,
-        jct_bt_is,
-        jct_bt_cj,
-        jc_1fgh_k,
-        jc_1fgh_gq,
-        jc_1fgh_bwq,
-        jc_1fgh_mosh,
-        jc_1fgh_smh,
-        jc_1fgh_zq,
-        jc_1fgh_kq,
-        jc_1fgh_swq,
-        jc_1fgh_eel,
-        jc_1fgh_l,
-        av_sfh,
-        av_sh,
-        av_i_2f,
-        bt_wr_1f,
-        bt_wr_2f,
-        bt_hnt,
-        bt_hbgs,
-        bt_rg,
-        bt_i_2f,
-        bt_mr,
-        bt_cr,
-        pt_ph,
-        pt_mbh,
-        pt_lfh,
-        pt_i,
-        pt_eh,
-        dv_olh_1f,
-        dv_olh_2f,
-        dv_i,
-        dv_ph,
-        dv_ph_vo,
-        nv_omh,
-        nv_fh,
-        nv_i,
-        kv_fh,
-        kv_i,
-        kv_kl,
-        nv_is,
-        nv_saas,
-        pt_bfh,
-        tv_i,
-        jct_i_2f,
-        ar_c,
-        ff,
-        lw_e,
-        lw_w,
-        dm_1f,
-        dm_2f,
-        ahr_1f,
-        ahr_2f,
-        hdr,
-        ahr_3f,
-        ahr_h,
-        ahr_ur,
-        ahr_e,
-        uc,
-        fotd,
-        gm,
-        mv_w,
-        mv_e,
-        rtj,
-        ff_1f,
-        ff_2f,
-        lf,
-        ur,
-        af,
-        wh,
-        ap_m,
-        pt_u,
-        nf_1fh,
-        nf_2fh,
-        nf_3fh,
-        nf_4fh,
-        nf_5fh,
-        df,
-        ar_f,
-        sc_l1,
-        sc_l2,
-        sc_l3,
-        sc_da,
-        sc_h,
-        mb_1f,
-        mb_2f,
-        mb_3f,
-        mb_4f,
-        mb_tf,
-        umb_1f,
-        umb_2f,
-        umb_3f,
-        umb_4f,
-        umb_tf,
-        pc,
-        pc_l1,
-        pc_l2,
-        pc_cc,
-        ar,
-        ef_c,
-        ts_1b,
-        ts_2b,
-        ts,
-        wm,
-    ]
+    if world.options.chestsanity:
+        regions.add(Region("Talta Village", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Wilderness", world.player, world.multiworld))
+        regions.add(Region("Lago Village", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Forest", world.player, world.multiworld))
+        regions.add(Region("Mechat Crash Site", world.player, world.multiworld))
+        regions.add(Region("Mural Town", world.player, world.multiworld))
+        regions.add(Region("Talta Village Camp", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Castle Gate", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - Basement Hallway", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - Inner Courtyard", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village", world.player, world.multiworld))
+        regions.add(Region("Baroy Town", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Gate Room", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Temple Basement", world.player, world.multiworld))
+        regions.add(Region("Pachess Town", world.player, world.multiworld))
+        regions.add(Region("Devour Village", world.player, world.multiworld))
+        regions.add(Region("Noluta Village", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Underground", world.player, world.multiworld))
+        regions.add(Region("Mecha Robo Cube", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Lal Mountains", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Village Chief's House - Basement", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Old Man's House", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Plant-Lover's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Town Hall", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Marumaro's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Private House", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Shu's House", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Jiro's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Jiro's House - 2F", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Kluke's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Shady Room", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - House by the Fountain", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Bodyguard's Office", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Vase Workshop", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Spell and Accessory Shop", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 1F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Cafe Jibral", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Kitchen", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Guest Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Minister of State's Hall", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Senior Minister's Hall", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Zola's Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - King's Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Eternal Engine Lab", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Lounge", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Sura-Sura's Friend's House", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Scholar's House", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Waiting Room - 1F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Waiting Room - 2F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - House Near Temple", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - House by General Store", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Rebuilding Garage", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Maintenance Room", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Control Room", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Pacifist's House", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Mr. Bederay's House", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Large Family's House", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Inn", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Elder's House", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Old Lady's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Old Lady's House - 2F", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Private House", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Private House - Village Outskirts", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Old Man's House", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Frado's House", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Feenu's House", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Kelaso Lodge", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Spell and Accessory Shop", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Big Family's House", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Ancient Ruins - Caverns", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress", world.player, world.multiworld))
+        regions.add(Region("Lot Wilderness - East", world.player, world.multiworld))
+        regions.add(Region("Lot Wilderness - West", world.player, world.multiworld))
+        regions.add(Region("Drill Machine - 1F", world.player, world.multiworld))
+        regions.add(Region("Drill Machine - 2F", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 1F", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 2F", world.player, world.multiworld))
+        regions.add(Region("Head Doctor's Room", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 3F", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Hall", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Urn Room", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Entrance", world.player, world.multiworld))
+        regions.add(Region("Undersea Caverns", world.player, world.multiworld))
+        regions.add(Region("Forest of the Dead", world.player, world.multiworld))
+        regions.add(Region("Gul Mountains", world.player, world.multiworld))
+        regions.add(Region("Mural Valley - West", world.player, world.multiworld))
+        regions.add(Region("Mural Valley - East", world.player, world.multiworld))
+        regions.add(Region("Road to Jibral", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress - 1F", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress - 2F", world.player, world.multiworld))
+        regions.add(Region("Laser Field", world.player, world.multiworld))
+        regions.add(Region("Underground River", world.player, world.multiworld))
+        regions.add(Region("Ancient Factory", world.player, world.multiworld))
+        regions.add(Region("Wire Highlands", world.player, world.multiworld))
+        regions.add(Region("Ancient Prison - Moat", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Underground", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 1F Hallway", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 2F Hallway", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 3F Hallway", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 4F Hallway", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 5F Hallway", world.player, world.multiworld))
+        regions.add(Region("Devour Forest", world.player, world.multiworld))
+        regions.add(Region("Ancient Ruins - Forest", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Level 1", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Level 2", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Level 3", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Deepest Area", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Hall", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 1F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 2F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 3F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 4F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - Top Floor", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 1F", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 2F", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 3F", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 4F", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - Top Floor", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Level 1", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Level 2", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Cauldron Chamber", world.player, world.multiworld))
+        regions.add(Region("Aurora Ruins", world.player, world.multiworld))
+        regions.add(Region("Exile Forest - Caverns", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse - 1B", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse - 2B", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse", world.player, world.multiworld))
+        regions.add(Region("World Map", world.player, world.multiworld))
+
 
     world.multiworld.regions += regions
 

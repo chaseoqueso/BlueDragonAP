@@ -25,8 +25,10 @@ def create_item_with_correct_classification(world: BlueDragonWorld, name: str) -
     return BlueDragonItem(name, classification, ITEM_NAME_TO_ID[name], world.player)
 
 def create_all_items(world: BlueDragonWorld) -> None:
-    itempool: list[Item] = [
-    ]
+    itempool: list[Item] = []
+
+    if world.options.chestsanity:
+        pass
 
     number_of_items = len(itempool)
     number_of_unfilled_locations = len(world.multiworld.get_unfilled_locations(world.player))

@@ -25,6 +25,11 @@ def create_and_connect_regions(world: BlueDragonWorld) -> None:
 
 
 def create_all_regions(world: BlueDragonWorld) -> None:
+    regions: set[Region] = set()
+
+    if world.options.chestsanity:
+        pass
+
 
     world.multiworld.regions += regions
 

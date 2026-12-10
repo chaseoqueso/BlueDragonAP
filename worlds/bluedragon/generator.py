@@ -2,6 +2,7 @@ import json
 import sys
 import re
 from bidict import bidict
+from options import SanityType
 
 if __name__ == "__main__":
     sys.path.append('../..')
@@ -9,6 +10,7 @@ if __name__ == "__main__":
 from BaseClasses import Item, ItemClassification
 
 GENERATE_ENTRANCE_MAPPINGS = True
+
 
 def generate_files():
     with open("data/Treasure.json", "r", encoding="utf-8") as t_file,\
@@ -23,15 +25,16 @@ def generate_files():
       open("locations.py", "w") as locations_py,\
       open("regions.py", "w") as regions_py,\
       open("id_table.json", "w") as id_table_json:
+        regions_by_sanity : dict[SanityType, list[str]] = {}
         regions_with_chest_count : dict[str, int] = {}
 
         location_name_to_id : dict[str, int] = {}
         location_counter = 1
-        locations_by_region : dict[str, list[str]] = {}
+        locations_by_region_and_sanity : dict[SanityType, dict[str, list[str]]] = {}
 
         item_name_to_id : dict[str, int] = {}
         item_counter = 1
-        item_quantities : dict[str, int] = {}
+        item_quantities_by_sanity : dict[SanityType, dict[str, int]] = {}
         default_item_classifications : dict[str, str] = {}
 
         treasures = json.load(t_file)
@@ -94,6 +97,9 @@ def generate_files():
 
                 # Add the region if it didn't exist or increment the number of chests found in that region already
                 if ap_region_name not in regions_with_chest_count:
+                    if SanityType.CHEST not in regions_by_sanity:
+                        regions_by_sanity[SanityType.CHEST] = []
+                    regions_by_sanity[SanityType.CHEST].append(ap_region_name)
                     regions_with_chest_count[ap_region_name] = 1
                     var_name = "".join(["_" if s == "-" else s if s[0] in "1234567890" else s[0] for s in ap_region_name.split(" ")]).lower()
                     regions_to_var_names[ap_region_name] = var_name
@@ -102,8 +108,6 @@ def generate_files():
                     var_name = regions_to_var_names[ap_region_name]
 
                 # Generate the correct location name
-                    
-
                 if t_location_id == "world":
                     chest_id = treasure["entry"]
                     base_location_str = "World Map"
@@ -124,18 +128,25 @@ def generate_files():
                 location_counter += 1
 
                 # Add the location to the region dict
-                if ap_region_name not in locations_by_region:
-                    locations_by_region[ap_region_name] = []
-                locations_by_region[ap_region_name].append(location_name)
+                if SanityType.CHEST not in locations_by_region_and_sanity:
+                    locations_by_region_and_sanity[SanityType.CHEST] = {}
+
+                if ap_region_name not in locations_by_region_and_sanity[SanityType.CHEST]:
+                    locations_by_region_and_sanity[SanityType.CHEST][ap_region_name] = []
+
+                locations_by_region_and_sanity[SanityType.CHEST][ap_region_name].append(location_name)
 
                 # Add the item to the id dict if not present, or increment the number of copies of the item
+                if SanityType.CHEST not in item_quantities_by_sanity:
+                    item_quantities_by_sanity[SanityType.CHEST] = {}
+
                 if ap_item_name in item_name_to_id:
-                    item_quantities[ap_item_name] += 1
+                    item_quantities_by_sanity[SanityType.CHEST][ap_item_name] += 1
                 else:
                     default_item_classifications[ap_item_name] = "ItemClassification.useful"
                     item_name_to_id[ap_item_name] = item_counter
                     item_counter += 1
-                    item_quantities[ap_item_name] = 1
+                    item_quantities_by_sanity[SanityType.CHEST][ap_item_name] = 1
 
 
         # generate regions.py
@@ -146,14 +157,9 @@ def generate_files():
                 for region_name, var_name in regions_to_var_names.items():
                     regions_py.write(f"    \"{var_name}\" : \"{region_name}\",\n")
 
-            if "def create_all_regions" in line:
-                for region_name, var_name in regions_to_var_names.items():
-                    regions_py.write(f"    {var_name} = Region(\"{region_name}\", world.player, world.multiworld)\n")
-
-                regions_py.write("\n    regions = [\n")
-                for _, var_name in regions_to_var_names.items():
-                    regions_py.write(f"        {var_name},\n")
-                regions_py.write("    ]\n")
+            if "if world.options.chestsanity:" in line:
+                for region_name in regions_by_sanity[SanityType.CHEST]:
+                    regions_py.write(f"        regions.add(Region(\"{region_name}\", world.player, world.multiworld))\n")
 
             if "def connect_regions" in line:
                 for region_name, var_name in regions_to_var_names.items():
@@ -180,17 +186,21 @@ def generate_files():
             if "def create_regular_locations" in line:
                 for region_name, var_name in regions_to_var_names.items():
                     locations_py.write(f"    {var_name} = world.get_region(\"{region_name}\")\n")
-                for region, locations in locations_by_region.items():
+
+            if "if world.options.chestsanity:" in line:
+                for region, locations in locations_by_region_and_sanity[SanityType.CHEST].items():
                     var_name = regions_to_var_names[region]
-                    locations_py.write(f"    {var_name}.add_locations(get_location_names_with_ids([\n")
+                    locations_py.write(f"        {var_name}.add_locations(get_location_names_with_ids([\n")
                     for location in locations:
-                        locations_py.write(f"        \"{location}\",\n")
-                    locations_py.write(f"    ]))\n")
+                        locations_py.write(f"             \"{location}\",\n")
+                    locations_py.write(f"        ]))\n")
 
 
         # generate items.py
         for line in items_templ:
-            items_py.write(line)
+            if "pass" not in line:
+                items_py.write(line)
+
             if "ITEM_NAME_TO_ID = {" in line:
                 for item, id in item_name_to_id.items():
                     items_py.write(f"    \"{item}\" : {id},\n")
@@ -199,10 +209,10 @@ def generate_files():
                 for item, classification in default_item_classifications.items():
                     items_py.write(f"    \"{item}\" : {classification},\n")
 
-            if "itempool: list[Item] = [" in line:
-                for item, _ in item_name_to_id.items():
-                    for _ in range(item_quantities[item]):
-                        items_py.write(f"        world.create_item(\"{item}\"),\n")
+            if "if world.options.chestsanity:" in line:
+                for item, qty in item_quantities_by_sanity[SanityType.CHEST].items():
+                    for _ in range(qty):
+                        items_py.write(f"        itempool.append(world.create_item(\"{item}\"))\n")
 
 
         # generate id_table.json

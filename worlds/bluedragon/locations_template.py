@@ -25,7 +25,9 @@ def create_all_locations(world: BlueDragonWorld) -> None:
 
 
 def create_regular_locations(world: BlueDragonWorld) -> None:
-    pass
+    
+    if world.options.chestsanity:
+        pass
     
 def create_events(world: BlueDragonWorld) -> None:
     primitive_cube_cauldron_chamber = world.get_region("Primitive Cube - Cauldron Chamber")
