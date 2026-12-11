@@ -124,11 +124,78 @@ def generate_files():
                     item_quantities_by_sanity[SanityType.CHEST]["true"][ap_item_name] = 1
                     default_item_classifications[ap_item_name] = "ItemClassification.useful"
 
+        # Warpsanity
+        warp_points = [
+            "Drill Machine",
+            "Ancient Hospital Ruins",
+            "Lago Village",
+            "Forest Camp",
+            "Forest of the Dead",
+            "Gul Mountains",
+            "Talta Village",
+            "Mural Town",
+            "Jibral Castle Town",
+            "Alumaru Village",
+            "Laser Field",
+            "Baroy Town",
+            "Ancient Factory",
+            "Ancient Prison - Moat",
+            "Pachess Town",
+            "Devour Village",
+            "Noluta Village",
+            "Lal Mountains Camp",
+            "Kelaso Village",
+            "Sea Cube",
+            "Mecha-Robo Cube",
+            "Primitive Cube",
+            "Primitive Cube - Cauldron Chamber"
+        ]
+        
+        # option_warp_points
+        regions_by_sanity[SanityType.WARP]["warp_points"] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP]["warp_points"]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP]["warp_points"] = {}
+        for warp_point in warp_points:
+            location_name = f'Activate Warp Device - {warp_point}'
+            locations_by_region_and_sanity[SanityType.WARP]["warp_points"]["Warp Points"].add(location_name)
+
+            item_name = f'Warp Point Unlock - {warp_point}'
+            item_set.add(item_name)
+            item_quantities_by_sanity[SanityType.WARP]["warp_points"][item_name] = 1
+            default_item_classifications[item_name] = "ItemClassification.progression"
+        
+        # option_warp_keys
+        regions_by_sanity[SanityType.WARP]["warp_keys"] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP]["warp_keys"]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP]["warp_keys"] = {}
+        for i in range(len(warp_points)):
+            location_name = f'Defeat Winking Patroller Boss Reward {i}'
+            locations_by_region_and_sanity[SanityType.WARP]["warp_keys"]["Warp Points"].add(location_name)
+
+        item_name = "Warp Key"
+        item_set.add(item_name)
+        item_quantities_by_sanity[SanityType.WARP]["warp_keys"][item_name] = len(warp_points)
+        default_item_classifications[item_name] = "ItemClassification.progression"
+        
+        # option_warp_points_and_keys
+        regions_by_sanity[SanityType.WARP]["warp_points_and_keys"] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP]["warp_points_and_keys"]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP]["warp_points_and_keys"] = {}
+        for warp_point in warp_points:
+            location_name = f'Activate Warp Device - {warp_point}'
+            locations_by_region_and_sanity[SanityType.WARP]["warp_points_and_keys"]["Warp Points"].add(location_name)
+
+        item_name = "Warp Key"
+        item_set.add(item_name)
+        item_quantities_by_sanity[SanityType.WARP]["warp_points_and_keys"][item_name] = len(warp_points)
+        default_item_classifications[item_name] = "ItemClassification.progression"
+
         # Skillsanity
-        character_names = ["Shu", "Jiro", "Kluke", "Marumaro", "Zola"]
         skillsanity_options = ["no_requirements_global", "requires_rank_global", "no_requirements_per_character", "requires_rank_per_character"]
+        character_names = ["Shu", "Jiro", "Kluke", "Marumaro", "Zola"]
         regions_by_sanity[SanityType.SKILL] = {}
         locations_by_region_and_sanity[SanityType.SKILL] = {}
+        item_quantities_by_sanity[SanityType.SKILL] = {}
         skill_ranks: dict[str, int] = {}
         for class_name, skills in skill_dict:
             for option in skillsanity_options:
@@ -161,6 +228,7 @@ def generate_files():
                         skill_ranks[skill] = int(rank)
 
 
+        # Generate files
         sanity_names = {
             SanityType.CHEST: "chestsanity",
             SanityType.WARP: "warpsanity",

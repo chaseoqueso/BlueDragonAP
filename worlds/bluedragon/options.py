@@ -71,9 +71,9 @@ class Warpsanity(Choice):
     Determines how Warp Keys and Warp Points are randomized
 
     - **Disabled:** Warp Keys and Warp Points will not be randomized.
-    - **Randomize Warp Points:** Warp Keys are received from the winking patroller boss as normal. Activating a Warp Point sends a check. Each Warp Point cannot be warped to until its corresponding Warp Unlock item is received.
-    - **Randomize Warp Keys:** Only the Warp Keys are randomized. The 23 Warp Keys are added to the item pool, and defeating the winking patroller boss in the drill machine sends 23 checks at once. Warp Points are unlocked by activating them, as normal.
-    - **Randomize Warp Points and Keys:** Defeating the winking patroller boss in the drill machine enables the use of Warp Keys, but the Warp Key items are added to the item pool. Activating a Warp Point sends a check in addition to unlocking the ability to warp there.
+    - **Randomize Warp Points:** Warp Keys are received from the winking patroller boss as normal. Activating a Warp Device sends a check. Each Warp Point cannot be used until its corresponding Warp Point Unlock item is received.
+    - **Randomize Warp Keys:** Only the Warp Keys are randomized. The 23 Warp Keys are added to the item pool, and defeating the winking patroller boss in the drill machine sends 23 checks at once. Warp Points are unlocked by activating Warp Devices, as normal.
+    - **Randomize Warp Points and Keys:** Defeating the winking patroller boss in the drill machine enables the ability to activate Warp Devices, but the Warp Key items are added to the item pool. Activating a Warp Device sends a check in addition to unlocking the Warp Point.
     """
 
     display_name = "Warpsanity"
