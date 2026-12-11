@@ -29,6 +29,11 @@ class Goal(Choice):
     option_superbosses = 3
     default = 0
 
+class ProgressiveSkills(DefaultOnToggle):
+    """
+    If Skillsanity is anything other than disabled, will make skills which are normally progressive in-game (such as Black Magic, Magic Sword, the two Counterattack skills, etc.) into progressive AP items.
+    """
+    display_name = "Progressive Skills"
 
 class Chestsanity(DefaultOnToggle):
     """
@@ -83,17 +88,17 @@ class Skillsanity(Choice):
     Randomizes how Skills are received and how ranking up sends checks.
 
     - **Disabled:** Skills are received by ranking up, as normal.
-    - **Global:** Skills are randomized into the item pool. The first time any character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item unlocks that skill for all characters.
-    - **Requires Rank:** Skills are randomized into the item pool. The first time any character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item unlocks that skill for all characters, if they are high enough rank to earn the skill normally.
-    - **Global Per Character:** Each character's skills are randomized into the item pool. Each time each character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item for a character unlocks that skill for that character.
-    - **Requires Rank Per Character:** Each character's skills are randomized into the item pool. Each time each character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item for a character unlocks that skill for that character, if they are high enough rank to earn the skill normally.
+    - **No Requirements Global:** Skills are randomized into the item pool. The first time any character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item unlocks that skill for all characters.
+    - **Requires Rank Global:** Skills are randomized into the item pool. The first time any character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item unlocks that skill for all characters, but can only be equipped if they are high enough rank to earn the skill normally.
+    - **No Requirements Per Character:** Each character's skills are randomized into the item pool. Each time each character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item for a character unlocks that skill for that character.
+    - **Requires Rank Per Character:** Each character's skills are randomized into the item pool. Each time each character reaches a rank that would unlock a certain skill, a check is sent. Receiving a skill item for a character unlocks that skill for that character, but can only be equipped if they are high enough rank to earn the skill normally.
     """
 
     display_name = "Skillsanity"
     option_disabled = 0
-    option_global = 1
-    option_requires_rank = 2
-    option_global_per_character = 3
+    option_no_requirements_global = 1
+    option_requires_rank_global = 2
+    option_no_requirements_per_character = 3
     option_requires_rank_per_character = 4
     default = 2
 
@@ -113,6 +118,7 @@ class HardChests(OptionSet):
 @dataclass
 class BlueDragonOptions(PerGameCommonOptions):
     goal: Goal
+    progressive_skills: ProgressiveSkills
     chestsanity: Chestsanity
     shopsanity: Shopsanity
     warpsanity: Warpsanity
@@ -122,7 +128,7 @@ class BlueDragonOptions(PerGameCommonOptions):
 option_groups = [
     OptionGroup(
         "Goal Options",
-        [Goal]
+        [Goal, ProgressiveSkills]
     ),
     OptionGroup(
         "Randomization Options",
@@ -133,6 +139,7 @@ option_groups = [
 option_presets = {
     "default": {
         "goal": 0,
+        "progressive_skills": True,
         "chestsanity": True,
         "shopsanity": ["Items", "Spells", "Accessories"],
         "warpsanity": 3,
