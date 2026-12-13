@@ -1,532 +1,697 @@
 {
-    "tv" : {
-        "tv_i" : [],
-        "tv_kh_1f" : [],
-        "tv_jh_1f" : [],
-        "tv_sh" : [],
-        "tv_ph" : [],
-        "tv_jh_2f" : [],
-        "wm" : [],
-        "tv_is" : [],
-        "tv" : []
-    },
-    "tv_ph" : {
-        "tv" : []
-    },
-    "tv_sh" : {
-        "tv" : []
-    },
-    "tv_jh_1f" : {
-        "tv" : []
-    },
-    "tv_jh_2f" : {
-        "tv" : []
-    },
-    "tv_kh_1f" : {
-        "tv" : []
-    },
-    "tv_is" : {
-        "tv" : []
-    },
-    "tv_i" : {
-        "tv" : []
-    },
-    "wm" : {
-        "av" : [],
-        "jc_1fgh" : [],
-        "jct_bt" : [],
-        "bt_gr" : [],
-        "pt" : [],
-        "bt" : [],
-        "mcs" : [],
-        "kv" : [],
-        "mt" : [],
-        "stc_w" : [],
-        "stc_f" : [],
-        "stc_lm" : [],
-        "jc_bh" : [],
-        "jct" : [],
-        "jc_ic" : [],
-        "wm" : [],
-        "jct_cg" : [],
-        "lv" : [],
-        "nv" : [],
-        "mrc" : [],
-        "dv" : [],
-        "tvc" : [],
-        "kv_u" : [],
-        "bt_tb" : [],
-        "tv" : []
-    },
-    "stc_w" : {
-        "wm" : []
-    },
-    "lv" : {
-        "lv" : [],
-        "lv_th" : [],
-        "lv_mh_1f" : [],
-        "wm" : [],
-        "lv_ph_1f" : [],
-        "lv_omh" : [],
-        "lv_vch_b" : []
-    },
-    "lv_vch_b" : {
-        "lv" : []
-    },
-    "lv_omh" : {
-        "lv" : []
-    },
-    "lv_ph_1f" : {
-        "lv" : []
-    },
-    "lv_th" : {
-        "lv" : []
-    },
-    "lv_mh_1f" : {
-        "lv" : []
-    },
-    "stc_f" : {
-        "wm" : []
-    },
-    "mcs" : {
-        "wm" : []
-    },
-    "mt" : {
-        "wm" : []
-    },
-    "tvc" : {
-        "tvc" : [],
-        "wm" : []
-    },
-    "jct_bt" : {
-        "jct_bt_sr" : [],
-        "jct_bt_i_2f" : [],
-        "jct_bt_i_1f" : [],
-        "jct_bt_cj" : [],
-        "jct_bt_vw" : [],
-        "jct_bt_bo" : [],
-        "jct_bt_is" : [],
-        "jct_bt" : [],
-        "wm" : [],
-        "jct_bt_saas" : [],
-        "jct_bt_hbtf" : []
+    "map_tv" : {
+        "map_tv_is" : [],
+        "map_tv" : [],
+        "map_tv_sh" : [],
+        "map_tv_i" : [],
+        "map_wm" : [],
+        "map_tv_jh_1f" : [],
+        "map_tv_kh_1f" : [],
+        "map_tv_jh_2f" : [],
+        "map_tv_ph" : []
+    },
+    "map_tv_ph" : {
+        "map_tv" : []
+    },
+    "map_tv_sh" : {
+        "map_tv" : []
+    },
+    "map_tv_jh_1f" : {
+        "map_tv" : []
+    },
+    "map_tv_jh_2f" : {
+        "map_tv" : []
+    },
+    "map_tv_kh_1f" : {
+        "map_tv" : []
+    },
+    "map_tv_is" : {
+        "map_tv" : []
+    },
+    "map_tv_i" : {
+        "map_tv" : []
+    },
+    "map_wm" : {
+        "map_kv_u" : [],
+        "map_mcs" : [],
+        "map_bt_gr" : [],
+        "map_stc_f" : [],
+        "map_jc_1fgh" : [],
+        "map_jc_bh" : [],
+        "map_bt_tb" : [],
+        "map_av" : [],
+        "map_stc_lm" : [],
+        "map_mrc" : [],
+        "map_jct_cg" : [],
+        "map_jct" : [],
+        "map_nv" : [],
+        "map_mt" : [],
+        "map_jc_ic" : [],
+        "map_stc_w" : [],
+        "map_lv" : [],
+        "map_tv" : [],
+        "map_tvc" : [],
+        "map_wm" : [],
+        "map_jct_bt" : [],
+        "map_kv" : [],
+        "map_pt" : [],
+        "map_dv" : [],
+        "map_bt" : []
+    },
+    "map_stc_w" : {
+        "map_wm" : []
+    },
+    "map_lv" : {
+        "map_lv_omh" : [],
+        "map_wm" : [],
+        "map_lv_vch_b" : [],
+        "map_lv_th" : [],
+        "map_lv_mh_1f" : [],
+        "map_lv" : [],
+        "map_lv_ph_1f" : []
+    },
+    "map_lv_vch_b" : {
+        "map_lv" : []
+    },
+    "map_lv_omh" : {
+        "map_lv" : []
+    },
+    "map_lv_ph_1f" : {
+        "map_lv" : []
+    },
+    "map_lv_th" : {
+        "map_lv" : []
+    },
+    "map_lv_mh_1f" : {
+        "map_lv" : []
+    },
+    "map_stc_f" : {
+        "map_wm" : []
+    },
+    "map_mcs" : {
+        "map_wm" : []
+    },
+    "map_mt" : {
+        "map_wm" : []
+    },
+    "map_tvc" : {
+        "map_wm" : [],
+        "map_tvc" : []
+    },
+    "map_jct_bt" : {
+        "map_jct_bt_i_1f" : [],
+        "map_jct_bt_saas" : [],
+        "map_wm" : [],
+        "map_jct_bt" : [],
+        "map_jct_bt_i_2f" : [],
+        "map_jct_bt_sr" : [],
+        "map_jct_bt_bo" : [],
+        "map_jct_bt_is" : [],
+        "map_jct_bt_vw" : [],
+        "map_jct_bt_cj" : [],
+        "map_jct_bt_hbtf" : []
     },
-    "jct_bt_sr" : {
-        "jct_bt" : []
+    "map_jct_bt_sr" : {
+        "map_jct_bt" : []
     },
-    "jct_bt_hbtf" : {
-        "jct_bt" : []
-    },
-    "jct_bt_bo" : {
-        "jct_bt" : []
-    },
-    "jct_bt_vw" : {
-        "jct_bt" : []
-    },
-    "jct_bt_saas" : {
-        "jct_bt" : []
-    },
-    "jct_bt_i_1f" : {
-        "jct_bt" : []
-    },
-    "jct_bt_i_2f" : {
-        "jct_bt" : []
+    "map_jct_bt_hbtf" : {
+        "map_jct_bt" : []
+    },
+    "map_jct_bt_bo" : {
+        "map_jct_bt" : []
+    },
+    "map_jct_bt_vw" : {
+        "map_jct_bt" : []
+    },
+    "map_jct_bt_saas" : {
+        "map_jct_bt" : []
+    },
+    "map_jct_bt_i_1f" : {
+        "map_jct_bt" : []
+    },
+    "map_jct_bt_i_2f" : {
+        "map_jct_bt" : []
     },
-    "jct_bt_is" : {
-        "jct_bt" : []
+    "map_jct_bt_is" : {
+        "map_jct_bt" : []
     },
-    "jct_bt_cj" : {
-        "jct_bt" : []
+    "map_jct_bt_cj" : {
+        "map_jct_bt" : []
     },
-    "jct" : {
-        "wm" : []
+    "map_jct" : {
+        "map_wm" : []
     },
-    "jct_cg" : {
-        "wm" : []
+    "map_jct_cg" : {
+        "map_wm" : []
     },
-    "jc_1fgh" : {
-        "jc_1fgh_swq" : [],
-        "jc_1fgh_smh" : [],
-        "jc_1fgh_k" : [],
-        "jc_1fgh_bwq" : [],
-        "jc_1fgh_eel" : [],
-        "jc_1fgh_l" : [],
-        "jc_1fgh_kq" : [],
-        "jc_1fgh" : [],
-        "jc_1fgh_mosh" : [],
-        "jc_1fgh_zq" : [],
-        "wm" : [],
-        "jc_1fgh_gq" : []
+    "map_jc_1fgh" : {
+        "map_jc_1fgh_gq" : [],
+        "map_jc_1fgh_swq" : [],
+        "map_wm" : [],
+        "map_jc_1fgh_smh" : [],
+        "map_jc_1fgh_l" : [],
+        "map_jc_1fgh_bwq" : [],
+        "map_jc_1fgh_eel" : [],
+        "map_jc_1fgh" : [],
+        "map_jc_1fgh_k" : [],
+        "map_jc_1fgh_zq" : [],
+        "map_jc_1fgh_kq" : [],
+        "map_jc_1fgh_mosh" : []
     },
-    "jc_1fgh_k" : {
-        "jc_1fgh" : []
-    },
-    "jc_1fgh_gq" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_k" : {
+        "map_jc_1fgh" : []
+    },
+    "map_jc_1fgh_gq" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_bwq" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_bwq" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_mosh" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_mosh" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_smh" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_smh" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_zq" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_zq" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_kq" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_kq" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_swq" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_swq" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_eel" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_eel" : {
+        "map_jc_1fgh" : []
     },
-    "jc_1fgh_l" : {
-        "jc_1fgh" : []
+    "map_jc_1fgh_l" : {
+        "map_jc_1fgh" : []
     },
-    "jc_bh" : {
-        "wm" : []
+    "map_jc_bh" : {
+        "map_wm" : []
     },
-    "jc_ic" : {
-        "wm" : []
+    "map_jc_ic" : {
+        "map_wm" : []
     },
-    "av" : {
-        "av" : [],
-        "av_sh" : [],
-        "av_i_2f" : [],
-        "av_sfh" : [],
-        "wm" : []
+    "map_av" : {
+        "map_av" : [],
+        "map_av_sfh" : [],
+        "map_wm" : [],
+        "map_av_i_2f" : [],
+        "map_av_sh" : []
     },
-    "av_sfh" : {
-        "av" : []
+    "map_av_sfh" : {
+        "map_av" : []
     },
-    "av_sh" : {
-        "av" : []
+    "map_av_sh" : {
+        "map_av" : []
     },
-    "av_i_2f" : {
-        "av" : []
+    "map_av_i_2f" : {
+        "map_av" : []
     },
-    "bt" : {
-        "bt_wr_2f" : [],
-        "bt_hnt" : [],
-        "bt_mr" : [],
-        "bt_wr_1f" : [],
-        "bt_hbgs" : [],
-        "wm" : [],
-        "bt_i_2f" : [],
-        "bt_rg" : [],
-        "bt_cr" : [],
-        "bt" : []
+    "map_bt" : {
+        "map_bt_i_2f" : [],
+        "map_wm" : [],
+        "map_bt_rg" : [],
+        "map_bt_wr_2f" : [],
+        "map_bt_hbgs" : [],
+        "map_bt_hnt" : [],
+        "map_bt_cr" : [],
+        "map_bt_wr_1f" : [],
+        "map_bt_mr" : [],
+        "map_bt" : []
     },
-    "bt_wr_1f" : {
-        "bt" : []
+    "map_bt_wr_1f" : {
+        "map_bt" : []
     },
-    "bt_wr_2f" : {
-        "bt" : []
+    "map_bt_wr_2f" : {
+        "map_bt" : []
     },
-    "bt_hnt" : {
-        "bt" : []
+    "map_bt_hnt" : {
+        "map_bt" : []
     },
-    "bt_hbgs" : {
-        "bt" : []
+    "map_bt_hbgs" : {
+        "map_bt" : []
     },
-    "bt_rg" : {
-        "bt" : []
+    "map_bt_rg" : {
+        "map_bt" : []
     },
-    "bt_i_2f" : {
-        "bt" : []
+    "map_bt_i_2f" : {
+        "map_bt" : []
     },
-    "bt_mr" : {
-        "bt" : []
+    "map_bt_mr" : {
+        "map_bt" : []
     },
-    "bt_cr" : {
-        "bt" : []
+    "map_bt_cr" : {
+        "map_bt" : []
     },
-    "bt_gr" : {
-        "wm" : []
+    "map_bt_gr" : {
+        "map_wm" : []
     },
-    "bt_tb" : {
-        "wm" : []
+    "map_bt_tb" : {
+        "map_wm" : []
     },
-    "pt" : {
-        "pt_lfh" : [],
-        "pt_bfh" : [],
-        "pt_eh" : [],
-        "wm" : [],
-        "pt_i" : [],
-        "pt" : [],
-        "pt_ph" : [],
-        "pt_mbh" : []
+    "map_pt" : {
+        "map_pt_lfh" : [],
+        "map_pt_eh" : [],
+        "map_pt_mbh" : [],
+        "map_wm" : [],
+        "map_pt_ph" : [],
+        "map_pt_i" : [],
+        "map_pt_bfh" : [],
+        "map_pt" : []
     },
-    "pt_ph" : {
-        "pt" : []
+    "map_pt_ph" : {
+        "map_pt" : []
     },
-    "pt_mbh" : {
-        "pt" : []
+    "map_pt_mbh" : {
+        "map_pt" : []
     },
-    "pt_lfh" : {
-        "pt" : []
+    "map_pt_lfh" : {
+        "map_pt" : []
     },
-    "pt_i" : {
-        "pt" : []
+    "map_pt_i" : {
+        "map_pt" : []
     },
-    "pt_eh" : {
-        "pt" : []
+    "map_pt_eh" : {
+        "map_pt" : []
     },
-    "pt_bfh" : {
-        "pt" : []
+    "map_pt_bfh" : {
+        "map_pt" : []
     },
-    "dv" : {
-        "dv_olh_2f" : [],
-        "dv" : [],
-        "dv_olh_1f" : [],
-        "dv_i" : [],
-        "dv_ph_vo" : [],
-        "wm" : [],
-        "dv_ph" : []
+    "map_dv" : {
+        "map_dv_olh_2f" : [],
+        "map_dv_olh_1f" : [],
+        "map_wm" : [],
+        "map_dv_i" : [],
+        "map_dv_ph" : [],
+        "map_dv_ph_vo" : [],
+        "map_dv" : []
     },
-    "dv_olh_1f" : {
-        "dv" : []
+    "map_dv_olh_1f" : {
+        "map_dv" : []
     },
-    "dv_olh_2f" : {
-        "dv" : []
+    "map_dv_olh_2f" : {
+        "map_dv" : []
     },
-    "dv_i" : {
-        "dv" : []
+    "map_dv_i" : {
+        "map_dv" : []
     },
-    "dv_ph" : {
-        "dv" : []
+    "map_dv_ph" : {
+        "map_dv" : []
     },
-    "dv_ph_vo" : {
-        "dv" : []
+    "map_dv_ph_vo" : {
+        "map_dv" : []
     },
-    "nv" : {
-        "nv_omh" : [],
-        "wm" : [],
-        "nv_is" : [],
-        "nv_i" : [],
-        "nv_saas" : [],
-        "nv_fh" : []
+    "map_nv" : {
+        "map_nv_fh" : [],
+        "map_nv_i" : [],
+        "map_wm" : [],
+        "map_nv_omh" : [],
+        "map_nv_is" : [],
+        "map_nv_saas" : []
     },
-    "nv_omh" : {
-        "nv" : []
+    "map_nv_omh" : {
+        "map_nv" : []
     },
-    "nv_fh" : {
-        "nv" : []
+    "map_nv_fh" : {
+        "map_nv" : []
     },
-    "nv_i" : {
-        "nv" : []
+    "map_nv_i" : {
+        "map_nv" : []
     },
-    "nv_is" : {
-        "nv" : []
+    "map_nv_is" : {
+        "map_nv" : []
     },
-    "nv_saas" : {
-        "nv" : []
+    "map_nv_saas" : {
+        "map_nv" : []
     },
-    "kv" : {
-        "kv" : [],
-        "kv_kl" : [],
-        "wm" : [],
-        "kv_fh" : [],
-        "kv_i" : []
+    "map_kv" : {
+        "map_wm" : [],
+        "map_kv" : [],
+        "map_kv_i" : [],
+        "map_kv_kl" : [],
+        "map_kv_fh" : []
     },
-    "kv_fh" : {
-        "kv" : []
+    "map_kv_fh" : {
+        "map_kv" : []
     },
-    "kv_i" : {
-        "kv" : []
+    "map_kv_i" : {
+        "map_kv" : []
     },
-    "kv_kl" : {
-        "kv" : []
+    "map_kv_kl" : {
+        "map_kv" : []
     },
-    "kv_u" : {
-        "wm" : []
+    "map_kv_u" : {
+        "map_wm" : []
     },
-    "mrc" : {
-        "wm" : []
+    "map_mrc" : {
+        "map_wm" : []
     },
-    "stc_lm" : {
-        "wm" : []
+    "map_stc_lm" : {
+        "map_wm" : []
     },
-    "jct_i_2f" : {
+    "map_jct_i_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "ar_c" : {
+    "map_ar_c" : {
         "MISSING ENTRANCES" : []
     },
-    "ff" : {
+    "map_ff" : {
         "MISSING ENTRANCES" : []
     },
-    "lw_e" : {
+    "map_lw_e" : {
         "MISSING ENTRANCES" : []
     },
-    "lw_w" : {
+    "map_lw_w" : {
         "MISSING ENTRANCES" : []
     },
-    "dm_1f" : {
+    "map_dm_1f" : {
         "MISSING ENTRANCES" : []
     },
-    "dm_2f" : {
+    "map_dm_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_1f" : {
+    "map_ahr_1f" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_2f" : {
+    "map_ahr_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "hdr" : {
+    "map_hdr" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_3f" : {
+    "map_ahr_3f" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_h" : {
+    "map_ahr_h" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_ur" : {
+    "map_ahr_ur" : {
         "MISSING ENTRANCES" : []
     },
-    "ahr_e" : {
+    "map_ahr_e" : {
         "MISSING ENTRANCES" : []
     },
-    "uc" : {
+    "map_uc" : {
         "MISSING ENTRANCES" : []
     },
-    "fotd" : {
+    "map_fotd" : {
         "MISSING ENTRANCES" : []
     },
-    "gm" : {
+    "map_gm" : {
         "MISSING ENTRANCES" : []
     },
-    "mv_w" : {
+    "map_mv_w" : {
         "MISSING ENTRANCES" : []
     },
-    "mv_e" : {
+    "map_mv_e" : {
         "MISSING ENTRANCES" : []
     },
-    "rtj" : {
+    "map_rtj" : {
         "MISSING ENTRANCES" : []
     },
-    "ff_1f" : {
+    "map_ff_1f" : {
         "MISSING ENTRANCES" : []
     },
-    "ff_2f" : {
+    "map_ff_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "lf" : {
+    "map_lf" : {
         "MISSING ENTRANCES" : []
     },
-    "ur" : {
+    "map_ur" : {
         "MISSING ENTRANCES" : []
     },
-    "af" : {
+    "map_af" : {
         "MISSING ENTRANCES" : []
     },
-    "wh" : {
+    "map_wh" : {
         "MISSING ENTRANCES" : []
     },
-    "ap_m" : {
+    "map_ap_m" : {
         "MISSING ENTRANCES" : []
     },
-    "pt_u" : {
+    "map_pt_u" : {
         "MISSING ENTRANCES" : []
     },
-    "nf_1fh" : {
+    "map_nf_1fh" : {
         "MISSING ENTRANCES" : []
     },
-    "nf_2fh" : {
+    "map_nf_2fh" : {
         "MISSING ENTRANCES" : []
     },
-    "nf_3fh" : {
+    "map_nf_3fh" : {
         "MISSING ENTRANCES" : []
     },
-    "nf_4fh" : {
+    "map_nf_4fh" : {
         "MISSING ENTRANCES" : []
     },
-    "nf_5fh" : {
+    "map_nf_5fh" : {
         "MISSING ENTRANCES" : []
     },
-    "df" : {
+    "map_df" : {
         "MISSING ENTRANCES" : []
     },
-    "ar_f" : {
+    "map_ar_f" : {
         "MISSING ENTRANCES" : []
     },
-    "sc_l1" : {
+    "map_sc_l1" : {
         "MISSING ENTRANCES" : []
     },
-    "sc_l2" : {
+    "map_sc_l2" : {
         "MISSING ENTRANCES" : []
     },
-    "sc_l3" : {
+    "map_sc_l3" : {
         "MISSING ENTRANCES" : []
     },
-    "sc_da" : {
+    "map_sc_da" : {
         "MISSING ENTRANCES" : []
     },
-    "sc_h" : {
+    "map_sc_h" : {
         "MISSING ENTRANCES" : []
     },
-    "mb_1f" : {
+    "map_mb_1f" : {
         "MISSING ENTRANCES" : []
     },
-    "mb_2f" : {
+    "map_mb_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "mb_3f" : {
+    "map_mb_3f" : {
         "MISSING ENTRANCES" : []
     },
-    "mb_4f" : {
+    "map_mb_4f" : {
         "MISSING ENTRANCES" : []
     },
-    "mb_tf" : {
+    "map_mb_tf" : {
         "MISSING ENTRANCES" : []
     },
-    "umb_1f" : {
+    "map_umb_1f" : {
         "MISSING ENTRANCES" : []
     },
-    "umb_2f" : {
+    "map_umb_2f" : {
         "MISSING ENTRANCES" : []
     },
-    "umb_3f" : {
+    "map_umb_3f" : {
         "MISSING ENTRANCES" : []
     },
-    "umb_4f" : {
+    "map_umb_4f" : {
         "MISSING ENTRANCES" : []
     },
-    "umb_tf" : {
+    "map_umb_tf" : {
         "MISSING ENTRANCES" : []
     },
-    "pc" : {
+    "map_pc" : {
         "MISSING ENTRANCES" : []
     },
-    "pc_l1" : {
+    "map_pc_l1" : {
         "MISSING ENTRANCES" : []
     },
-    "pc_l2" : {
+    "map_pc_l2" : {
         "MISSING ENTRANCES" : []
     },
-    "pc_cc" : {
+    "map_pc_cc" : {
         "MISSING ENTRANCES" : []
     },
-    "ar" : {
+    "map_ar" : {
         "MISSING ENTRANCES" : []
     },
-    "ef_c" : {
+    "map_ef_c" : {
         "MISSING ENTRANCES" : []
     },
-    "ts_1b" : {
+    "map_ts_1b" : {
         "MISSING ENTRANCES" : []
     },
-    "ts_2b" : {
+    "map_ts_2b" : {
         "MISSING ENTRANCES" : []
     },
-    "ts" : {
+    "map_ts" : {
+        "MISSING ENTRANCES" : []
+    },
+    "warps" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_white_magic_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_black_magic_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_support_magic_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_barrier_magic_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_sword_master_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_monk_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_guardian_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_assassin_zola" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist_shu" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist_jiro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist_kluke" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist_marumaro" : {
+        "MISSING ENTRANCES" : []
+    },
+    "class_generalist_zola" : {
         "MISSING ENTRANCES" : []
     }
 }

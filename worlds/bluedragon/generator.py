@@ -27,6 +27,7 @@ def generate_files():
       open("id_table.json", "w") as chest_table_json:
         region_set : set[str] = set()
         regions_by_sanity : dict[SanityType, dict[str, set[str]]] = {}                          # { SanityType: { option_condition: set{ region_name }}}
+        location_set : set[str] = set()
         locations_by_region_and_sanity : dict[SanityType, dict[str, dict[str, set[str]]]] = {}  # { SanityType: { option_condition: { region_name: set{ location_name }}}}
         item_set : set[str] = set()
         item_quantities_by_sanity : dict[SanityType, dict[str, dict[str, int]]] = {}            # { SanityType: { option_condition: { item_name : quantity }}}
@@ -45,6 +46,7 @@ def generate_files():
         regions_to_var_names : bidict[str, str] = bidict()
 
         # Chestsanity
+        condition = 'world.options.chestsanity == "true"'
         for treasure in treasure_dict["rows"]:
             if treasure["kind"] == "chest":
                 t_location_id = treasure["location"]
@@ -75,11 +77,12 @@ def generate_files():
 
                 # Add the region if it didn't exist or increment the number of chests found in that region already
                 if SanityType.CHEST not in regions_by_sanity:
-                    regions_by_sanity[SanityType.CHEST]["world.options.chestsanity == 'true'"] = set()
+                    regions_by_sanity[SanityType.CHEST] = {}
+                    regions_by_sanity[SanityType.CHEST][condition] = set()
 
                 if ap_region_name not in regions_by_sanity[SanityType.CHEST]:
                     region_set.add(ap_region_name)
-                    regions_by_sanity[SanityType.CHEST]["world.options.chestsanity == 'true'"].add(ap_region_name)
+                    regions_by_sanity[SanityType.CHEST][condition].add(ap_region_name)
                     # regions_with_chest_count[ap_region_name] = 1
                     var_name = create_var_name(ap_region_name, "map")
                     regions_to_var_names[ap_region_name] = var_name
@@ -103,25 +106,29 @@ def generate_files():
                 location_name = f'{base_location_str} {chest_name}'
 
                 # Add the location to the region dict
-                if SanityType.CHEST not in locations_by_region_and_sanity:
-                    locations_by_region_and_sanity[SanityType.CHEST]["true"] = {}
+                if location_name not in location_set:
+                    location_set.add(location_name)
+                    
+                    if SanityType.CHEST not in locations_by_region_and_sanity:
+                        locations_by_region_and_sanity[SanityType.CHEST] = {}
+                        locations_by_region_and_sanity[SanityType.CHEST][condition] = {}
 
-                if ap_region_name not in locations_by_region_and_sanity[SanityType.CHEST]:
-                    locations_by_region_and_sanity[SanityType.CHEST]["true"][ap_region_name] = set()
+                    if ap_region_name not in locations_by_region_and_sanity[SanityType.CHEST][condition]:
+                        locations_by_region_and_sanity[SanityType.CHEST][condition][ap_region_name] = set()
 
-                if location_name not in locations_by_region_and_sanity[SanityType.CHEST][ap_region_name]:
-                    locations_by_region_and_sanity[SanityType.CHEST]["true"][ap_region_name].add(location_name)
-                    chest_loc_table[f'{t_map_id}_{treasure["entry"]}'] = location_name
+                    locations_by_region_and_sanity[SanityType.CHEST][condition][ap_region_name].add(location_name)
+                    chest_loc_table[f'{t_map_id}_{chest_id}'] = location_name
 
                 # Add the item to the id dict if not present, or increment the number of copies of the item
                 if SanityType.CHEST not in item_quantities_by_sanity:
-                    item_quantities_by_sanity[SanityType.CHEST]["true"] = {}
+                    item_quantities_by_sanity[SanityType.CHEST] = {}
+                    item_quantities_by_sanity[SanityType.CHEST][condition] = {}
 
                 if ap_item_name in item_set:
-                    item_quantities_by_sanity[SanityType.CHEST]["true"][ap_item_name] += 1
+                    item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] += 1
                 else:
                     item_set.add(ap_item_name)
-                    item_quantities_by_sanity[SanityType.CHEST]["true"][ap_item_name] = 1
+                    item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] = 1
                     default_item_classifications[ap_item_name] = "ItemClassification.useful"
 
         # Shopsanity
@@ -153,44 +160,56 @@ def generate_files():
             "Primitive Cube",
             "Primitive Cube - Cauldron Chamber"
         ]
+
+        region_set.add("Warp Points")
+        regions_to_var_names["Warp Points"] = "warps"
+        regions_by_sanity[SanityType.WARP] = {}
+        locations_by_region_and_sanity[SanityType.WARP] = {}
+        item_quantities_by_sanity[SanityType.WARP] = {}
         
         # option_warp_points
-        regions_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points'"] = {"Warp Points"}
-        locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points'"]["Warp Points"] = set()
-        item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points'"] = {}
+        condition = 'world.options.warpsanity == "warp_points"'
+        regions_by_sanity[SanityType.WARP][condition] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP][condition] = {}
+        locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for warp_point in warp_points:
             location_name = f'Activate Warp Device - {warp_point}'
-            locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points'"]["Warp Points"].add(location_name)
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
 
             item_name = f'Warp Point Unlock - {warp_point}'
             item_set.add(item_name)
-            item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points'"][item_name] = 1
+            item_quantities_by_sanity[SanityType.WARP][condition][item_name] = 1
             default_item_classifications[item_name] = "ItemClassification.progression"
         
         # option_warp_keys
-        regions_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_keys'"] = {"Warp Points"}
-        locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_keys'"]["Warp Points"] = set()
-        item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_keys'"] = {}
+        condition = 'world.options.warpsanity == "warp_keys"'
+        regions_by_sanity[SanityType.WARP][condition] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP][condition] = {}
+        locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for i in range(len(warp_points)):
             location_name = f'Defeat Winking Patroller Boss Reward {i}'
-            locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_keys'"]["Warp Points"].add(location_name)
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
 
         item_name = "Warp Key"
         item_set.add(item_name)
-        item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_keys'"][item_name] = len(warp_points)
+        item_quantities_by_sanity[SanityType.WARP][condition][item_name] = len(warp_points)
         default_item_classifications[item_name] = "ItemClassification.progression"
         
         # option_warp_points_and_keys
-        regions_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points_and_keys'"] = {"Warp Points"}
-        locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points_and_keys'"]["Warp Points"] = set()
-        item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points_and_keys'"] = {}
+        condition = 'world.options.warpsanity == "warp_points_and_keys"'
+        regions_by_sanity[SanityType.WARP][condition] = {"Warp Points"}
+        locations_by_region_and_sanity[SanityType.WARP][condition] = {}
+        locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
+        item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for warp_point in warp_points:
             location_name = f'Activate Warp Device - {warp_point}'
-            locations_by_region_and_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points_and_keys'"]["Warp Points"].add(location_name)
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
 
         item_name = "Warp Key"
         item_set.add(item_name)
-        item_quantities_by_sanity[SanityType.WARP]["world.options.warpsanity == 'warp_points_and_keys'"][item_name] = len(warp_points)
+        item_quantities_by_sanity[SanityType.WARP][condition][item_name] = len(warp_points)
         default_item_classifications[item_name] = "ItemClassification.progression"
 
 
@@ -201,8 +220,12 @@ def generate_files():
         locations_by_region_and_sanity[SanityType.SKILL] = {}
         item_quantities_by_sanity[SanityType.SKILL] = {}
         skill_ranks: dict[str, int] = {}
-        for class_name, skills in skill_dict:
-            for option in skillsanity_options:
+        for option in skillsanity_options:
+            condition = f'world.options.skillsanity == "{option}"'
+            locations_by_region_and_sanity[SanityType.SKILL][condition] = {}
+            item_quantities_by_sanity[SanityType.SKILL][condition] = {}
+            regions_by_sanity[SanityType.SKILL][condition] = set()
+            for class_name, skills in skill_dict.items():
                 if "per" in option:
                     names = character_names
                 else:
@@ -210,23 +233,24 @@ def generate_files():
 
                 for character in names:
                     # Add region for class/character combo
-                    skill_region = f'{class_name}{f' - {character}' if character else ""}'
-                    region_set.add(skill_region)
-                    regions_by_sanity[SanityType.SKILL][f'world.options.skillsanity == "{option}"'].add(skill_region)
-                    regions_to_var_names[skill_region] = create_var_name(skill_region, "skill")
+                    skill_region = f'Class {class_name}{f' - {character}' if character else ""}'
+                    if skill_region not in region_set:
+                        region_set.add(skill_region)
+                        regions_to_var_names[skill_region] = f'{"_".join(skill_region.replace("-", "").split())}'.lower()
 
-                    if skill_region not in locations_by_region_and_sanity[SanityType.SKILL]:
-                        locations_by_region_and_sanity[SanityType.SKILL][option][skill_region] = set()
-                        item_quantities_by_sanity[SanityType.SKILL][option] = {}
+                    regions_by_sanity[SanityType.SKILL][condition].add(skill_region)
+                    if skill_region not in locations_by_region_and_sanity[SanityType.SKILL][condition]:
+                        print(f'{condition} - {skill_region}')
+                        locations_by_region_and_sanity[SanityType.SKILL][condition][skill_region] = set()
 
                     # Add skill locations and items
-                    for rank, skill in skills:
+                    for rank, skill in skills.items():
                         skill_location = f'{skill_region} - Rank {rank}'
-                        locations_by_region_and_sanity[SanityType.SKILL][option][skill_region].add(skill_location)
+                        locations_by_region_and_sanity[SanityType.SKILL][condition][skill_region].add(skill_location)
 
                         skill_item = f'{skill_region} - {skill}'
                         item_set.add(skill_item)
-                        item_quantities_by_sanity[SanityType.SKILL][option][skill_item] = 1
+                        item_quantities_by_sanity[SanityType.SKILL][condition][skill_item] = 1
                         default_item_classifications[skill_item] = "ItemClassification.progression"
 
                         skill_ranks[skill] = int(rank)
@@ -236,7 +260,7 @@ def generate_files():
         sanity_names = {
             SanityType.CHEST: "chestsanity",
             SanityType.WARP: "warpsanity",
-            SanityType.SHOP: "shopsanity",
+            # SanityType.SHOP: "shopsanity",
             SanityType.SKILL: "skillsanity",
         }
 
@@ -261,14 +285,18 @@ def generate_files():
                 for sanity_type, sanity_name in sanity_names.items():
                     for option_condition, regions_for_option in regions_by_sanity[sanity_type].items():
                         regions_py.write(f'    if {option_condition}:\n')
-                        for region_name in regions_for_option:
-                            regions_py.write(f'        {regions_to_var_names[region_name]} = world.get_region("{region_name}")\n')
+                        for region_name in regions:
+                            if region_name in regions_for_option:
+                                regions_py.write(f'        {regions_to_var_names[region_name]} = world.get_region("{region_name}")\n')
                         regions_py.write("\n")
                         # for region_abbr, entrance_list in entrance_dict.items():
                         for region_name in regions_for_option:
                             region_abbr = regions_to_var_names[region_name] 
 
                             regions_py.write(f'    # {region_name}\n')
+                            if region_abbr not in entrance_dict:
+                                continue
+
                             for dest_abbr, rules in entrance_dict[region_abbr].items():
                                 dest_name = regions_to_var_names[dest_abbr] 
 
@@ -288,14 +316,22 @@ def generate_files():
                 id = 0
                 visited = set()
                 for sanity_type, sanity_name in sanity_names.items():
-                    locations_py.write(f'    # {sanity_name}\n')
+                    sanity_header = f'# {sanity_name} #'
+                    locations_py.write(f'\n    {"#" * len(sanity_header)}\n')
+                    locations_py.write(f'    {sanity_header}\n')
+                    locations_py.write(f'    {"#" * len(sanity_header)}\n\n')
                     for option_condition, locations_by_region in locations_by_region_and_sanity[sanity_type].items():
                         for region_name in regions:
+                            if region_name not in locations_by_region:
+                                continue
                             locations = sorted(locations_by_region[region_name])
-                            locations_py.write(f'    # {region_name}\n')
+                            header_written = False
                             for location in locations:
                                 if location not in visited:
                                     visited.add(location)
+                                    if not header_written:
+                                        header_written = True
+                                        locations_py.write(f'    # {region_name}\n')
                                     locations_py.write(f'    "{location}" : {id},\n')
                                     if sanity_type == SanityType.CHEST:
                                         chest_id_table[chest_loc_table.inv[location]] = id
@@ -304,14 +340,15 @@ def generate_files():
             if "def create_regular_locations" in line:
                 for sanity_type, sanity_name in sanity_names.items():
                     for option_condition, regions_for_option in regions_by_sanity[sanity_type].items():
-                        locations_py.write(f'    if {option_condition}:\n')
+                        locations_py.write(f'\n    if {option_condition}:\n')
                         for region_name in regions_for_option:
                             locations_py.write(f'        {regions_to_var_names[region_name]} = world.get_region("{region_name}")\n')
 
                         locations_py.write("\n")
-                        for region_name, location_list in locations_by_region_and_sanity[SanityType.CHEST][option_condition].items():
+                        for region_name, location_list in locations_by_region_and_sanity[sanity_type][option_condition].items():
                             locations_py.write(f'        {regions_to_var_names[region_name]}.add_locations(get_location_names_with_ids([\n')
-                            for location in location_list:
+                            locations = sorted(location_list)
+                            for location in locations:
                                 locations_py.write(f'            "{location}",\n')
                             locations_py.write(f'        ]))\n')
 
@@ -323,7 +360,8 @@ def generate_files():
 
             if "ITEM_NAME_TO_ID = {" in line:
                 id = 0
-                for item in item_quantities_by_sanity.items():
+                items = sorted(item_set)
+                for item in items:
                     items_py.write(f'    "{item}" : {id},\n')
 
             if "DEFAULT_ITEM_CLASSIFICATIONS = {" in line:
@@ -333,7 +371,7 @@ def generate_files():
             if "# Generated Items" in line:
                 for sanity_type, sanity_name in sanity_names.items():
                     for option_condition, item_quantities in item_quantities_by_sanity[sanity_type].items():
-                        items_py.write(f'    if {option_condition}:\n')
+                        items_py.write(f'\n    if {option_condition}:\n')
                         for item, qty in item_quantities.items():
                             for _ in range(qty):
                                 items_py.write(f'        itempool.append(world.create_item("{item}"))\n')
