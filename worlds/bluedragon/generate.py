@@ -475,9 +475,9 @@ def generate_files():
                     first = False
                     inner_first = True
                     if len(dest_list) == 0:
-                        warp_map_json.write(f'        "MISSING ENTRANCES" : []')
+                        warp_map_json.write(f'        "MISSING ENTRANCES" : {{}}')
                     for dest in dest_list:
-                        warp_map_json.write(f'{",\n" if not inner_first else ""}        "{regions_to_var_names[dest]}" : []')
+                        warp_map_json.write(f'{",\n" if not inner_first else ""}        "{regions_to_var_names[dest]}" : {{\n        }}')
                         inner_first = False
                     warp_map_json.write("\n    }")
                 warp_map_json.write("\n}")

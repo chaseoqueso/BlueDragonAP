@@ -8,7 +8,10 @@
         "map_tv_jh_1f" : [],
         "map_tv_kh_1f" : [],
         "map_tv_jh_2f" : [],
-        "map_tv_ph" : []
+        "map_tv_ph" : [],
+        "map_ar_c" : {
+            "one_way" : true
+        }
     },
     "map_tv_ph" : {
         "map_tv" : []

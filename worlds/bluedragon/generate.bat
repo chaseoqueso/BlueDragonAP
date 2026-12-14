@@ -1,0 +1,2 @@
+py generate.py
+pause

@@ -1,2 +1,0 @@
-py generator.py
-pause
