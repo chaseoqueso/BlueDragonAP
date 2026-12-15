@@ -4,9 +4,6 @@ import re
 from bidict import bidict
 from options import SanityType
 
-if __name__ == "__main__":
-    sys.path.append('../..')
-
 from BaseClasses import Item, ItemClassification
 
 GENERATE_ENTRANCE_MAPPINGS = True

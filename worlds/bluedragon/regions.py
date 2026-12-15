@@ -229,151 +229,151 @@ def create_all_regions(world: BlueDragonWorld) -> None:
 
     # Generated Regions
     if world.options.chestsanity == "true":
-        regions.add(Region("Underground River", world.player, world.multiworld))
-        regions.add(Region("Flying Fortress - 1F", world.player, world.multiworld))
-        regions.add(Region("Mechat Crash Site", world.player, world.multiworld))
-        regions.add(Region("Lago Village - Marumaro's House - 1F", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Bodyguard's Office", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters", world.player, world.multiworld))
-        regions.add(Region("Alumaru Village - Inn - 2F", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Maintenance Room", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - Hall", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Minister of State's Hall", world.player, world.multiworld))
-        regions.add(Region("Aurora Ruins", world.player, world.multiworld))
-        regions.add(Region("Noluta Village - Frado's House", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Underground", world.player, world.multiworld))
-        regions.add(Region("Alumaru Village", world.player, world.multiworld))
-        regions.add(Region("Sheep Tribe Camp - Lal Mountains", world.player, world.multiworld))
-        regions.add(Region("Mural Valley - East", world.player, world.multiworld))
-        regions.add(Region("Lago Village - Town Hall", world.player, world.multiworld))
-        regions.add(Region("Head Doctor's Room", world.player, world.multiworld))
-        regions.add(Region("Nene's Fortress - 1F Hallway", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Pacifist's House", world.player, world.multiworld))
+        regions.add(Region("Ancient Factory", world.player, world.multiworld))
+        regions.add(Region("Mural Town", world.player, world.multiworld))
         regions.add(Region("Jibral Castle - 1F Great Hall - King's Quarters", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - 1F", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Large Family's House", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Inn", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Forest", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Zola's Quarters", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Control Room", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Plant-Lover's House - 1F", world.player, world.multiworld))
         regions.add(Region("Talta Village - Private House", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Town Hall", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - House Near Temple", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Castle Gate", world.player, world.multiworld))
+        regions.add(Region("World Map", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower", world.player, world.multiworld))
+        regions.add(Region("Devour Village", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse - 1B", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Level 1", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Old Lady's House - 2F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - House by General Store", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Cauldron Chamber", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Hall", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Rebuilding Garage", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Kluke's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Spell and Accessory Shop", world.player, world.multiworld))
         regions.add(Region("Ancient Ruins - Caverns", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 4F", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Old Lady's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 1F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 1F Hallway", world.player, world.multiworld))
+        regions.add(Region("Lot Wilderness - West", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Mechat Crash Site", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Lal Mountains", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Cafe Jibral", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Vase Workshop", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Underground", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Lago Village", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall", world.player, world.multiworld))
+        regions.add(Region("Talta Village Camp", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 2F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - Basement Hallway", world.player, world.multiworld))
+        regions.add(Region("Drill Machine - 1F", world.player, world.multiworld))
+        regions.add(Region("Drill Machine - 2F", world.player, world.multiworld))
+        regions.add(Region("Ancient Prison - Moat", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Level 3", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Old Man's House", world.player, world.multiworld))
+        regions.add(Region("Primitive Cube - Level 2", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - House by the Fountain", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Minister of State's Hall", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Gate Room", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Eternal Engine Lab", world.player, world.multiworld))
+        regions.add(Region("Ancient Ruins - Forest", world.player, world.multiworld))
+        regions.add(Region("Underground River", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse", world.player, world.multiworld))
+        regions.add(Region("Aurora Ruins", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Shu's House", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Old Man's House", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 5F Hallway", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 2F", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Village Chief's House - Basement", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village", world.player, world.multiworld))
+        regions.add(Region("Devour Forest", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Deepest Area", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 1F", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 4F", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Private House - Village Outskirts", world.player, world.multiworld))
+        regions.add(Region("Talta Village", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Guest Quarters", world.player, world.multiworld))
+        regions.add(Region("Sheep Tribe Camp - Wilderness", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Jiro's House - 2F", world.player, world.multiworld))
+        regions.add(Region("Mecha Robo Cube", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Feenu's House", world.player, world.multiworld))
+        regions.add(Region("Talta Village - Jiro's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Waiting Room - 1F", world.player, world.multiworld))
+        regions.add(Region("Treasure Storehouse - 2B", world.player, world.multiworld))
+        regions.add(Region("Road to Jibral", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 2F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Big Family's House", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 3F Hallway", world.player, world.multiworld))
+        regions.add(Region("Mural Valley - East", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Scholar's House", world.player, world.multiworld))
+        regions.add(Region("Laser Field", world.player, world.multiworld))
+        regions.add(Region("Exile Forest - Caverns", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 4F Hallway", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Mr. Bederay's House", world.player, world.multiworld))
+        regions.add(Region("Upper Mecha Base - 3F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Spell and Accessory Shop", world.player, world.multiworld))
+        regions.add(Region("Head Doctor's Room", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Item Shop", world.player, world.multiworld))
+        regions.add(Region("Lot Wilderness - East", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress - 1F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - Top Floor", world.player, world.multiworld))
+        regions.add(Region("Devour Village - Private House", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Entrance", world.player, world.multiworld))
+        regions.add(Region("Undersea Caverns", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Kitchen", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Urn Room", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - 3F", world.player, world.multiworld))
+        regions.add(Region("Gul Mountains", world.player, world.multiworld))
+        regions.add(Region("Wire Highlands", world.player, world.multiworld))
+        regions.add(Region("Mural Valley - West", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - Inner Courtyard", world.player, world.multiworld))
+        regions.add(Region("Pachess Town", world.player, world.multiworld))
+        regions.add(Region("Ancient Hospital Ruins - Hall", world.player, world.multiworld))
+        regions.add(Region("Flying Fortress - 2F", world.player, world.multiworld))
+        regions.add(Region("Mecha Base - 3F", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village", world.player, world.multiworld))
+        regions.add(Region("Forest of the Dead", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Senior Minister's Hall", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Bodyguard's Office", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Inn - 2F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Temple Basement", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Maintenance Room", world.player, world.multiworld))
+        regions.add(Region("Sea Cube - Level 2", world.player, world.multiworld))
+        regions.add(Region("Pachess Town - Elder's House", world.player, world.multiworld))
         regions.add(Region("Upper Mecha Base - 1F", world.player, world.multiworld))
         regions.add(Region("Upper Mecha Base - Top Floor", world.player, world.multiworld))
-        regions.add(Region("Alumaru Village - Sura-Sura's Friend's House", world.player, world.multiworld))
-        regions.add(Region("Treasure Storehouse", world.player, world.multiworld))
-        regions.add(Region("Noluta Village", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Inn", world.player, world.multiworld))
-        regions.add(Region("Devour Village - Inn", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - Inner Courtyard", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Lounge", world.player, world.multiworld))
-        regions.add(Region("Lago Village", world.player, world.multiworld))
-        regions.add(Region("Primitive Cube - Level 2", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - 3F", world.player, world.multiworld))
-        regions.add(Region("Flying Fortress", world.player, world.multiworld))
-        regions.add(Region("Talta Village", world.player, world.multiworld))
-        regions.add(Region("Talta Village Camp", world.player, world.multiworld))
-        regions.add(Region("Sea Cube - Deepest Area", world.player, world.multiworld))
-        regions.add(Region("Kelaso Village", world.player, world.multiworld))
-        regions.add(Region("Drill Machine - 1F", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - House Near Temple", world.player, world.multiworld))
-        regions.add(Region("Drill Machine - 2F", world.player, world.multiworld))
-        regions.add(Region("Undersea Caverns", world.player, world.multiworld))
-        regions.add(Region("Upper Mecha Base - 3F", world.player, world.multiworld))
-        regions.add(Region("Devour Village", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Inn - 2F", world.player, world.multiworld))
-        regions.add(Region("Baroy Town", world.player, world.multiworld))
-        regions.add(Region("Nene's Fortress - 4F Hallway", world.player, world.multiworld))
         regions.add(Region("Kelaso Village - Underground", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Elder's House", world.player, world.multiworld))
-        regions.add(Region("Devour Forest", world.player, world.multiworld))
-        regions.add(Region("Lago Village - Village Chief's House - Basement", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Big Family's House", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Inn - 2F", world.player, world.multiworld))
-        regions.add(Region("Kelaso Village - Feenu's House", world.player, world.multiworld))
-        regions.add(Region("Mecha Base - 1F", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Guest Quarters", world.player, world.multiworld))
-        regions.add(Region("Mecha Base - 4F", world.player, world.multiworld))
-        regions.add(Region("Primitive Cube - Level 1", world.player, world.multiworld))
-        regions.add(Region("Gul Mountains", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Zola's Quarters", world.player, world.multiworld))
-        regions.add(Region("Forest of the Dead", world.player, world.multiworld))
-        regions.add(Region("Mecha Base - 3F", world.player, world.multiworld))
-        regions.add(Region("Treasure Storehouse - 1B", world.player, world.multiworld))
-        regions.add(Region("Sea Cube - Level 3", world.player, world.multiworld))
-        regions.add(Region("Devour Village - Old Lady's House - 1F", world.player, world.multiworld))
-        regions.add(Region("Primitive Cube - Cauldron Chamber", world.player, world.multiworld))
-        regions.add(Region("Nene's Fortress - 3F Hallway", world.player, world.multiworld))
-        regions.add(Region("Mural Town", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - Urn Room", world.player, world.multiworld))
-        regions.add(Region("Sea Cube - Hall", world.player, world.multiworld))
-        regions.add(Region("Sheep Tribe Camp - Wilderness", world.player, world.multiworld))
-        regions.add(Region("Kelaso Village - Inn", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Jiro's House - 2F", world.player, world.multiworld))
-        regions.add(Region("Mural Valley - West", world.player, world.multiworld))
-        regions.add(Region("Exile Forest - Caverns", world.player, world.multiworld))
-        regions.add(Region("Devour Village - Old Lady's House - 2F", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Rebuilding Garage", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Pacifist's House", world.player, world.multiworld))
-        regions.add(Region("Lot Wilderness - East", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - 2F", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Kluke's House - 1F", world.player, world.multiworld))
-        regions.add(Region("Road to Jibral", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Waiting Room - 1F", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Cafe Jibral", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 1F", world.player, world.multiworld))
-        regions.add(Region("Primitive Cube", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Gate Room", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Shady Room", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall", world.player, world.multiworld))
-        regions.add(Region("Lago Village - Plant-Lover's House - 1F", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - Basement Hallway", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Temple Basement", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Mr. Bederay's House", world.player, world.multiworld))
-        regions.add(Region("Noluta Village - Old Man's House", world.player, world.multiworld))
-        regions.add(Region("Laser Field", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Waiting Room - 2F", world.player, world.multiworld))
-        regions.add(Region("Devour Village - Private House", world.player, world.multiworld))
-        regions.add(Region("Noluta Village - Spell and Accessory Shop", world.player, world.multiworld))
-        regions.add(Region("Mecha Robo Cube", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Castle Gate", world.player, world.multiworld))
-        regions.add(Region("Ancient Factory", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Inn", world.player, world.multiworld))
-        regions.add(Region("Mecha Base - Top Floor", world.player, world.multiworld))
-        regions.add(Region("Nene's Fortress - 5F Hallway", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Kitchen", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - House by the Fountain", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Shu's House", world.player, world.multiworld))
-        regions.add(Region("World Map", world.player, world.multiworld))
-        regions.add(Region("Upper Mecha Base - 4F", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 2F", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - House by General Store", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Item Shop", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Item Shop", world.player, world.multiworld))
-        regions.add(Region("Flying Fortress - 2F", world.player, world.multiworld))
-        regions.add(Region("Lago Village - Old Man's House", world.player, world.multiworld))
-        regions.add(Region("Noluta Village - Inn", world.player, world.multiworld))
-        regions.add(Region("Nene's Fortress - 2F Hallway", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters", world.player, world.multiworld))
-        regions.add(Region("Wire Highlands", world.player, world.multiworld))
-        regions.add(Region("Sheep Tribe Camp - Forest", world.player, world.multiworld))
-        regions.add(Region("Devour Village - Private House - Village Outskirts", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Vase Workshop", world.player, world.multiworld))
-        regions.add(Region("Ancient Hospital Ruins - Entrance", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Senior Minister's Hall", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle - 1F Great Hall - Lounge", world.player, world.multiworld))
+        regions.add(Region("Baroy Town", world.player, world.multiworld))
         regions.add(Region("Sea Cube - Level 1", world.player, world.multiworld))
-        regions.add(Region("Talta Village - Jiro's House - 1F", world.player, world.multiworld))
-        regions.add(Region("Upper Mecha Base - 2F", world.player, world.multiworld))
-        regions.add(Region("Alumaru Village - Scholar's House", world.player, world.multiworld))
-        regions.add(Region("Ancient Ruins - Forest", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town", world.player, world.multiworld))
-        regions.add(Region("Sea Cube - Level 2", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle - 1F Great Hall - Eternal Engine Lab", world.player, world.multiworld))
-        regions.add(Region("Baroy Town - Control Room", world.player, world.multiworld))
-        regions.add(Region("Treasure Storehouse - 2B", world.player, world.multiworld))
-        regions.add(Region("Mecha Base - 2F", world.player, world.multiworld))
-        regions.add(Region("Pachess Town - Large Family's House", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower - Spell and Accessory Shop", world.player, world.multiworld))
-        regions.add(Region("Jibral Castle Town - Bell Tower", world.player, world.multiworld))
-        regions.add(Region("Ancient Prison - Moat", world.player, world.multiworld))
-        regions.add(Region("Pachess Town", world.player, world.multiworld))
+        regions.add(Region("Nene's Fortress - 2F Hallway", world.player, world.multiworld))
         regions.add(Region("Kelaso Village - Kelaso Lodge", world.player, world.multiworld))
-        regions.add(Region("Noluta Village - Item Shop", world.player, world.multiworld))
-        regions.add(Region("Lot Wilderness - West", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Alumaru Village - Sura-Sura's Friend's House", world.player, world.multiworld))
+        regions.add(Region("Noluta Village", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Shady Room", world.player, world.multiworld))
+        regions.add(Region("Lago Village - Marumaro's House - 1F", world.player, world.multiworld))
+        regions.add(Region("Baroy Town - Waiting Room - 2F", world.player, world.multiworld))
+        regions.add(Region("Jibral Castle Town - Bell Tower - Inn - 1F", world.player, world.multiworld))
+        regions.add(Region("Kelaso Village - Inn", world.player, world.multiworld))
+        regions.add(Region("Noluta Village - Frado's House", world.player, world.multiworld))
     if world.options.warpsanity == "warp_points":
         regions.add(Region("Warp Points", world.player, world.multiworld))
     if world.options.warpsanity == "warp_keys":
@@ -381,117 +381,117 @@ def create_all_regions(world: BlueDragonWorld) -> None:
     if world.options.warpsanity == "warp_points_and_keys":
         regions.add(Region("Warp Points", world.player, world.multiworld))
     if world.options.skillsanity == "no_requirements_global":
-        regions.add(Region("Class Monk", world.player, world.multiworld))
-        regions.add(Region("Class Assassin", world.player, world.multiworld))
-        regions.add(Region("Class White Magic", world.player, world.multiworld))
         regions.add(Region("Class Black Magic", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master", world.player, world.multiworld))
-        regions.add(Region("Class Guardian", world.player, world.multiworld))
         regions.add(Region("Class Barrier Magic", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master", world.player, world.multiworld))
+        regions.add(Region("Class Monk", world.player, world.multiworld))
         regions.add(Region("Class Support Magic", world.player, world.multiworld))
+        regions.add(Region("Class White Magic", world.player, world.multiworld))
+        regions.add(Region("Class Assassin", world.player, world.multiworld))
+        regions.add(Region("Class Guardian", world.player, world.multiworld))
         regions.add(Region("Class Generalist", world.player, world.multiworld))
     if world.options.skillsanity == "requires_rank_global":
-        regions.add(Region("Class Monk", world.player, world.multiworld))
-        regions.add(Region("Class Assassin", world.player, world.multiworld))
-        regions.add(Region("Class White Magic", world.player, world.multiworld))
         regions.add(Region("Class Black Magic", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master", world.player, world.multiworld))
-        regions.add(Region("Class Guardian", world.player, world.multiworld))
         regions.add(Region("Class Barrier Magic", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master", world.player, world.multiworld))
+        regions.add(Region("Class Monk", world.player, world.multiworld))
         regions.add(Region("Class Support Magic", world.player, world.multiworld))
+        regions.add(Region("Class White Magic", world.player, world.multiworld))
+        regions.add(Region("Class Assassin", world.player, world.multiworld))
+        regions.add(Region("Class Guardian", world.player, world.multiworld))
         regions.add(Region("Class Generalist", world.player, world.multiworld))
     if world.options.skillsanity == "no_requirements_per_character":
-        regions.add(Region("Class Sword Master - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Shu", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Marumaro", world.player, world.multiworld))
         regions.add(Region("Class Assassin - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Zola", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Jiro", world.player, world.multiworld))
         regions.add(Region("Class Generalist - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Shu", world.player, world.multiworld))
         regions.add(Region("Class Barrier Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Zola", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Zola", world.player, world.multiworld))
     if world.options.skillsanity == "requires_rank_per_character":
-        regions.add(Region("Class Sword Master - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Shu", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Assassin - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Marumaro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Sword Master - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Support Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class White Magic - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Kluke", world.player, world.multiworld))
-        regions.add(Region("Class Guardian - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Zola", world.player, world.multiworld))
-        regions.add(Region("Class Barrier Magic - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Monk - Marumaro", world.player, world.multiworld))
         regions.add(Region("Class Assassin - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Zola", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Jiro", world.player, world.multiworld))
         regions.add(Region("Class Generalist - Jiro", world.player, world.multiworld))
-        regions.add(Region("Class Black Magic - Shu", world.player, world.multiworld))
-        regions.add(Region("Class Generalist - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Shu", world.player, world.multiworld))
         regions.add(Region("Class Barrier Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Zola", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Zola", world.player, world.multiworld))
+        regions.add(Region("Class Sword Master - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Assassin - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Generalist - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Guardian - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Monk - Kluke", world.player, world.multiworld))
+        regions.add(Region("Class Barrier Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Black Magic - Marumaro", world.player, world.multiworld))
+        regions.add(Region("Class White Magic - Shu", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Jiro", world.player, world.multiworld))
+        regions.add(Region("Class Support Magic - Zola", world.player, world.multiworld))
 
     world.multiworld.regions += regions
 
@@ -644,151 +644,151 @@ def connect_regions(world: BlueDragonWorld) -> None:
         map_wh = world.get_region("Wire Highlands")
         map_wm = world.get_region("World Map")
 
-    # Underground River
-    # Flying Fortress - 1F
-    # Mechat Crash Site
-    # Lago Village - Marumaro's House - 1F
-    # Jibral Castle Town - Bell Tower - Bodyguard's Office
-    # Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters
-    # Alumaru Village - Inn - 2F
-    # Baroy Town - Maintenance Room
-    # Ancient Hospital Ruins - Hall
-    # Jibral Castle - 1F Great Hall - Minister of State's Hall
-    # Aurora Ruins
-    # Noluta Village - Frado's House
-    # Pachess Town - Underground
-    # Alumaru Village
-    # Sheep Tribe Camp - Lal Mountains
-    # Mural Valley - East
-    # Lago Village - Town Hall
-    # Head Doctor's Room
-    # Nene's Fortress - 1F Hallway
+    # Pachess Town - Pacifist's House
+    # Ancient Factory
+    # Mural Town
     # Jibral Castle - 1F Great Hall - King's Quarters
-    # Ancient Hospital Ruins - 1F
+    # Pachess Town - Large Family's House
+    # Pachess Town - Inn
+    # Sheep Tribe Camp - Forest
+    # Talta Village - Item Shop
+    # Jibral Castle - 1F Great Hall - Zola's Quarters
+    # Baroy Town - Control Room
+    # Lago Village - Plant-Lover's House - 1F
     # Talta Village - Private House
+    # Lago Village - Town Hall
+    # Baroy Town - House Near Temple
+    # Jibral Castle Town - Castle Gate
+    # World Map
+    # Jibral Castle Town - Bell Tower
+    # Devour Village
+    # Treasure Storehouse - 1B
+    # Primitive Cube - Level 1
+    # Devour Village - Old Lady's House - 2F
+    # Baroy Town - House by General Store
+    # Primitive Cube - Cauldron Chamber
+    # Sea Cube - Hall
+    # Baroy Town - Rebuilding Garage
+    # Talta Village - Kluke's House - 1F
+    # Noluta Village - Spell and Accessory Shop
     # Ancient Ruins - Caverns
+    # Mecha Base - 4F
+    # Devour Village - Old Lady's House - 1F
+    # Ancient Hospital Ruins - 1F
+    # Jibral Castle Town - Bell Tower - Inn - 2F
+    # Nene's Fortress - 1F Hallway
+    # Lot Wilderness - West
+    # Primitive Cube
+    # Noluta Village - Item Shop
+    # Devour Village - Inn
+    # Mechat Crash Site
+    # Sheep Tribe Camp - Lal Mountains
+    # Jibral Castle Town - Bell Tower - Cafe Jibral
+    # Jibral Castle Town - Bell Tower - Vase Workshop
+    # Pachess Town - Underground
+    # Talta Village - Inn
+    # Lago Village
+    # Jibral Castle - 1F Great Hall
+    # Talta Village Camp
+    # Mecha Base - 2F
+    # Jibral Castle - Basement Hallway
+    # Drill Machine - 1F
+    # Drill Machine - 2F
+    # Ancient Prison - Moat
+    # Sea Cube - Level 3
+    # Lago Village - Old Man's House
+    # Primitive Cube - Level 2
+    # Jibral Castle Town - Bell Tower - House by the Fountain
+    # Jibral Castle - 1F Great Hall - Minister of State's Hall
+    # Baroy Town - Gate Room
+    # Jibral Castle - 1F Great Hall - Eternal Engine Lab
+    # Ancient Ruins - Forest
+    # Underground River
+    # Alumaru Village - Inn - 2F
+    # Treasure Storehouse
+    # Aurora Ruins
+    # Talta Village - Shu's House
+    # Noluta Village - Old Man's House
+    # Nene's Fortress - 5F Hallway
+    # Upper Mecha Base - 2F
+    # Lago Village - Village Chief's House - Basement
+    # Kelaso Village
+    # Devour Forest
+    # Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters
+    # Sea Cube - Deepest Area
+    # Mecha Base - 1F
+    # Upper Mecha Base - 4F
+    # Devour Village - Private House - Village Outskirts
+    # Talta Village
+    # Baroy Town - Inn - 2F
+    # Jibral Castle - 1F Great Hall - Guest Quarters
+    # Sheep Tribe Camp - Wilderness
+    # Flying Fortress
+    # Talta Village - Jiro's House - 2F
+    # Mecha Robo Cube
+    # Kelaso Village - Feenu's House
+    # Talta Village - Jiro's House - 1F
+    # Baroy Town - Waiting Room - 1F
+    # Treasure Storehouse - 2B
+    # Road to Jibral
+    # Ancient Hospital Ruins - 2F
+    # Jibral Castle Town
+    # Pachess Town - Big Family's House
+    # Nene's Fortress - 3F Hallway
+    # Mural Valley - East
+    # Alumaru Village - Scholar's House
+    # Laser Field
+    # Exile Forest - Caverns
+    # Nene's Fortress - 4F Hallway
+    # Pachess Town - Mr. Bederay's House
+    # Upper Mecha Base - 3F
+    # Jibral Castle Town - Bell Tower - Spell and Accessory Shop
+    # Head Doctor's Room
+    # Jibral Castle - 1F Great Hall - Blademasters' Waiting Quarters
+    # Jibral Castle Town - Bell Tower - Item Shop
+    # Lot Wilderness - East
+    # Flying Fortress - 1F
+    # Mecha Base - Top Floor
+    # Devour Village - Private House
+    # Ancient Hospital Ruins - Entrance
+    # Undersea Caverns
+    # Jibral Castle - 1F Great Hall - Kitchen
+    # Ancient Hospital Ruins - Urn Room
+    # Ancient Hospital Ruins - 3F
+    # Gul Mountains
+    # Wire Highlands
+    # Mural Valley - West
+    # Jibral Castle - Inner Courtyard
+    # Pachess Town
+    # Ancient Hospital Ruins - Hall
+    # Flying Fortress - 2F
+    # Mecha Base - 3F
+    # Alumaru Village
+    # Forest of the Dead
+    # Jibral Castle - 1F Great Hall - Senior Minister's Hall
+    # Jibral Castle Town - Bell Tower - Bodyguard's Office
+    # Jibral Castle Town - Inn - 2F
+    # Baroy Town - Temple Basement
+    # Baroy Town - Maintenance Room
+    # Sea Cube - Level 2
+    # Pachess Town - Elder's House
     # Upper Mecha Base - 1F
     # Upper Mecha Base - Top Floor
-    # Alumaru Village - Sura-Sura's Friend's House
-    # Treasure Storehouse
-    # Noluta Village
-    # Pachess Town - Inn
-    # Devour Village - Inn
-    # Jibral Castle - Inner Courtyard
-    # Jibral Castle - 1F Great Hall - Lounge
-    # Lago Village
-    # Primitive Cube - Level 2
-    # Ancient Hospital Ruins - 3F
-    # Flying Fortress
-    # Talta Village
-    # Talta Village Camp
-    # Sea Cube - Deepest Area
-    # Kelaso Village
-    # Drill Machine - 1F
-    # Baroy Town - House Near Temple
-    # Drill Machine - 2F
-    # Undersea Caverns
-    # Upper Mecha Base - 3F
-    # Devour Village
-    # Baroy Town - Inn - 2F
-    # Baroy Town
-    # Nene's Fortress - 4F Hallway
     # Kelaso Village - Underground
-    # Pachess Town - Elder's House
-    # Devour Forest
-    # Lago Village - Village Chief's House - Basement
-    # Pachess Town - Big Family's House
-    # Jibral Castle Town - Inn - 2F
-    # Kelaso Village - Feenu's House
-    # Mecha Base - 1F
-    # Jibral Castle - 1F Great Hall - Guest Quarters
-    # Mecha Base - 4F
-    # Primitive Cube - Level 1
-    # Gul Mountains
-    # Jibral Castle - 1F Great Hall - Zola's Quarters
-    # Forest of the Dead
-    # Mecha Base - 3F
-    # Treasure Storehouse - 1B
-    # Sea Cube - Level 3
-    # Devour Village - Old Lady's House - 1F
-    # Primitive Cube - Cauldron Chamber
-    # Nene's Fortress - 3F Hallway
-    # Mural Town
-    # Ancient Hospital Ruins - Urn Room
-    # Sea Cube - Hall
-    # Sheep Tribe Camp - Wilderness
-    # Kelaso Village - Inn
-    # Talta Village - Jiro's House - 2F
-    # Mural Valley - West
-    # Exile Forest - Caverns
-    # Devour Village - Old Lady's House - 2F
-    # Baroy Town - Rebuilding Garage
-    # Pachess Town - Pacifist's House
-    # Lot Wilderness - East
-    # Ancient Hospital Ruins - 2F
-    # Talta Village - Kluke's House - 1F
-    # Road to Jibral
-    # Baroy Town - Waiting Room - 1F
-    # Jibral Castle Town - Bell Tower - Cafe Jibral
-    # Jibral Castle Town - Bell Tower - Inn - 1F
-    # Primitive Cube
-    # Baroy Town - Gate Room
-    # Jibral Castle Town - Bell Tower - Shady Room
-    # Jibral Castle - 1F Great Hall
-    # Lago Village - Plant-Lover's House - 1F
-    # Jibral Castle - Basement Hallway
-    # Baroy Town - Temple Basement
-    # Pachess Town - Mr. Bederay's House
-    # Noluta Village - Old Man's House
-    # Laser Field
-    # Baroy Town - Waiting Room - 2F
-    # Devour Village - Private House
-    # Noluta Village - Spell and Accessory Shop
-    # Mecha Robo Cube
-    # Jibral Castle Town - Castle Gate
-    # Ancient Factory
-    # Talta Village - Inn
-    # Mecha Base - Top Floor
-    # Nene's Fortress - 5F Hallway
-    # Jibral Castle - 1F Great Hall - Kitchen
-    # Jibral Castle Town - Bell Tower - House by the Fountain
-    # Talta Village - Shu's House
-    # World Map
-    # Upper Mecha Base - 4F
-    # Jibral Castle Town - Bell Tower - Inn - 2F
-    # Baroy Town - House by General Store
-    # Jibral Castle Town - Bell Tower - Item Shop
-    # Talta Village - Item Shop
-    # Flying Fortress - 2F
-    # Lago Village - Old Man's House
-    # Noluta Village - Inn
-    # Nene's Fortress - 2F Hallway
-    # Jibral Castle - 1F Great Hall - Soldiers' Waiting Quarters
-    # Wire Highlands
-    # Sheep Tribe Camp - Forest
-    # Devour Village - Private House - Village Outskirts
-    # Jibral Castle Town - Bell Tower - Vase Workshop
-    # Ancient Hospital Ruins - Entrance
-    # Jibral Castle - 1F Great Hall - Senior Minister's Hall
+    # Jibral Castle - 1F Great Hall - Lounge
+    # Baroy Town
     # Sea Cube - Level 1
-    # Talta Village - Jiro's House - 1F
-    # Upper Mecha Base - 2F
-    # Alumaru Village - Scholar's House
-    # Ancient Ruins - Forest
-    # Jibral Castle Town
-    # Sea Cube - Level 2
-    # Jibral Castle - 1F Great Hall - Eternal Engine Lab
-    # Baroy Town - Control Room
-    # Treasure Storehouse - 2B
-    # Mecha Base - 2F
-    # Pachess Town - Large Family's House
-    # Jibral Castle Town - Bell Tower - Spell and Accessory Shop
-    # Jibral Castle Town - Bell Tower
-    # Ancient Prison - Moat
-    # Pachess Town
+    # Nene's Fortress - 2F Hallway
     # Kelaso Village - Kelaso Lodge
-    # Noluta Village - Item Shop
-    # Lot Wilderness - West
+    # Noluta Village - Inn
+    # Alumaru Village - Sura-Sura's Friend's House
+    # Noluta Village
+    # Jibral Castle Town - Bell Tower - Shady Room
+    # Lago Village - Marumaro's House - 1F
+    # Baroy Town - Waiting Room - 2F
+    # Jibral Castle Town - Bell Tower - Inn - 1F
+    # Kelaso Village - Inn
+    # Noluta Village - Frado's House
     if world.options.warpsanity == "warp_points":
         warps = world.get_region("Warp Points")
 
@@ -812,14 +812,14 @@ def connect_regions(world: BlueDragonWorld) -> None:
         class_sword_master = world.get_region("Class Sword Master")
         class_white_magic = world.get_region("Class White Magic")
 
-    # Class Monk
-    # Class Assassin
-    # Class White Magic
     # Class Black Magic
-    # Class Sword Master
-    # Class Guardian
     # Class Barrier Magic
+    # Class Sword Master
+    # Class Monk
     # Class Support Magic
+    # Class White Magic
+    # Class Assassin
+    # Class Guardian
     # Class Generalist
     if world.options.skillsanity == "requires_rank_global":
         class_assassin = world.get_region("Class Assassin")
@@ -832,14 +832,14 @@ def connect_regions(world: BlueDragonWorld) -> None:
         class_sword_master = world.get_region("Class Sword Master")
         class_white_magic = world.get_region("Class White Magic")
 
-    # Class Monk
-    # Class Assassin
-    # Class White Magic
     # Class Black Magic
-    # Class Sword Master
-    # Class Guardian
     # Class Barrier Magic
+    # Class Sword Master
+    # Class Monk
     # Class Support Magic
+    # Class White Magic
+    # Class Assassin
+    # Class Guardian
     # Class Generalist
     if world.options.skillsanity == "no_requirements_per_character":
         class_assassin_jiro = world.get_region("Class Assassin - Jiro")
@@ -888,51 +888,51 @@ def connect_regions(world: BlueDragonWorld) -> None:
         class_white_magic_shu = world.get_region("Class White Magic - Shu")
         class_white_magic_zola = world.get_region("Class White Magic - Zola")
 
-    # Class Sword Master - Zola
-    # Class Support Magic - Marumaro
-    # Class Guardian - Marumaro
-    # Class White Magic - Shu
-    # Class Support Magic - Shu
-    # Class Barrier Magic - Marumaro
-    # Class Monk - Zola
-    # Class Assassin - Zola
-    # Class Barrier Magic - Shu
-    # Class Support Magic - Jiro
-    # Class Sword Master - Marumaro
-    # Class Assassin - Kluke
-    # Class Guardian - Shu
-    # Class White Magic - Jiro
-    # Class Monk - Kluke
-    # Class Guardian - Jiro
-    # Class Black Magic - Zola
-    # Class Assassin - Shu
-    # Class Black Magic - Jiro
-    # Class Assassin - Marumaro
-    # Class Black Magic - Marumaro
-    # Class Sword Master - Shu
-    # Class Sword Master - Jiro
-    # Class Monk - Jiro
-    # Class Barrier Magic - Zola
-    # Class Generalist - Shu
-    # Class Support Magic - Zola
-    # Class White Magic - Marumaro
-    # Class Monk - Shu
-    # Class Sword Master - Kluke
-    # Class White Magic - Kluke
-    # Class Support Magic - Kluke
-    # Class Guardian - Kluke
-    # Class Generalist - Kluke
-    # Class White Magic - Zola
-    # Class Black Magic - Kluke
-    # Class Guardian - Zola
-    # Class Generalist - Zola
-    # Class Barrier Magic - Jiro
-    # Class Monk - Marumaro
     # Class Assassin - Jiro
+    # Class Assassin - Kluke
+    # Class Assassin - Zola
+    # Class Support Magic - Kluke
+    # Class Monk - Zola
+    # Class White Magic - Marumaro
+    # Class Guardian - Jiro
+    # Class White Magic - Kluke
+    # Class Guardian - Zola
+    # Class Assassin - Marumaro
+    # Class Black Magic - Zola
+    # Class Sword Master - Jiro
     # Class Generalist - Jiro
-    # Class Black Magic - Shu
-    # Class Generalist - Marumaro
+    # Class Sword Master - Shu
     # Class Barrier Magic - Kluke
+    # Class Support Magic - Shu
+    # Class Sword Master - Zola
+    # Class White Magic - Zola
+    # Class Generalist - Zola
+    # Class Support Magic - Marumaro
+    # Class Black Magic - Shu
+    # Class Sword Master - Kluke
+    # Class Barrier Magic - Jiro
+    # Class Guardian - Shu
+    # Class Black Magic - Jiro
+    # Class Monk - Marumaro
+    # Class Barrier Magic - Zola
+    # Class Sword Master - Marumaro
+    # Class White Magic - Jiro
+    # Class Barrier Magic - Marumaro
+    # Class Guardian - Marumaro
+    # Class Assassin - Shu
+    # Class Generalist - Marumaro
+    # Class Monk - Shu
+    # Class Generalist - Shu
+    # Class Generalist - Kluke
+    # Class Monk - Jiro
+    # Class Guardian - Kluke
+    # Class Black Magic - Kluke
+    # Class Monk - Kluke
+    # Class Barrier Magic - Shu
+    # Class Black Magic - Marumaro
+    # Class White Magic - Shu
+    # Class Support Magic - Jiro
+    # Class Support Magic - Zola
     if world.options.skillsanity == "requires_rank_per_character":
         class_assassin_jiro = world.get_region("Class Assassin - Jiro")
         class_assassin_kluke = world.get_region("Class Assassin - Kluke")
@@ -980,48 +980,48 @@ def connect_regions(world: BlueDragonWorld) -> None:
         class_white_magic_shu = world.get_region("Class White Magic - Shu")
         class_white_magic_zola = world.get_region("Class White Magic - Zola")
 
-    # Class Sword Master - Zola
-    # Class Support Magic - Marumaro
-    # Class Guardian - Marumaro
-    # Class White Magic - Shu
-    # Class Support Magic - Shu
-    # Class Barrier Magic - Marumaro
-    # Class Monk - Zola
-    # Class Assassin - Zola
-    # Class Barrier Magic - Shu
-    # Class Support Magic - Jiro
-    # Class Sword Master - Marumaro
-    # Class Assassin - Kluke
-    # Class Guardian - Shu
-    # Class White Magic - Jiro
-    # Class Monk - Kluke
-    # Class Guardian - Jiro
-    # Class Black Magic - Zola
-    # Class Assassin - Shu
-    # Class Black Magic - Jiro
-    # Class Assassin - Marumaro
-    # Class Black Magic - Marumaro
-    # Class Sword Master - Shu
-    # Class Sword Master - Jiro
-    # Class Monk - Jiro
-    # Class Barrier Magic - Zola
-    # Class Generalist - Shu
-    # Class Support Magic - Zola
-    # Class White Magic - Marumaro
-    # Class Monk - Shu
-    # Class Sword Master - Kluke
-    # Class White Magic - Kluke
-    # Class Support Magic - Kluke
-    # Class Guardian - Kluke
-    # Class Generalist - Kluke
-    # Class White Magic - Zola
-    # Class Black Magic - Kluke
-    # Class Guardian - Zola
-    # Class Generalist - Zola
-    # Class Barrier Magic - Jiro
-    # Class Monk - Marumaro
     # Class Assassin - Jiro
+    # Class Assassin - Kluke
+    # Class Assassin - Zola
+    # Class Support Magic - Kluke
+    # Class Monk - Zola
+    # Class White Magic - Marumaro
+    # Class Guardian - Jiro
+    # Class White Magic - Kluke
+    # Class Guardian - Zola
+    # Class Assassin - Marumaro
+    # Class Black Magic - Zola
+    # Class Sword Master - Jiro
     # Class Generalist - Jiro
-    # Class Black Magic - Shu
-    # Class Generalist - Marumaro
+    # Class Sword Master - Shu
     # Class Barrier Magic - Kluke
+    # Class Support Magic - Shu
+    # Class Sword Master - Zola
+    # Class White Magic - Zola
+    # Class Generalist - Zola
+    # Class Support Magic - Marumaro
+    # Class Black Magic - Shu
+    # Class Sword Master - Kluke
+    # Class Barrier Magic - Jiro
+    # Class Guardian - Shu
+    # Class Black Magic - Jiro
+    # Class Monk - Marumaro
+    # Class Barrier Magic - Zola
+    # Class Sword Master - Marumaro
+    # Class White Magic - Jiro
+    # Class Barrier Magic - Marumaro
+    # Class Guardian - Marumaro
+    # Class Assassin - Shu
+    # Class Generalist - Marumaro
+    # Class Monk - Shu
+    # Class Generalist - Shu
+    # Class Generalist - Kluke
+    # Class Monk - Jiro
+    # Class Guardian - Kluke
+    # Class Black Magic - Kluke
+    # Class Monk - Kluke
+    # Class Barrier Magic - Shu
+    # Class Black Magic - Marumaro
+    # Class White Magic - Shu
+    # Class Support Magic - Jiro
+    # Class Support Magic - Zola
