@@ -8,23 +8,24 @@ from math import floor
 
 WORLD_SIZE: tuple[int, int] = (12000, 12000)
 
-class MultiValueEnum(Enum):
-    def __new__(cls, value, *values):
+class IntStrEnum(Enum):
+    _string_: str
+    def __new__(cls, ivalue: int, svalue: str):
         self = object.__new__(cls)
-        self._value_ = value
-        for v in values:
-            self._add_value_alias_(v)
+        self._value_ = ivalue
+        self._string_ = svalue
+        self._add_value_alias_(svalue)
         return self
 
-class AreaType(MultiValueEnum):
-    _init_ = "value string"
+    def __str__(self) -> str:
+        return self._string_
 
+class AreaType(IntStrEnum):
     TOWN = 1, "bg"
     INDOOR = 2, "bi"
     DUNGEON = 3, "dg"
     WORLD = 4, "wd"
     CUBE = 5, "wc"
-        
 
 class BarrierType(Enum):
     NONE = 0
@@ -74,6 +75,9 @@ class Location:
         self.name = name
         self.id = id
         self.area_type = area_type
+        self.map_changes = []
+        self.entry_points = []
+        self.chests = []
 
 location_map: dict[str, Location]
 
@@ -90,11 +94,31 @@ def generate() -> None:
 
             area_type: AreaType = AreaType(int(re_groups.group(1)))
             id = int(re_groups.group(2) + re_groups.group(3) + re_groups.group(4))
-            name = area_names[area_type][id]
+
+            if area_type not in area_names:
+                print(f"No names for {area_type}")
+                continue
+
+            if id in area_names[area_type]:
+                name = area_names[area_type][id]
+            else:
+                name = f"{area_type}{id}"
+                print(f"No name for {name}")
+
             loc = Location(name, id, area_type)
 
             with open(f"{root}/{"/".join(dirs)}/{file}") as scene:
-                pass
+                for line in scene:
+                    # Map Change
+                    re_groups = regex.match("\\s*map_change\\(area_type=([1-5]), stage=([0-9]+).*entry_point=([0-9]+)", line)
+                    if re_groups:
+                        loc.map_changes.append(MapChange(AreaType(int(re_groups.group(1))), int(re_groups.group(2)), int(re_groups.group(3))))
+                        continue
+
+                    # Entry Point
+                    re_groups = regex.match("warp\\s.*id=([0-9]+)", line)
+                
+
 
 
 def get_area_name_for_point(world_x: float, world_z: float) -> str:
@@ -166,7 +190,5 @@ if __name__ == "__main__":
                     area_names[AreaType.CUBE] = {}
                 if id not in area_names[AreaType.CUBE]:
                     area_names[AreaType.CUBE][id] = row[name_field]
-
-    # print(area_names)
 
     generate()
