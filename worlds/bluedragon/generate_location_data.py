@@ -1,5 +1,6 @@
 import os
 import regex
+import json
 
 from enum import Enum
 from pybmp import BMP
@@ -81,7 +82,7 @@ class Location:
         self.entry_points = []
         self.chests = []
 
-location_map: dict[str, Location] = {}
+location_map: dict[tuple[AreaType, int], Location] = {}
 
 def generate() -> None:
     for (root, dirs, files) in os.walk("data/script"):
@@ -108,7 +109,7 @@ def generate() -> None:
                 print(f"No name for {name}")
 
             loc = Location(name, id, area_type)
-            location_map[name] = loc
+            location_map[(area_type, id)] = loc
 
             with open(f"{root}/{"/".join(dirs)}/{file}") as scene:
                 entry_point_id: int|None = None
@@ -143,7 +144,7 @@ def generate() -> None:
                             continue
 
                     if entry_point_id or (chest_id and not chest_position):
-                        # Position
+                        # Entry Point/Chest Position
                         re_groups = regex.match("\\s*position = \\((-?\\d+\\.\\d+), (-?\\d+\\.\\d+), (-?\\d+\\.\\d+)\\)", line)
                         if re_groups:
                             position = (float(re_groups.group(1)), float(re_groups.group(2)), float(re_groups.group(3)))
@@ -162,6 +163,59 @@ def generate() -> None:
                         loc.map_changes.append(MapChange(AreaType(int(re_groups.group(1))), int(re_groups.group(2)), int(re_groups.group(3))))
                         continue
 
+    with open("location_data.json", "w") as f:
+        f.write("{")
+        first = True
+        for (area_type, id), location in location_map.items():
+            if not first:
+                f.write(",")
+            f.write(f'\n    "{area_type}{id}" : {{\n')
+            f.write(f'        "name" : "{location.name}",\n')
+            f.write(f'        "id" : {location.id},\n')
+            f.write(f'        "area_type" : "{location.area_type.value}",\n')
+            f.write(f'        "map_changes" : [\n')
+            first = True
+            for map_change in location.map_changes:
+                if not first:
+                    f.write(",")
+                first = False
+
+                f.write(f'\n            {{\n')
+                f.write(f'                "dest_area_type" : "{map_change.dest_area_type}",\n')
+                f.write(f'                "dest_stage" : {map_change.dest_stage},\n')
+                f.write(f'                "dest_entry_point" : {map_change.dest_entry_point}\n')
+                f.write(f'            }}')
+            f.write("\n        ],\n")
+            f.write(f'        "entry_points" : [')
+            first = True
+            for entry_point in location.entry_points:
+                if not first:
+                    f.write(",")
+                first = False
+
+                f.write(f'\n            {{\n')
+                f.write(f'                "id" : {entry_point.id},\n')
+                f.write(f'                "position" : {entry_point.id}\n')
+                f.write(f'            }}')
+            f.write("\n        ],\n")
+            f.write(f'        "chests" : [')
+            first = True
+            for chest in location.chests:
+                if not first:
+                    f.write(",")
+                first = False
+
+                f.write(f'\n            {{\n')
+                f.write(f'                "id" : {chest.id},\n')
+                f.write(f'                "item_id" : {chest.item_id},\n')
+                f.write(f'                "item_qty" : {chest.item_qty}\n')
+                if chest.barrier != BarrierType.NONE:
+                    f.write(f',\n                "barrier_type" : {chest.barrier.value}\n')
+                f.write(f'            }}')
+            f.write("\n        ]")
+            f.write("\n    }")
+            first = False
+        f.write("\n}")
 
 def get_area_name_for_point(world_x: float, world_z: float) -> str:
     x = floor((world_x + WORLD_SIZE[0]/2) * area_world.width/WORLD_SIZE[0])
