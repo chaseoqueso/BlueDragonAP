@@ -56,12 +56,14 @@ class EntryPoint:
 class Chest:
     id: int
     item_id: int
+    item_qty: int
     barrier: BarrierType
 
-    def __init__(self, id: int, item_id: int, barrier=BarrierType.NONE) -> None:
+    def __init__(self, id:int, item_id:int, item_qty:int, barrier=BarrierType.NONE) -> None:
         self.id = id
         self.item_id = item_id
         self.barrier = barrier
+        self.item_qty = item_qty
 
 class Location:
     name: str
@@ -79,7 +81,7 @@ class Location:
         self.entry_points = []
         self.chests = []
 
-location_map: dict[str, Location]
+location_map: dict[str, Location] = {}
 
 def generate() -> None:
     for (root, dirs, files) in os.walk("data/script"):
@@ -106,19 +108,59 @@ def generate() -> None:
                 print(f"No name for {name}")
 
             loc = Location(name, id, area_type)
+            location_map[name] = loc
 
             with open(f"{root}/{"/".join(dirs)}/{file}") as scene:
+                entry_point_id: int|None = None
+                chest_id: int|None = None
+                chest_position: tuple[float, float, float]|None = None
                 for line in scene:
+                    if chest_id == None:
+                        # Chest ID
+                        re_groups = regex.match("link.*id=(\\d+)", line)
+                        if re_groups:
+                            chest_id = int(re_groups.group(1))
+                            continue
+                    elif chest_position:
+                        # Chest Item
+                        re_groups = regex.match("\\s*give_item\\(item=(\\d+).*qty=(\\d+)", line)
+                        if re_groups:
+                            loc.chests.append(Chest(
+                                chest_id,
+                                int(re_groups.group(1)),
+                                int(re_groups.group(2))
+                            ))
+                            chest_id = None
+                            chest_position = None
+                            continue
+
+
+                    if entry_point_id == None:
+                        # Entry Point ID
+                        re_groups = regex.match("warp\\s.*id=(\\d+)", line)
+                        if re_groups:
+                            entry_point_id = int(re_groups.group(1))
+                            continue
+
+                    if entry_point_id or (chest_id and not chest_position):
+                        # Position
+                        re_groups = regex.match("\\s*position = \\((-?\\d+\\.\\d+), (-?\\d+\\.\\d+), (-?\\d+\\.\\d+)\\)", line)
+                        if re_groups:
+                            position = (float(re_groups.group(1)), float(re_groups.group(2)), float(re_groups.group(3)))
+                            if entry_point_id:
+                                loc.entry_points.append(EntryPoint(entry_point_id, position))
+                                entry_point_id = None
+                                continue
+                            elif chest_id:
+                                chest_position = position
+                                continue
+
+
                     # Map Change
-                    re_groups = regex.match("\\s*map_change\\(area_type=([1-5]), stage=([0-9]+).*entry_point=([0-9]+)", line)
+                    re_groups = regex.match("\\s*map_change\\(area_type=([1-5]), stage=(\\d+).*entry_point=(\\d+)", line)
                     if re_groups:
                         loc.map_changes.append(MapChange(AreaType(int(re_groups.group(1))), int(re_groups.group(2)), int(re_groups.group(3))))
                         continue
-
-                    # Entry Point
-                    re_groups = regex.match("warp\\s.*id=([0-9]+)", line)
-                
-
 
 
 def get_area_name_for_point(world_x: float, world_z: float) -> str:
