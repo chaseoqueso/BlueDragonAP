@@ -1,6 +1,7 @@
 import os
 import regex
 import json
+import string
 
 from collections import deque
 from enum import Enum
@@ -14,6 +15,8 @@ area_world: BMP
 area_world_bytes: bytes
 world_connections: dict[int, list[int]] = {}
 area_names: dict[AreaType, dict[int, str]] = {}
+location_map: dict[tuple[AreaType, int], Location] = {}
+chest_lookup: dict[int, tuple[ChestType, int, int]] = {}
 
 class IntStrEnum(Enum):
     _string_: str
@@ -41,6 +44,11 @@ class BarrierType(Enum):
     GREEN = 3
     WHITE = 4
     BLACK = 5
+
+class ChestType(Enum):
+    ITEM = 0
+    GOLD = 1
+    MEDALS = 2    
 
 class MapChange:
     dest_area_type: AreaType
@@ -79,12 +87,14 @@ class EntryPoint:
 
 class Chest:
     id: int
+    chest_type: ChestType
     item_id: int
     item_qty: int
     barrier: BarrierType
 
-    def __init__(self, id:int, item_id:int, item_qty:int, barrier=BarrierType.NONE) -> None:
+    def __init__(self, id:int, type:ChestType, item_id:int, item_qty:int, barrier=BarrierType.NONE) -> None:
         self.id = id
+        self.chest_type = type
         self.item_id = item_id
         self.barrier = barrier
         self.item_qty = item_qty
@@ -105,8 +115,6 @@ class Location:
         self.entry_points = {}
         self.chests = []
 
-location_map: dict[tuple[AreaType, int], Location] = {}
-
 def get_area_id_for_point(world_x: float, world_z: float) -> int:
     if len(area_names) == 0:
         read_area_names()
@@ -124,6 +132,9 @@ def generate_location_data() -> None:
 
     if len(world_connections) == 0:
         generate_world_connections()
+
+    if len(chest_lookup) == 0:
+        read_chest_data()
 
     wd_map_changes: dict[int, set[tuple[AreaType, int]]] = {}
     for (root, dirs, files) in os.walk("data/script"):
@@ -151,6 +162,7 @@ def generate_location_data() -> None:
             else:
                 if id in area_names[area_type]:
                     name = area_names[area_type].pop(id)
+                    print(name)
                 else:
                     name = f"{area_type}{id}"
                     print(f"No name for {name}")
@@ -158,15 +170,14 @@ def generate_location_data() -> None:
                 loc = Location(name, id, area_type)
                 location_map[(area_type, id)] = loc
 
-            with open(f"{root}/{"/".join(dirs)}/{file}") as scene:
+            with open(f"{root}/{"/".join(dirs)}/{file}", "r") as scene:
                 entry_point_id: int|None = None
                 chest_id: int|None = None
-                chest_position: tuple[float, float, float]|None = None
                 position = None
                 for line in scene:
                     if chest_id == None:
                         # Chest ID
-                        re_groups = regex.match("link.*id=(\\d+)", line)
+                        re_groups = regex.match("\\s*quest_patch\\(quest=(\\d+)\\)", line)
                         if re_groups:
                             chest_id = int(re_groups.group(1))
                             continue
@@ -177,10 +188,12 @@ def generate_location_data() -> None:
                             if area_type == AreaType.WORLD or loc == None:
                                 loc = location_map[(AreaType.WORLD, get_area_id_for_point(position[0], position[2]))]
 
+                            chest_type, item_id, item_qty = chest_lookup[chest_id]
                             loc.chests.append(Chest(
                                 chest_id,
-                                int(re_groups.group(1)),
-                                int(re_groups.group(2))
+                                chest_type,
+                                item_id,
+                                item_qty
                             ))
                             chest_id = None
                             continue
@@ -239,7 +252,6 @@ def generate_location_data() -> None:
                         loc.map_changes.add(map_change)
                         continue
 
-
     for source, dests in world_connections.items():
         source = int(source)
         loc_id = (AreaType.WORLD, source)
@@ -266,12 +278,12 @@ def generate_location_data() -> None:
         traversed.add(loc_id)
 
         loc = location_map[loc_id]
-        print(f'Visiting {loc_id[0]}{loc_id[1]} - "{loc.name}"')
+        # print(f'Visiting {loc_id[0]}{loc_id[1]} - "{loc.name}"')
 
         for map_change in loc.map_changes:
             loc_id = (map_change.dest_area_type, map_change.dest_stage)
             if loc_id not in traversed and loc_id not in to_traverse:
-                print(f'Adding {loc_id[0]}{loc_id[1]} - "{location_map[loc_id].name}" (from {loc.area_type}{loc.id} - "{loc.name}")')
+                # print(f'Adding {loc_id[0]}{loc_id[1]} - "{location_map[loc_id].name}" (from {loc.area_type}{loc.id} - "{loc.name}")')
                 queue.append(loc_id)
                 to_traverse.add(loc_id)
 
@@ -282,7 +294,7 @@ def generate_location_data() -> None:
             if (area_type, id) not in traversed:
                 print(f'Unreachable area: {area_type}{id} - "{location.name}"')
                 continue
-            
+
             if not first:
                 f.write(",")
             f.write(f'\n    "{area_type}{id}" : {{\n')
@@ -396,7 +408,7 @@ def read_area_names():
 
             # Indoor
             if re_groups.group(1) == "bi":
-                id = int(re_groups.group(2) + f"{ord(re_groups.group(3)) - 97:02d}" + re_groups.group(4))
+                id = int(re_groups.group(2) + f"{string.ascii_lowercase.index(re_groups.group(3)):02d}" + re_groups.group(4))
                 if AreaType.INDOOR not in area_names:
                     area_names[AreaType.INDOOR] = {}
                 if id not in area_names[AreaType.INDOOR]:
@@ -419,6 +431,32 @@ def read_area_names():
                     area_names[AreaType.CUBE][id] = row[name_field]
 
     # print(area_names)
+
+def read_chest_data() -> None:
+    with open("data/item_set_table.csv", "r", encoding="cp932") as item_sets:
+        item_reader = DictReader(item_sets)
+        set_start_field = item_reader.fieldnames[0] #type: ignore
+        chest_id_field = item_reader.fieldnames[1] #type: ignore
+        item_id_field = item_reader.fieldnames[2] #type: ignore
+        item_qty_field = item_reader.fieldnames[3] #type: ignore
+        for row in item_reader:
+            if row[set_start_field] != "1" and row[chest_id_field] != "":
+                print(row)
+                if row[item_id_field] == "1000":
+                    chest_type = ChestType.GOLD
+                    item_id = 1000
+                elif row[item_id_field] == "2000":
+                    chest_type = ChestType.MEDALS
+                    item_id = 2000
+                else:
+                    chest_type = ChestType.ITEM
+                    re_groups = regex.match("ITM(\\d{3})", row[item_id_field])
+                    if not re_groups:
+                        print("ITM ID did not match pattern")
+                        continue
+                    item_id = int(re_groups.group(1))
+
+                chest_lookup[int(row[chest_id_field])] = (chest_type, item_id, int(row[item_qty_field]))
 
 
 if __name__ == "__main__":
