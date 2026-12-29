@@ -2,12 +2,18 @@ import os
 import regex
 import json
 
+from collections import deque
 from enum import Enum
 from pybmp import BMP
 from csv import DictReader
 from math import floor
 
 WORLD_SIZE: tuple[int, int] = (12000, 12000)
+
+area_world: BMP
+area_world_bytes: bytes
+world_connections: dict[int, list[int]] = {}
+area_names: dict[AreaType, dict[int, str]] = {}
 
 class IntStrEnum(Enum):
     _string_: str
@@ -46,6 +52,23 @@ class MapChange:
         self.dest_stage = dest_stage_id
         self.dest_entry_point = dest_entry_point_id
 
+    def __eq__(self, other):
+        if isinstance(other, MapChange):
+            return ((self.dest_area_type == other.dest_area_type) and 
+                    (self.dest_stage == other.dest_stage) and
+                    (self.dest_entry_point == other.dest_entry_point))
+        else:
+            return False
+        
+    def __ne__(self, other):
+        return (not self.__eq__(other))
+
+    def __repr__(self) -> str:
+        return f'MapChange({self.dest_area_type}, {self.dest_stage}, {self.dest_entry_point})'
+
+    def __hash__(self) -> int:
+        return hash(self.__repr__())
+
 class EntryPoint:
     id: int
     position: tuple[float, float, float]
@@ -70,21 +93,39 @@ class Location:
     name: str
     id: int
     area_type: AreaType
-    map_changes: list[MapChange]
-    entry_points: list[EntryPoint]
+    map_changes: set[MapChange]
+    entry_points: dict[int, EntryPoint]
     chests: list[Chest]
 
     def __init__(self, name: str, id: int, area_type: AreaType) -> None:
         self.name = name
         self.id = id
         self.area_type = area_type
-        self.map_changes = []
-        self.entry_points = []
+        self.map_changes = set()
+        self.entry_points = {}
         self.chests = []
 
 location_map: dict[tuple[AreaType, int], Location] = {}
 
-def generate() -> None:
+def get_area_id_for_point(world_x: float, world_z: float) -> int:
+    if len(area_names) == 0:
+        read_area_names()
+        
+    x = floor((world_x + WORLD_SIZE[0]/2) * area_world.width/WORLD_SIZE[0])
+    y = floor((world_z + WORLD_SIZE[1]/2) * area_world.height/WORLD_SIZE[1])
+    return area_world_bytes[y * area_world.width + x]
+
+def get_area_name_for_point(world_x: float, world_z: float) -> str:
+    return area_names[AreaType.WORLD][get_area_id_for_point(world_x, world_z)]
+
+def generate_location_data() -> None:
+    if len(area_names) == 0:
+        read_area_names()
+
+    if len(world_connections) == 0:
+        generate_world_connections()
+
+    wd_map_changes: dict[int, set[tuple[AreaType, int]]] = {}
     for (root, dirs, files) in os.walk("data/script"):
         for file in files:
             if not file.endswith(".bdsl"):
@@ -102,19 +143,26 @@ def generate() -> None:
                 print(f"No names for {area_type}")
                 continue
 
-            if id in area_names[area_type]:
-                name = area_names[area_type][id]
+            loc: Location|None = None
+            if area_type == AreaType.WORLD:
+                for map_id, name in area_names[area_type].items():
+                    location_map[(area_type, map_id)] = Location(name, map_id, area_type)
+                area_names[area_type] = {}
             else:
-                name = f"{area_type}{id}"
-                print(f"No name for {name}")
+                if id in area_names[area_type]:
+                    name = area_names[area_type].pop(id)
+                else:
+                    name = f"{area_type}{id}"
+                    print(f"No name for {name}")
 
-            loc = Location(name, id, area_type)
-            location_map[(area_type, id)] = loc
+                loc = Location(name, id, area_type)
+                location_map[(area_type, id)] = loc
 
             with open(f"{root}/{"/".join(dirs)}/{file}") as scene:
                 entry_point_id: int|None = None
                 chest_id: int|None = None
                 chest_position: tuple[float, float, float]|None = None
+                position = None
                 for line in scene:
                     if chest_id == None:
                         # Chest ID
@@ -122,17 +170,19 @@ def generate() -> None:
                         if re_groups:
                             chest_id = int(re_groups.group(1))
                             continue
-                    elif chest_position:
+                    else:
                         # Chest Item
                         re_groups = regex.match("\\s*give_item\\(item=(\\d+).*qty=(\\d+)", line)
-                        if re_groups:
+                        if re_groups and position != None:
+                            if area_type == AreaType.WORLD or loc == None:
+                                loc = location_map[(AreaType.WORLD, get_area_id_for_point(position[0], position[2]))]
+
                             loc.chests.append(Chest(
                                 chest_id,
                                 int(re_groups.group(1)),
                                 int(re_groups.group(2))
                             ))
                             chest_id = None
-                            chest_position = None
                             continue
 
 
@@ -143,98 +193,186 @@ def generate() -> None:
                             entry_point_id = int(re_groups.group(1))
                             continue
 
-                    if entry_point_id or (chest_id and not chest_position):
-                        # Entry Point/Chest Position
-                        re_groups = regex.match("\\s*position = \\((-?\\d+\\.\\d+), (-?\\d+\\.\\d+), (-?\\d+\\.\\d+)\\)", line)
-                        if re_groups:
-                            position = (float(re_groups.group(1)), float(re_groups.group(2)), float(re_groups.group(3)))
-                            if entry_point_id:
-                                loc.entry_points.append(EntryPoint(entry_point_id, position))
-                                entry_point_id = None
-                                continue
-                            elif chest_id:
-                                chest_position = position
-                                continue
+                    # Entry Point/Chest Position
+                    re_groups = regex.match("\\s*position = \\((-?\\d+(?:\\.\\d+)?(?:E-?\\d+)?), ((?1)), ((?1))\\)", line)
+                    if re_groups:
+                        position = (float(re_groups.group(1)), float(re_groups.group(2)), float(re_groups.group(3)))
+                        if entry_point_id:
+                            if area_type == AreaType.WORLD or loc == None:
+                                loc = location_map[(AreaType.WORLD, get_area_id_for_point(position[0], position[2]))]
+
+                                # Need to update MapChange for this entry point to use correct map ID
+                                if entry_point_id in wd_map_changes:
+                                    for loc_id in wd_map_changes[entry_point_id]:
+                                        entry_loc = location_map[loc_id]
+                                        for map_change in entry_loc.map_changes:
+                                            if map_change.dest_area_type == AreaType.WORLD and map_change.dest_entry_point == entry_point_id:
+                                                print(f'Updated world MapChange {entry_loc.area_type}{entry_loc.id} - "{entry_loc.name}" from {map_change.dest_stage} to map ID {loc.id} - "{loc.name}"')
+                                                map_change.dest_stage = loc.id
+                                                break
+
+                            loc.entry_points[entry_point_id] = EntryPoint(entry_point_id, position)
+                            entry_point_id = None
+                            continue
 
 
                     # Map Change
                     re_groups = regex.match("\\s*map_change\\(area_type=([1-5]), stage=(\\d+).*entry_point=(\\d+)", line)
                     if re_groups:
-                        loc.map_changes.append(MapChange(AreaType(int(re_groups.group(1))), int(re_groups.group(2)), int(re_groups.group(3))))
+                        map_change = MapChange(AreaType(int(re_groups.group(1))), int(re_groups.group(2)), int(re_groups.group(3)))
+
+                        if area_type == AreaType.WORLD or loc == None:
+                            if not position:
+                                print(f'Missing position for {map_change}')
+                                continue
+
+                            loc = location_map[(AreaType.WORLD, get_area_id_for_point(position[0], position[2]))]
+                            print(f'Map Change from {area_type}{loc.id} - "{loc.name}" to {map_change.dest_area_type}{map_change.dest_stage} - "{location_map[(map_change.dest_area_type, map_change.dest_stage)].name}" (entry point {map_change.dest_entry_point})')
+
+                        if map_change.dest_area_type == AreaType.WORLD:
+                            # Need to update MapChange for this entry point to use correct map ID on world map
+                            print(f'Map Change from {area_type}{id} - "{loc.name}" to world (entry point {map_change.dest_entry_point})')
+                            if map_change.dest_entry_point not in wd_map_changes:
+                                wd_map_changes[map_change.dest_entry_point] = set()
+                            wd_map_changes[map_change.dest_entry_point].add((area_type, id))
+
+                        loc.map_changes.add(map_change)
                         continue
+
+
+    for source, dests in world_connections.items():
+        source = int(source)
+        loc_id = (AreaType.WORLD, source)
+        if loc_id not in location_map:
+            location_map[loc_id] = Location(area_names[AreaType.WORLD].pop(source), source, AreaType.WORLD)
+        for dest in dests:
+            location_map[loc_id].map_changes.add(MapChange(AreaType.WORLD, dest, -1))
+
+    for area_type, d in area_names.items():
+        for id, name in d.items():
+            print(f'Unused area name: {area_type}{id} : "{name}"')
+
+    traversed: set[tuple[AreaType, int]] = set()
+    to_traverse: set[tuple[AreaType, int]] = set()
+    queue: deque[tuple[AreaType, int]] = deque()
+
+    queue.append((AreaType.TOWN, 4101))
+    to_traverse.add((AreaType.TOWN, 4101))
+
+    while len(queue) > 0:
+        loc_id = queue.pop()
+
+        to_traverse.remove(loc_id)
+        traversed.add(loc_id)
+
+        loc = location_map[loc_id]
+        print(f'Visiting {loc_id[0]}{loc_id[1]} - "{loc.name}"')
+
+        for map_change in loc.map_changes:
+            loc_id = (map_change.dest_area_type, map_change.dest_stage)
+            if loc_id not in traversed and loc_id not in to_traverse:
+                print(f'Adding {loc_id[0]}{loc_id[1]} - "{location_map[loc_id].name}" (from {loc.area_type}{loc.id} - "{loc.name}")')
+                queue.append(loc_id)
+                to_traverse.add(loc_id)
 
     with open("location_data.json", "w") as f:
         f.write("{")
         first = True
         for (area_type, id), location in location_map.items():
+            if (area_type, id) not in traversed:
+                print(f'Unreachable area: {area_type}{id} - "{location.name}"')
+                continue
+            
             if not first:
                 f.write(",")
             f.write(f'\n    "{area_type}{id}" : {{\n')
             f.write(f'        "name" : "{location.name}",\n')
             f.write(f'        "id" : {location.id},\n')
-            f.write(f'        "area_type" : "{location.area_type.value}",\n')
-            f.write(f'        "map_changes" : [\n')
-            first = True
-            for map_change in location.map_changes:
-                if not first:
-                    f.write(",")
-                first = False
+            f.write(f'        "area_type" : {location.area_type.value}')
+            if len(location.map_changes) > 0:
+                f.write(f',\n        "map_changes" : [')
+                first = True
+                for map_change in location.map_changes:
+                    if not first:
+                        f.write(",")
+                    first = False
 
-                f.write(f'\n            {{\n')
-                f.write(f'                "dest_area_type" : "{map_change.dest_area_type}",\n')
-                f.write(f'                "dest_stage" : {map_change.dest_stage},\n')
-                f.write(f'                "dest_entry_point" : {map_change.dest_entry_point}\n')
-                f.write(f'            }}')
-            f.write("\n        ],\n")
-            f.write(f'        "entry_points" : [')
-            first = True
-            for entry_point in location.entry_points:
-                if not first:
-                    f.write(",")
-                first = False
+                    f.write(f'\n            {{\n')
+                    f.write(f'                "dest_area_type" : {map_change.dest_area_type.value},\n')
+                    f.write(f'                "dest_stage" : {map_change.dest_stage},\n')
+                    f.write(f'                "dest_entry_point" : {map_change.dest_entry_point}\n')
+                    f.write(f'            }}')
+                f.write("\n        ]")
+            if len(location.entry_points) > 0:
+                f.write(f',\n        "entry_points" : [')
+                first = True
+                for id, entry_point in location.entry_points.items():
+                    if not first:
+                        f.write(",")
+                    first = False
 
-                f.write(f'\n            {{\n')
-                f.write(f'                "id" : {entry_point.id},\n')
-                f.write(f'                "position" : {entry_point.id}\n')
-                f.write(f'            }}')
-            f.write("\n        ],\n")
-            f.write(f'        "chests" : [')
-            first = True
-            for chest in location.chests:
-                if not first:
-                    f.write(",")
-                first = False
+                    f.write(f'\n            {{\n')
+                    f.write(f'                "id" : {id},\n')
+                    f.write(f'                "position" : {list(entry_point.position)}\n')
+                    f.write(f'            }}')
+                f.write("\n        ]")
+            if len(location.chests) > 0:
+                f.write(f',\n        "chests" : [')
+                first = True
+                for chest in location.chests:
+                    if not first:
+                        f.write(",")
+                    first = False
 
-                f.write(f'\n            {{\n')
-                f.write(f'                "id" : {chest.id},\n')
-                f.write(f'                "item_id" : {chest.item_id},\n')
-                f.write(f'                "item_qty" : {chest.item_qty}\n')
-                if chest.barrier != BarrierType.NONE:
-                    f.write(f',\n                "barrier_type" : {chest.barrier.value}\n')
-                f.write(f'            }}')
-            f.write("\n        ]")
+                    f.write(f'\n            {{\n')
+                    f.write(f'                "id" : {chest.id},\n')
+                    f.write(f'                "item_id" : {chest.item_id},\n')
+                    f.write(f'                "item_qty" : {chest.item_qty}\n')
+                    if chest.barrier != BarrierType.NONE:
+                        f.write(f',\n                "barrier_type" : {chest.barrier.value}\n')
+                    f.write(f'            }}')
+                f.write("\n        ]")
             f.write("\n    }")
             first = False
         f.write("\n}")
 
-def get_area_name_for_point(world_x: float, world_z: float) -> str:
-    x = floor((world_x + WORLD_SIZE[0]/2) * area_world.width/WORLD_SIZE[0])
-    y = floor((world_z + WORLD_SIZE[1]/2) * area_world.height/WORLD_SIZE[1])
-    return area_names[AreaType.WORLD][area_world_bytes[y * area_world.width + x]]
+def generate_world_connections(force_generate: bool = False) -> None:
+    global world_connections
 
+    if len(area_names) == 0:
+        read_area_names()
 
-if __name__ == "__main__":
-    area_world: BMP = BMP("data/area_world.bmp")
-    area_world_bytes: bytes = area_world.to_indices()
+    if os.path.isfile("world_connections.json") and not force_generate:
+        with open("world_connections.json", "r") as wcon:
+            world_connections = json.load(wcon)
+    else:
+        for id, name in area_names[AreaType.WORLD].items():
+            world_connections[id] = []
 
-    area_names: dict[AreaType, dict[int, str]] = {}
+        for x in range(area_world.width):
+            for y in range(area_world.height):
+                source = area_world_bytes[y * area_world.width + x]
+                for dx, dy in ((1,0), (0,1), (-1,0), (0,-1)):
+                    if 0 <= x + dx < area_world.width and 0 <= y + dy < area_world.height:
+                        dest = area_world_bytes[(y + dy) * area_world.width + (x + dx)]
+                        if source != dest and dest not in world_connections[source]:
+                            world_connections[source].append(dest)
+
+        with open("world_connections.json", "w") as wcon:
+            json.dump(world_connections, wcon, indent=4)
+
+def read_area_names():
+    global area_world, area_world_bytes, area_names
+
+    area_world = BMP("data/area_world.bmp")
+    area_world_bytes = area_world.to_indices()
+    area_names = {}
+
     with open("data/namelist_map_us.u16", "r", encoding="utf-16") as namelist:
         namelist_reader = DictReader(namelist)
         map_id_field = namelist_reader.fieldnames[1] # type: ignore
         warp_id_field = namelist_reader.fieldnames[2] # type: ignore
         name_field = namelist_reader.fieldnames[3] # type: ignore
-        indoor_letter = None
-        indoor_index = 0
         for row in namelist_reader:
             re_groups = regex.match("(?|(?|(bg)|(dg)|(wc))([0-9]+)_([0-9]+)|(wd).*|(bi)([0-9]+)([a-zA-Z])([0-9]+))", row[map_id_field])
             if not re_groups:
@@ -258,14 +396,7 @@ if __name__ == "__main__":
 
             # Indoor
             if re_groups.group(1) == "bi":
-                if indoor_letter == None:
-                    indoor_letter = re_groups.group(3)
-                elif re_groups.group(3) > indoor_letter:
-                    indoor_index += 1
-                else:
-                    indoor_index = 0
-
-                id = int(re_groups.group(2) + f"{indoor_index:02d}" + re_groups.group(4))
+                id = int(re_groups.group(2) + f"{ord(re_groups.group(3)) - 97:02d}" + re_groups.group(4))
                 if AreaType.INDOOR not in area_names:
                     area_names[AreaType.INDOOR] = {}
                 if id not in area_names[AreaType.INDOOR]:
@@ -287,4 +418,9 @@ if __name__ == "__main__":
                 if id not in area_names[AreaType.CUBE]:
                     area_names[AreaType.CUBE][id] = row[name_field]
 
-    generate()
+    # print(area_names)
+
+
+if __name__ == "__main__":
+    generate_world_connections()
+    generate_location_data()
