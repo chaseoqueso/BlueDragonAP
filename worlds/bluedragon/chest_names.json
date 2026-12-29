@@ -1,293 +1,1213 @@
 {
-    "tv": {
-        "26": "test"
-    },
-    "stc_w": {
-    },
-    "lv": {
-    },
-    "stc_f": {
-    },
-    "mcs": {
-    },
-    "mt": {
-    },
-    "tvc": {
-    },
-    "jct_bt": {
-    },
-    "jct": {
-    },
-    "jct_cg": {
-    },
-    "jc_bh": {
-    },
-    "jc_ic": {
-    },
-    "av": {
-    },
-    "bt": {
-    },
-    "bt_gr": {
-    },
-    "bt_tb": {
-    },
-    "pt": {
-    },
-    "dv": {
-    },
-    "nv": {
-    },
-    "kv": {
-    },
-    "kv_u": {
-    },
-    "mrc": {
-    },
-    "stc_lm": {
-    },
-    "jc_1fgh": {
-    },
-    "lv_vch_b": {
-    },
-    "lv_omh": {
-    },
-    "lv_ph_1f": {
-    },
-    "lv_th": {
-    },
-    "lv_mh_1f": {
-    },
-    "tv_ph": {
-    },
-    "tv_sh": {
-    },
-    "tv_jh_1f": {
-    },
-    "tv_jh_2f": {
-    },
-    "tv_kh_1f": {
-    },
-    "tv_is": {
-    },
-    "jct_bt_sr": {
-    },
-    "jct_bt_hbtf": {
-    },
-    "jct_bt_bo": {
-    },
-    "jct_bt_vw": {
-    },
-    "jct_bt_saas": {
-    },
-    "jct_bt_i_1f": {
-    },
-    "jct_bt_i_2f": {
-    },
-    "jct_bt_is": {
-    },
-    "jct_bt_cj": {
-    },
-    "jc_1fgh_k": {
-    },
-    "jc_1fgh_gq": {
-    },
-    "jc_1fgh_bwq": {
-    },
-    "jc_1fgh_mosh": {
-    },
-    "jc_1fgh_smh": {
-    },
-    "jc_1fgh_zq": {
-    },
-    "jc_1fgh_kq": {
-    },
-    "jc_1fgh_swq": {
-    },
-    "jc_1fgh_eel": {
-    },
-    "jc_1fgh_l": {
-    },
-    "av_sfh": {
-    },
-    "av_sh": {
-    },
-    "av_i_2f": {
-    },
-    "bt_wr_1f": {
-    },
-    "bt_wr_2f": {
-    },
-    "bt_hnt": {
-    },
-    "bt_hbgs": {
-    },
-    "bt_rg": {
-    },
-    "bt_i_2f": {
-    },
-    "bt_mr": {
-    },
-    "bt_cr": {
-    },
-    "pt_ph": {
-    },
-    "pt_mbh": {
-    },
-    "pt_lfh": {
-    },
-    "pt_i": {
-    },
-    "pt_eh": {
-    },
-    "dv_olh_1f": {
-    },
-    "dv_olh_2f": {
-    },
-    "dv_i": {
-    },
-    "dv_ph": {
-    },
-    "dv_ph_vo": {
-    },
-    "nv_omh": {
-    },
-    "nv_fh": {
-    },
-    "nv_i": {
-    },
-    "kv_fh": {
-    },
-    "kv_i": {
-    },
-    "kv_kl": {
-    },
-    "nv_is": {
-    },
-    "nv_saas": {
-    },
-    "pt_bfh": {
-    },
-    "tv_i": {
-    },
-    "jct_i_2f": {
-    },
-    "ar_c": {
-    },
-    "ff": {
-    },
-    "lw_e": {
-    },
-    "lw_w": {
-    },
-    "dm_1f": {
-    },
-    "dm_2f": {
-    },
-    "ahr_1f": {
-    },
-    "ahr_2f": {
-    },
-    "hdr": {
-    },
-    "ahr_3f": {
-    },
-    "ahr_h": {
-    },
-    "ahr_ur": {
-    },
-    "ahr_e": {
-    },
-    "uc": {
-    },
-    "fotd": {
-    },
-    "gm": {
-    },
-    "mv_w": {
-    },
-    "mv_e": {
-    },
-    "rtj": {
-    },
-    "ff_1f": {
-    },
-    "ff_2f": {
-    },
-    "lf": {
-    },
-    "ur": {
-    },
-    "af": {
-    },
-    "wh": {
-    },
-    "ap_m": {
-    },
-    "pt_u": {
-    },
-    "nf_1fh": {
-    },
-    "nf_2fh": {
-    },
-    "nf_3fh": {
-    },
-    "nf_4fh": {
-    },
-    "nf_5fh": {
-    },
-    "df": {
-    },
-    "ar_f": {
-    },
-    "sc_l1": {
-    },
-    "sc_l2": {
-    },
-    "sc_l3": {
-    },
-    "sc_da": {
-    },
-    "sc_h": {
-    },
-    "mb_1f": {
-    },
-    "mb_2f": {
-    },
-    "mb_3f": {
-    },
-    "mb_4f": {
-    },
-    "mb_tf": {
-    },
-    "umb_1f": {
-    },
-    "umb_2f": {
-    },
-    "umb_3f": {
-    },
-    "umb_4f": {
-    },
-    "umb_tf": {
-    },
-    "pc": {
-    },
-    "pc_l1": {
-    },
-    "pc_l2": {
-    },
-    "pc_cc": {
-    },
-    "ar": {
-    },
-    "ef_c": {
-    },
-    "ts_1b": {
-    },
-    "ts_2b": {
-    },
-    "ts": {
-    },
-    "wm": {
+    "Ancient Ruins - Caverns": {
+        "3": "Chest ID #3",
+        "8": "Chest ID #8",
+        "1": "Chest ID #1",
+        "7": "Chest ID #7",
+        "2": "Chest ID #2",
+        "5": "Chest ID #5",
+        "6": "Chest ID #6",
+        "9": "Chest ID #9",
+        "1100": "Chest ID #1100",
+        "1101": "Chest ID #1101",
+        "1102": "Chest ID #1102"
+    },
+    "Flying Fortress": {
+        "10": "Chest ID #10",
+        "11": "Chest ID #11",
+        "12": "Chest ID #12",
+        "13": "Chest ID #13",
+        "14": "Chest ID #14"
+    },
+    "Lot Wilderness - East": {
+        "16": "Chest ID #16",
+        "19": "Chest ID #19",
+        "20": "Chest ID #20",
+        "21": "Chest ID #21",
+        "22": "Chest ID #22",
+        "23": "Chest ID #23",
+        "24": "Chest ID #24",
+        "25": "Chest ID #25",
+        "26": "Chest ID #26",
+        "27": "Chest ID #27",
+        "28": "Chest ID #28",
+        "29": "Chest ID #29",
+        "30": "Chest ID #30",
+        "31": "Chest ID #31"
+    },
+    "Lot Wilderness - West": {
+        "32": "Chest ID #32",
+        "33": "Chest ID #33",
+        "34": "Chest ID #34",
+        "36": "Chest ID #36",
+        "35": "Chest ID #35",
+        "37": "Chest ID #37",
+        "38": "Chest ID #38",
+        "40": "Chest ID #40",
+        "41": "Chest ID #41"
+    },
+    "Drill Machine - 1F": {
+        "45": "Chest ID #45",
+        "42": "Chest ID #42",
+        "44": "Chest ID #44",
+        "43": "Chest ID #43"
+    },
+    "Drill Machine - 2F": {
+        "49": "Chest ID #49",
+        "51": "Chest ID #51",
+        "48": "Chest ID #48",
+        "47": "Chest ID #47",
+        "50": "Chest ID #50"
+    },
+    "Ancient Hospital Ruins - 1F": {
+        "60": "Chest ID #60",
+        "54": "Chest ID #54",
+        "58": "Chest ID #58",
+        "59": "Chest ID #59",
+        "56": "Chest ID #56",
+        "61": "Chest ID #61",
+        "62": "Chest ID #62",
+        "55": "Chest ID #55"
+    },
+    "Ancient Hospital Ruins - 2F": {
+        "74": "Chest ID #74",
+        "70": "Chest ID #70",
+        "67": "Chest ID #67",
+        "73": "Chest ID #73",
+        "63": "Chest ID #63",
+        "71": "Chest ID #71",
+        "65": "Chest ID #65",
+        "68": "Chest ID #68",
+        "64": "Chest ID #64",
+        "66": "Chest ID #66"
+    },
+    "Head Doctor's Room": {
+        "75": "Chest ID #75",
+        "77": "Chest ID #77",
+        "76": "Chest ID #76",
+        "1089": "Chest ID #1089",
+        "1090": "Chest ID #1090",
+        "1091": "Chest ID #1091"
+    },
+    "Ancient Hospital Ruins - 3F": {
+        "79": "Chest ID #79",
+        "85": "Chest ID #85",
+        "78": "Chest ID #78",
+        "80": "Chest ID #80",
+        "83": "Chest ID #83",
+        "86": "Chest ID #86",
+        "87": "Chest ID #87",
+        "81": "Chest ID #81",
+        "84": "Chest ID #84",
+        "82": "Chest ID #82",
+        "983": "Chest ID #983"
+    },
+    "Ancient Hospital Ruins - Hall": {
+        "90": "Chest ID #90",
+        "88": "Chest ID #88",
+        "89": "Chest ID #89"
+    },
+    "Ancient Hospital Ruins - Urn Room": {
+        "92": "Chest ID #92",
+        "93": "Chest ID #93"
+    },
+    "Ancient Hospital Ruins - Entrance": {
+        "96": "Chest ID #96",
+        "95": "Chest ID #95"
+    },
+    "Undersea Caverns": {
+        "97": "Chest ID #97",
+        "104": "Chest ID #104",
+        "105": "Chest ID #105",
+        "107": "Chest ID #107",
+        "108": "Chest ID #108",
+        "109": "Chest ID #109",
+        "110": "Chest ID #110",
+        "111": "Chest ID #111",
+        "112": "Chest ID #112",
+        "113": "Chest ID #113",
+        "114": "Chest ID #114",
+        "534": "Chest ID #534"
+    },
+    "Forest of the Dead": {
+        "115": "Chest ID #115",
+        "118": "Chest ID #118",
+        "119": "Chest ID #119",
+        "120": "Chest ID #120",
+        "121": "Chest ID #121",
+        "122": "Chest ID #122",
+        "123": "Chest ID #123",
+        "124": "Chest ID #124",
+        "145": "Chest ID #145",
+        "125": "Chest ID #125",
+        "126": "Chest ID #126",
+        "127": "Chest ID #127",
+        "128": "Chest ID #128",
+        "129": "Chest ID #129",
+        "130": "Chest ID #130",
+        "131": "Chest ID #131",
+        "132": "Chest ID #132",
+        "134": "Chest ID #134",
+        "135": "Chest ID #135",
+        "136": "Chest ID #136",
+        "138": "Chest ID #138",
+        "139": "Chest ID #139",
+        "141": "Chest ID #141",
+        "143": "Chest ID #143",
+        "146": "Chest ID #146"
+    },
+    "Gul Mountains": {
+        "171": "Chest ID #171",
+        "164": "Chest ID #164",
+        "169": "Chest ID #169",
+        "160": "Chest ID #160",
+        "163": "Chest ID #163",
+        "167": "Chest ID #167",
+        "151": "Chest ID #151",
+        "157": "Chest ID #157",
+        "148": "Chest ID #148",
+        "155": "Chest ID #155",
+        "162": "Chest ID #162",
+        "150": "Chest ID #150",
+        "153": "Chest ID #153",
+        "166": "Chest ID #166",
+        "173": "Chest ID #173",
+        "147": "Chest ID #147",
+        "158": "Chest ID #158",
+        "156": "Chest ID #156",
+        "154": "Chest ID #154",
+        "149": "Chest ID #149",
+        "168": "Chest ID #168",
+        "159": "Chest ID #159",
+        "172": "Chest ID #172"
+    },
+    "Mural Valley - West": {
+        "197": "Chest ID #197",
+        "174": "Chest ID #174",
+        "182": "Chest ID #182",
+        "179": "Chest ID #179",
+        "175": "Chest ID #175",
+        "185": "Chest ID #185",
+        "190": "Chest ID #190",
+        "196": "Chest ID #196",
+        "176": "Chest ID #176",
+        "194": "Chest ID #194",
+        "186": "Chest ID #186",
+        "188": "Chest ID #188",
+        "178": "Chest ID #178",
+        "187": "Chest ID #187",
+        "184": "Chest ID #184",
+        "192": "Chest ID #192",
+        "198": "Chest ID #198",
+        "195": "Chest ID #195"
+    },
+    "Mural Valley - East": {
+        "206": "Chest ID #206",
+        "232": "Chest ID #232",
+        "221": "Chest ID #221",
+        "223": "Chest ID #223",
+        "225": "Chest ID #225",
+        "202": "Chest ID #202",
+        "205": "Chest ID #205",
+        "200": "Chest ID #200",
+        "227": "Chest ID #227",
+        "229": "Chest ID #229",
+        "231": "Chest ID #231",
+        "213": "Chest ID #213",
+        "207": "Chest ID #207",
+        "208": "Chest ID #208",
+        "209": "Chest ID #209",
+        "215": "Chest ID #215",
+        "214": "Chest ID #214",
+        "219": "Chest ID #219",
+        "217": "Chest ID #217",
+        "210": "Chest ID #210",
+        "212": "Chest ID #212",
+        "211": "Chest ID #211",
+        "216": "Chest ID #216",
+        "204": "Chest ID #204",
+        "218": "Chest ID #218",
+        "201": "Chest ID #201",
+        "203": "Chest ID #203"
+    },
+    "Road to Jibral": {
+        "233": "Chest ID #233",
+        "234": "Chest ID #234"
+    },
+    "Flying Fortress - 1F": {
+        "235": "Chest ID #235",
+        "237": "Chest ID #237",
+        "238": "Chest ID #238",
+        "240": "Chest ID #240"
+    },
+    "Flying Fortress - 2F": {
+        "255": "Chest ID #255",
+        "252": "Chest ID #252",
+        "256": "Chest ID #256",
+        "249": "Chest ID #249",
+        "242": "Chest ID #242",
+        "243": "Chest ID #243",
+        "247": "Chest ID #247",
+        "254": "Chest ID #254",
+        "250": "Chest ID #250",
+        "244": "Chest ID #244",
+        "251": "Chest ID #251",
+        "245": "Chest ID #245",
+        "246": "Chest ID #246",
+        "241": "Chest ID #241"
+    },
+    "Laser Field": {
+        "257": "Chest ID #257",
+        "258": "Chest ID #258",
+        "259": "Chest ID #259",
+        "260": "Chest ID #260",
+        "261": "Chest ID #261",
+        "262": "Chest ID #262",
+        "263": "Chest ID #263",
+        "264": "Chest ID #264",
+        "265": "Chest ID #265",
+        "266": "Chest ID #266",
+        "267": "Chest ID #267",
+        "268": "Chest ID #268",
+        "269": "Chest ID #269",
+        "270": "Chest ID #270",
+        "271": "Chest ID #271",
+        "272": "Chest ID #272",
+        "273": "Chest ID #273",
+        "274": "Chest ID #274",
+        "276": "Chest ID #276",
+        "277": "Chest ID #277"
+    },
+    "Underground River": {
+        "278": "Chest ID #278",
+        "279": "Chest ID #279",
+        "280": "Chest ID #280",
+        "281": "Chest ID #281",
+        "282": "Chest ID #282",
+        "283": "Chest ID #283",
+        "284": "Chest ID #284",
+        "285": "Chest ID #285",
+        "286": "Chest ID #286",
+        "287": "Chest ID #287"
+    },
+    "Ancient Factory": {
+        "288": "Chest ID #288",
+        "289": "Chest ID #289",
+        "290": "Chest ID #290",
+        "291": "Chest ID #291",
+        "292": "Chest ID #292",
+        "293": "Chest ID #293",
+        "296": "Chest ID #296",
+        "298": "Chest ID #298",
+        "299": "Chest ID #299",
+        "300": "Chest ID #300",
+        "301": "Chest ID #301",
+        "302": "Chest ID #302",
+        "303": "Chest ID #303",
+        "304": "Chest ID #304",
+        "305": "Chest ID #305",
+        "306": "Chest ID #306",
+        "307": "Chest ID #307",
+        "294": "Chest ID #294",
+        "1104": "Chest ID #1104"
+    },
+    "Wire Highlands": {
+        "309": "Chest ID #309",
+        "310": "Chest ID #310",
+        "311": "Chest ID #311",
+        "312": "Chest ID #312",
+        "313": "Chest ID #313"
+    },
+    "Ancient Prison - Moat": {
+        "316": "Chest ID #316",
+        "315": "Chest ID #315",
+        "314": "Chest ID #314",
+        "317": "Chest ID #317"
+    },
+    "Pachess Town - Underground": {
+        "324": "Chest ID #324",
+        "323": "Chest ID #323",
+        "1088": "Chest ID #1088",
+        "326": "Chest ID #326"
+    },
+    "Nene's Fortress - 1F Hallway": {
+        "328": "Chest ID #328",
+        "329": "Chest ID #329",
+        "330": "Chest ID #330"
+    },
+    "Nene's Fortress - 2F Hallway": {
+        "331": "Chest ID #331",
+        "332": "Chest ID #332",
+        "334": "Chest ID #334"
+    },
+    "Nene's Fortress - 3F Hallway": {
+        "335": "Chest ID #335",
+        "337": "Chest ID #337"
+    },
+    "Nene's Fortress - 4F Hallway": {
+        "338": "Chest ID #338",
+        "339": "Chest ID #339"
+    },
+    "Nene's Fortress - 5F Hallway": {
+        "340": "Chest ID #340",
+        "341": "Chest ID #341",
+        "342": "Chest ID #342",
+        "343": "Chest ID #343"
+    },
+    "Devour Forest": {
+        "348": "Chest ID #348",
+        "349": "Chest ID #349",
+        "351": "Chest ID #351",
+        "352": "Chest ID #352",
+        "353": "Chest ID #353",
+        "354": "Chest ID #354",
+        "355": "Chest ID #355",
+        "356": "Chest ID #356",
+        "357": "Chest ID #357",
+        "358": "Chest ID #358",
+        "365": "Chest ID #365",
+        "367": "Chest ID #367",
+        "368": "Chest ID #368",
+        "369": "Chest ID #369",
+        "371": "Chest ID #371",
+        "372": "Chest ID #372",
+        "373": "Chest ID #373",
+        "374": "Chest ID #374",
+        "375": "Chest ID #375"
+    },
+    "Ancient Ruins - Forest": {
+        "377": "Chest ID #377",
+        "378": "Chest ID #378",
+        "379": "Chest ID #379",
+        "380": "Chest ID #380",
+        "381": "Chest ID #381",
+        "382": "Chest ID #382",
+        "383": "Chest ID #383",
+        "384": "Chest ID #384",
+        "385": "Chest ID #385",
+        "386": "Chest ID #386",
+        "387": "Chest ID #387",
+        "388": "Chest ID #388",
+        "389": "Chest ID #389",
+        "391": "Chest ID #391",
+        "392": "Chest ID #392"
+    },
+    "Sea Cube - Level 1": {
+        "395": "Chest ID #395",
+        "393": "Chest ID #393",
+        "394": "Chest ID #394"
+    },
+    "Sea Cube - Level 2": {
+        "396": "Chest ID #396",
+        "398": "Chest ID #398",
+        "397": "Chest ID #397",
+        "399": "Chest ID #399",
+        "400": "Chest ID #400"
+    },
+    "Sea Cube - Level 3": {
+        "406": "Chest ID #406",
+        "405": "Chest ID #405",
+        "404": "Chest ID #404",
+        "407": "Chest ID #407"
+    },
+    "Sea Cube - Deepest Area": {
+        "408": "Chest ID #408",
+        "413": "Chest ID #413",
+        "415": "Chest ID #415",
+        "414": "Chest ID #414",
+        "412": "Chest ID #412",
+        "409": "Chest ID #409"
+    },
+    "Sea Cube - Hall": {
+        "418": "Chest ID #418"
+    },
+    "Mecha Base - 1F": {
+        "424": "Chest ID #424",
+        "423": "Chest ID #423",
+        "420": "Chest ID #420",
+        "419": "Chest ID #419",
+        "422": "Chest ID #422",
+        "421": "Chest ID #421"
+    },
+    "Mecha Base - 2F": {
+        "425": "Chest ID #425",
+        "428": "Chest ID #428",
+        "427": "Chest ID #427",
+        "426": "Chest ID #426"
+    },
+    "Mecha Base - 3F": {
+        "437": "Chest ID #437",
+        "432": "Chest ID #432",
+        "429": "Chest ID #429",
+        "430": "Chest ID #430",
+        "431": "Chest ID #431",
+        "435": "Chest ID #435",
+        "436": "Chest ID #436",
+        "434": "Chest ID #434",
+        "433": "Chest ID #433"
+    },
+    "Mecha Base - 4F": {
+        "442": "Chest ID #442",
+        "441": "Chest ID #441",
+        "438": "Chest ID #438",
+        "439": "Chest ID #439",
+        "440": "Chest ID #440"
+    },
+    "Mecha Base - Top Floor": {
+        "444": "Chest ID #444"
+    },
+    "Upper Mecha Base - 1F": {
+        "445": "Chest ID #445",
+        "446": "Chest ID #446"
+    },
+    "Upper Mecha Base - 2F": {
+        "447": "Chest ID #447",
+        "449": "Chest ID #449",
+        "448": "Chest ID #448"
+    },
+    "Upper Mecha Base - 3F": {
+        "450": "Chest ID #450",
+        "452": "Chest ID #452",
+        "451": "Chest ID #451"
+    },
+    "Upper Mecha Base - 4F": {
+        "454": "Chest ID #454",
+        "453": "Chest ID #453"
+    },
+    "Upper Mecha Base - Top Floor": {
+        "455": "Chest ID #455"
+    },
+    "Primitive Cube": {
+        "456": "Chest ID #456"
+    },
+    "Primitive Cube - Level 1": {
+        "463": "Chest ID #463",
+        "467": "Chest ID #467",
+        "462": "Chest ID #462",
+        "480": "Chest ID #480",
+        "457": "Chest ID #457",
+        "465": "Chest ID #465",
+        "481": "Chest ID #481",
+        "473": "Chest ID #473",
+        "482": "Chest ID #482",
+        "458": "Chest ID #458",
+        "476": "Chest ID #476",
+        "460": "Chest ID #460",
+        "461": "Chest ID #461",
+        "477": "Chest ID #477",
+        "468": "Chest ID #468",
+        "472": "Chest ID #472",
+        "471": "Chest ID #471",
+        "475": "Chest ID #475",
+        "459": "Chest ID #459",
+        "474": "Chest ID #474",
+        "479": "Chest ID #479",
+        "466": "Chest ID #466",
+        "469": "Chest ID #469",
+        "464": "Chest ID #464",
+        "470": "Chest ID #470",
+        "478": "Chest ID #478",
+        "483": "Chest ID #483",
+        "491": "Chest ID #491",
+        "492": "Chest ID #492",
+        "493": "Chest ID #493"
+    },
+    "Primitive Cube - Level 2": {
+        "484": "Chest ID #484",
+        "487": "Chest ID #487",
+        "485": "Chest ID #485",
+        "535": "Chest ID #535",
+        "489": "Chest ID #489",
+        "488": "Chest ID #488",
+        "490": "Chest ID #490",
+        "486": "Chest ID #486",
+        "536": "Chest ID #536"
+    },
+    "Primitive Cube - Cauldron Chamber": {
+        "494": "Chest ID #494",
+        "495": "Chest ID #495",
+        "496": "Chest ID #496",
+        "497": "Chest ID #497"
+    },
+    "Aurora Ruins": {
+        "498": "Chest ID #498",
+        "499": "Chest ID #499"
+    },
+    "Exile Forest - Caverns": {
+        "500": "Chest ID #500",
+        "501": "Chest ID #501",
+        "502": "Chest ID #502"
+    },
+    "Treasure Storehouse - 1B": {
+        "507": "Chest ID #507",
+        "503": "Chest ID #503",
+        "506": "Chest ID #506",
+        "505": "Chest ID #505",
+        "504": "Chest ID #504"
+    },
+    "Treasure Storehouse - 2B": {
+        "521": "Chest ID #521",
+        "522": "Chest ID #522",
+        "524": "Chest ID #524",
+        "523": "Chest ID #523"
+    },
+    "Treasure Storehouse": {
+        "532": "Chest ID #532",
+        "528": "Chest ID #528",
+        "527": "Chest ID #527",
+        "526": "Chest ID #526",
+        "530": "Chest ID #530",
+        "531": "Chest ID #531",
+        "533": "Chest ID #533"
+    },
+    "Village Chief's House - Basement": {
+        "577": "Chest ID #577"
+    },
+    "Old Man's House": {
+        "986": "Chest ID #986",
+        "1065": "Chest ID #1065",
+        "1068": "Chest ID #1068",
+        "1067": "Chest ID #1067",
+        "1066": "Chest ID #1066"
+    },
+    "Plant-Lover's House - 1F": {
+        "988": "Chest ID #988",
+        "987": "Chest ID #987",
+        "989": "Chest ID #989",
+        "985": "Chest ID #985"
+    },
+    "Town Hall": {
+        "578": "Chest ID #578",
+        "571": "Chest ID #571",
+        "984": "Chest ID #984",
+        "570": "Chest ID #570"
+    },
+    "Marumaro's House - 1F": {
+        "990": "Chest ID #990",
+        "991": "Chest ID #991"
+    },
+    "Private House": {
+        "992": "Chest ID #992",
+        "1058": "Chest ID #1058",
+        "1059": "Chest ID #1059",
+        "1061": "Chest ID #1061",
+        "1060": "Chest ID #1060"
+    },
+    "Shu's House": {
+        "994": "Chest ID #994",
+        "993": "Chest ID #993"
+    },
+    "Jiro's House - 1F": {
+        "995": "Chest ID #995",
+        "587": "Chest ID #587"
+    },
+    "Jiro's House - 2F": {
+        "996": "Chest ID #996"
+    },
+    "Kluke's House - 1F": {
+        "589": "Chest ID #589"
+    },
+    "Item Shop": {
+        "735": "Chest ID #735",
+        "585": "Chest ID #585",
+        "999": "Chest ID #999",
+        "998": "Chest ID #998",
+        "1000": "Chest ID #1000",
+        "670": "Chest ID #670",
+        "1071": "Chest ID #1071",
+        "750": "Chest ID #750"
+    },
+    "Shady Room": {
+        "632": "Chest ID #632",
+        "631": "Chest ID #631",
+        "630": "Chest ID #630",
+        "1015": "Chest ID #1015",
+        "1014": "Chest ID #1014",
+        "633": "Chest ID #633",
+        "634": "Chest ID #634"
+    },
+    "House by the Fountain": {
+        "672": "Chest ID #672",
+        "1016": "Chest ID #1016",
+        "1017": "Chest ID #1017",
+        "1018": "Chest ID #1018",
+        "1087": "Chest ID #1087"
+    },
+    "Bodyguard's Office": {
+        "678": "Chest ID #678",
+        "1019": "Chest ID #1019",
+        "635": "Chest ID #635"
+    },
+    "Vase Workshop": {
+        "679": "Chest ID #679"
+    },
+    "Spell and Accessory Shop": {
+        "669": "Chest ID #669",
+        "668": "Chest ID #668",
+        "1072": "Chest ID #1072",
+        "1073": "Chest ID #1073"
+    },
+    "Inn - 1F": {
+        "1021": "Chest ID #1021",
+        "1022": "Chest ID #1022",
+        "636": "Chest ID #636"
+    },
+    "Inn - 2F": {
+        "685": "Chest ID #685",
+        "1024": "Chest ID #1024",
+        "1023": "Chest ID #1023",
+        "637": "Chest ID #637",
+        "638": "Chest ID #638",
+        "1084": "Chest ID #1084",
+        "1085": "Chest ID #1085",
+        "1086": "Chest ID #1086",
+        "1042": "Chest ID #1042",
+        "1039": "Chest ID #1039",
+        "1040": "Chest ID #1040",
+        "1041": "Chest ID #1041"
+    },
+    "Cafe Jibral": {
+        "1112": "Chest ID #1112",
+        "666": "Chest ID #666",
+        "667": "Chest ID #667",
+        "665": "Chest ID #665"
+    },
+    "Kitchen": {
+        "650": "Chest ID #650"
+    },
+    "Guest Quarters": {
+        "1003": "Chest ID #1003",
+        "1002": "Chest ID #1002",
+        "1004": "Chest ID #1004",
+        "1005": "Chest ID #1005",
+        "1006": "Chest ID #1006"
+    },
+    "Blademasters' Waiting Quarters": {
+        "1008": "Chest ID #1008",
+        "1007": "Chest ID #1007",
+        "651": "Chest ID #651"
+    },
+    "Minister of State's Hall": {
+        "652": "Chest ID #652"
+    },
+    "Senior Minister's Hall": {
+        "641": "Chest ID #641",
+        "642": "Chest ID #642",
+        "649": "Chest ID #649"
+    },
+    "Zola's Quarters": {
+        "654": "Chest ID #654",
+        "1009": "Chest ID #1009",
+        "1010": "Chest ID #1010"
+    },
+    "King's Quarters": {
+        "653": "Chest ID #653"
+    },
+    "Soldiers' Waiting Quarters": {
+        "1011": "Chest ID #1011",
+        "1012": "Chest ID #1012",
+        "1013": "Chest ID #1013",
+        "655": "Chest ID #655",
+        "656": "Chest ID #656"
+    },
+    "Eternal Engine Lab": {
+        "643": "Chest ID #643"
+    },
+    "Lounge": {
+        "646": "Chest ID #646"
+    },
+    "Sura-Sura's Friend's House": {
+        "1027": "Chest ID #1027",
+        "1028": "Chest ID #1028",
+        "1026": "Chest ID #1026",
+        "1025": "Chest ID #1025"
+    },
+    "Scholar's House": {
+        "1083": "Chest ID #1083"
+    },
+    "Waiting Room - 1F": {
+        "1030": "Chest ID #1030",
+        "1029": "Chest ID #1029",
+        "705": "Chest ID #705"
+    },
+    "Waiting Room - 2F": {
+        "1031": "Chest ID #1031"
+    },
+    "House Near Temple": {
+        "1033": "Chest ID #1033",
+        "1032": "Chest ID #1032",
+        "704": "Chest ID #704"
+    },
+    "House by General Store": {
+        "1035": "Chest ID #1035",
+        "1034": "Chest ID #1034",
+        "706": "Chest ID #706"
+    },
+    "Rebuilding Garage": {
+        "1036": "Chest ID #1036",
+        "1037": "Chest ID #1037",
+        "1038": "Chest ID #1038",
+        "708": "Chest ID #708"
+    },
+    "Maintenance Room": {
+        "707": "Chest ID #707"
+    },
+    "Control Room": {
+        "710": "Chest ID #710"
+    },
+    "Pacifist's House ": {
+        "1043": "Chest ID #1043"
+    },
+    "Mr. Bederay's House": {
+        "1044": "Chest ID #1044"
+    },
+    "Large Family's House": {
+        "1046": "Chest ID #1046",
+        "1045": "Chest ID #1045"
+    },
+    "Inn": {
+        "1047": "Chest ID #1047",
+        "1048": "Chest ID #1048",
+        "1049": "Chest ID #1049",
+        "1082": "Chest ID #1082",
+        "1056": "Chest ID #1056",
+        "1057": "Chest ID #1057",
+        "1070": "Chest ID #1070",
+        "1080": "Chest ID #1080",
+        "1079": "Chest ID #1079",
+        "1077": "Chest ID #1077",
+        "1078": "Chest ID #1078",
+        "1076": "Chest ID #1076",
+        "584": "Chest ID #584",
+        "585": "Chest ID #585",
+        "999": "Chest ID #999",
+        "998": "Chest ID #998",
+        "1000": "Chest ID #1000"
+    },
+    "Elder's House": {
+        "1050": "Chest ID #1050",
+        "1051": "Chest ID #1051"
+    },
+    "Old Lady's House - 1F": {
+        "1052": "Chest ID #1052",
+        "1053": "Chest ID #1053"
+    },
+    "Old Lady's House - 2F": {
+        "1055": "Chest ID #1055",
+        "1054": "Chest ID #1054"
+    },
+    "Private House - Village Outskirts": {
+        "1062": "Chest ID #1062",
+        "1063": "Chest ID #1063",
+        "1064": "Chest ID #1064",
+        "733": "Chest ID #733"
+    },
+    "Frado's House": {
+        "1069": "Chest ID #1069"
+    },
+    "Feenu's House": {
+        "1075": "Chest ID #1075",
+        "1074": "Chest ID #1074"
+    },
+    "Kelaso Lodge": {
+        "768": "Chest ID #768"
+    },
+    "Big Family's House": {
+        "1046": "Chest ID #1046",
+        "1045": "Chest ID #1045"
+    },
+    "Talta Village": {
+        "550": "Chest ID #550",
+        "585": "Chest ID #585",
+        "593": "Chest ID #593",
+        "595": "Chest ID #595",
+        "596": "Chest ID #596",
+        "594": "Chest ID #594",
+        "592": "Chest ID #592",
+        "586": "Chest ID #586",
+        "591": "Chest ID #591",
+        "740": "Chest ID #740",
+        "741": "Chest ID #741",
+        "742": "Chest ID #742",
+        "743": "Chest ID #743",
+        "736": "Chest ID #736",
+        "737": "Chest ID #737",
+        "738": "Chest ID #738",
+        "1110": "Chest ID #1110",
+        "1111": "Chest ID #1111"
+    },
+    "Sheep Tribe Camp - Wilderness": {
+        "557": "Chest ID #557",
+        "560": "Chest ID #560",
+        "559": "Chest ID #559",
+        "562": "Chest ID #562",
+        "563": "Chest ID #563",
+        "561": "Chest ID #561"
+    },
+    "Lago Village": {
+        "570": "Chest ID #570",
+        "579": "Chest ID #579",
+        "566": "Chest ID #566",
+        "567": "Chest ID #567",
+        "568": "Chest ID #568",
+        "580": "Chest ID #580",
+        "569": "Chest ID #569",
+        "581": "Chest ID #581",
+        "582": "Chest ID #582"
+    },
+    "Sheep Tribe Camp - Forest": {
+        "572": "Chest ID #572",
+        "573": "Chest ID #573",
+        "574": "Chest ID #574",
+        "575": "Chest ID #575"
+    },
+    "Mechat Crash Site": {
+        "551": "Chest ID #551",
+        "552": "Chest ID #552",
+        "553": "Chest ID #553",
+        "554": "Chest ID #554",
+        "982": "Chest ID #982"
+    },
+    "Mural Town": {
+        "601": "Chest ID #601",
+        "602": "Chest ID #602",
+        "606": "Chest ID #606",
+        "607": "Chest ID #607",
+        "608": "Chest ID #608",
+        "600": "Chest ID #600",
+        "598": "Chest ID #598",
+        "603": "Chest ID #603",
+        "604": "Chest ID #604",
+        "605": "Chest ID #605"
+    },
+    "Talta Village Camp": {
+        "609": "Chest ID #609",
+        "611": "Chest ID #611",
+        "612": "Chest ID #612",
+        "613": "Chest ID #613"
+    },
+    "Jibral Castle Town - Bell Tower": {
+        "675": "Chest ID #675",
+        "626": "Chest ID #626"
+    },
+    "Jibral Castle Town": {
+        "658": "Chest ID #658",
+        "659": "Chest ID #659",
+        "660": "Chest ID #660",
+        "627": "Chest ID #627",
+        "657": "Chest ID #657",
+        "628": "Chest ID #628",
+        "662": "Chest ID #662",
+        "677": "Chest ID #677"
+    },
+    "Jibral Castle Town - Castle Gate": {
+        "625": "Chest ID #625",
+        "629": "Chest ID #629"
+    },
+    "Jibral Castle - Basement Hallway": {
+        "647": "Chest ID #647",
+        "648": "Chest ID #648",
+        "639": "Chest ID #639",
+        "640": "Chest ID #640"
+    },
+    "Jibral Castle - Inner Courtyard ": {
+        "645": "Chest ID #645",
+        "644": "Chest ID #644"
+    },
+    "Alumaru Village": {
+        "688": "Chest ID #688",
+        "689": "Chest ID #689",
+        "690": "Chest ID #690",
+        "691": "Chest ID #691",
+        "692": "Chest ID #692",
+        "693": "Chest ID #693",
+        "694": "Chest ID #694",
+        "695": "Chest ID #695"
+    },
+    "Baroy Town": {
+        "696": "Chest ID #696",
+        "709": "Chest ID #709"
+    },
+    "Baroy Town - Gate Room": {
+        "701": "Chest ID #701"
+    },
+    "Baroy Town - Temple Basement": {
+        "702": "Chest ID #702",
+        "703": "Chest ID #703"
+    },
+    "Pachess Town": {
+        "716": "Chest ID #716",
+        "722": "Chest ID #722",
+        "724": "Chest ID #724",
+        "714": "Chest ID #714",
+        "715": "Chest ID #715",
+        "719": "Chest ID #719",
+        "720": "Chest ID #720",
+        "717": "Chest ID #717",
+        "721": "Chest ID #721",
+        "723": "Chest ID #723"
+    },
+    "Devour Village": {
+        "725": "Chest ID #725",
+        "732": "Chest ID #732",
+        "731": "Chest ID #731",
+        "726": "Chest ID #726"
+    },
+    "Noluta Village": {
+        "748": "Chest ID #748",
+        "749": "Chest ID #749",
+        "751": "Chest ID #751"
+    },
+    "Kelaso Village": {
+        "766": "Chest ID #766",
+        "767": "Chest ID #767"
+    },
+    "Kelaso Village - Underground": {
+        "765": "Chest ID #765",
+        "764": "Chest ID #764",
+        "1099": "Chest ID #1099"
+    },
+    "Mecha Robo Cube": {
+        "769": "Chest ID #769",
+        "774": "Chest ID #774",
+        "777": "Chest ID #777",
+        "778": "Chest ID #778",
+        "775": "Chest ID #775",
+        "776": "Chest ID #776",
+        "772": "Chest ID #772",
+        "773": "Chest ID #773",
+        "779": "Chest ID #779",
+        "780": "Chest ID #780"
+    },
+    "Sheep Tribe Camp - Lal Mountains": {
+        "762": "Chest ID #762",
+        "756": "Chest ID #756",
+        "1092": "Chest ID #1092",
+        "1093": "Chest ID #1093",
+        "1094": "Chest ID #1094",
+        "1095": "Chest ID #1095",
+        "1096": "Chest ID #1096",
+        "1097": "Chest ID #1097",
+        "1098": "Chest ID #1098",
+        "757": "Chest ID #757",
+        "755": "Chest ID #755",
+        "758": "Chest ID #758",
+        "759": "Chest ID #759",
+        "760": "Chest ID #760",
+        "761": "Chest ID #761"
+    },
+    "Jibral Castle - 1F Great Hall": {
+        "681": "Chest ID #681",
+        "680": "Chest ID #680",
+        "1001": "Chest ID #1001",
+        "682": "Chest ID #682"
+    },
+    "World - Southern Giant Ice Fields": {
+        "930": "Chest ID #930",
+        "931": "Chest ID #931",
+        "933": "Chest ID #933",
+        "938": "Chest ID #938",
+        "934": "Chest ID #934",
+        "936": "Chest ID #936",
+        "937": "Chest ID #937",
+        "939": "Chest ID #939",
+        "932": "Chest ID #932",
+        "935": "Chest ID #935",
+        "941": "Chest ID #941",
+        "940": "Chest ID #940"
+    },
+    "World - Near Alumaru Village": {
+        "897": "Chest ID #897"
+    },
+    "World - Near Mechat Crash Site": {
+        "851": "Chest ID #851",
+        "852": "Chest ID #852",
+        "850": "Chest ID #850"
+    },
+    "World - Western Jibral Plains": {
+        "884": "Chest ID #884",
+        "886": "Chest ID #886",
+        "885": "Chest ID #885",
+        "883": "Chest ID #883"
+    },
+    "World - Gul Mountains": {
+        "877": "Chest ID #877",
+        "876": "Chest ID #876"
+    },
+    "World - Northern Lal Mountains": {
+        "959": "Chest ID #959",
+        "958": "Chest ID #958"
+    },
+    "World - Coastal Road": {
+        "879": "Chest ID #879",
+        "881": "Chest ID #881"
+    },
+    "World - Near Devour Village": {
+        "944": "Chest ID #944"
+    },
+    "World - Eastern Deserted Island": {
+        "973": "Chest ID #973",
+        "974": "Chest ID #974"
+    },
+    "World - Near Exile Forest": {
+        "892": "Chest ID #892",
+        "896": "Chest ID #896",
+        "891": "Chest ID #891",
+        "895": "Chest ID #895"
+    },
+    "World - Near Talta Village": {
+        "880": "Chest ID #880",
+        "878": "Chest ID #878"
+    },
+    "World - Wire Highlands": {
+        "903": "Chest ID #903",
+        "905": "Chest ID #905",
+        "904": "Chest ID #904"
+    },
+    "World - Northern Giant Ice Fields": {
+        "921": "Chest ID #921",
+        "923": "Chest ID #923",
+        "928": "Chest ID #928",
+        "927": "Chest ID #927",
+        "926": "Chest ID #926",
+        "924": "Chest ID #924",
+        "929": "Chest ID #929",
+        "922": "Chest ID #922",
+        "925": "Chest ID #925"
+    },
+    "World - Lago Village - South": {
+        "863": "Chest ID #863"
+    },
+    "World - Northern Jibral Plains": {
+        "882": "Chest ID #882"
+    },
+    "World - Near Kelaso Village": {
+        "980": "Chest ID #980",
+        "979": "Chest ID #979",
+        "981": "Chest ID #981"
+    },
+    "World - Gul Highlands": {
+        "870": "Chest ID #870",
+        "873": "Chest ID #873",
+        "871": "Chest ID #871",
+        "875": "Chest ID #875",
+        "872": "Chest ID #872",
+        "874": "Chest ID #874"
+    },
+    "World - Island of the Dead": {
+        "869": "Chest ID #869"
+    },
+    "World - Near Slender Rock": {
+        "919": "Chest ID #919"
+    },
+    "World - Eastern Jibral Plains": {
+        "888": "Chest ID #888",
+        "890": "Chest ID #890",
+        "887": "Chest ID #887"
+    },
+    "World - Giant Snow Fields": {
+        "951": "Chest ID #951",
+        "948": "Chest ID #948",
+        "947": "Chest ID #947",
+        "946": "Chest ID #946",
+        "949": "Chest ID #949",
+        "950": "Chest ID #950",
+        "952": "Chest ID #952",
+        "945": "Chest ID #945"
+    },
+    "World - Jibral Highlands": {
+        "899": "Chest ID #899",
+        "901": "Chest ID #901",
+        "898": "Chest ID #898",
+        "902": "Chest ID #902",
+        "900": "Chest ID #900"
+    },
+    "World - Eastern Lot Wilderness ": {
+        "854": "Chest ID #854",
+        "855": "Chest ID #855",
+        "853": "Chest ID #853",
+        "856": "Chest ID #856"
+    },
+    "World - Southwestern Deserted Island": {
+        "975": "Chest ID #975"
+    },
+    "World - Western Deserted Island": {
+        "977": "Chest ID #977",
+        "978": "Chest ID #978"
+    },
+    "World - Canyon - East": {
+        "909": "Chest ID #909",
+        "910": "Chest ID #910",
+        "906": "Chest ID #906",
+        "912": "Chest ID #912",
+        "913": "Chest ID #913",
+        "907": "Chest ID #907",
+        "908": "Chest ID #908",
+        "911": "Chest ID #911"
+    },
+    "World - Southern Lal Mountains": {
+        "961": "Chest ID #961",
+        "963": "Chest ID #963",
+        "964": "Chest ID #964",
+        "962": "Chest ID #962"
+    },
+    "World - Exile Forest - North": {
+        "894": "Chest ID #894",
+        "893": "Chest ID #893"
+    },
+    "World - Noluta Village - West": {
+        "957": "Chest ID #957",
+        "956": "Chest ID #956",
+        "955": "Chest ID #955",
+        "954": "Chest ID #954",
+        "953": "Chest ID #953"
+    },
+    "World - Pachess Plateau ": {
+        "914": "Chest ID #914",
+        "917": "Chest ID #917",
+        "918": "Chest ID #918"
+    },
+    "World - Southern Deserted Island": {
+        "976": "Chest ID #976"
+    },
+    "World - Western Lot Wilderness ": {
+        "858": "Chest ID #858",
+        "860": "Chest ID #860",
+        "862": "Chest ID #862",
+        "859": "Chest ID #859",
+        "857": "Chest ID #857",
+        "861": "Chest ID #861"
+    },
+    "World - Near Jibral Castle": {
+        "889": "Chest ID #889"
+    },
+    "World - Lal Highlands": {
+        "960": "Chest ID #960"
+    },
+    "World - Canyon - West": {
+        "920": "Chest ID #920",
+        "942": "Chest ID #942",
+        "943": "Chest ID #943"
+    },
+    "World - Near Pachess Town": {
+        "916": "Chest ID #916",
+        "915": "Chest ID #915"
+    },
+    "World - Wetlands": {
+        "864": "Chest ID #864",
+        "866": "Chest ID #866",
+        "865": "Chest ID #865",
+        "867": "Chest ID #867",
+        "868": "Chest ID #868"
+    },
+    "World - Great Desert": {
+        "968": "Chest ID #968",
+        "965": "Chest ID #965",
+        "970": "Chest ID #970",
+        "969": "Chest ID #969",
+        "971": "Chest ID #971",
+        "972": "Chest ID #972",
+        "966": "Chest ID #966",
+        "967": "Chest ID #967"
     }
 }

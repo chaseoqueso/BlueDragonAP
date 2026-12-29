@@ -1,0 +1,1228 @@
+{
+    "map_cube_worlds": {
+        "map_primitive_cube": {},
+        "map_mecha_robo_cube": {},
+        "map_downloadable_content_map": {}
+    },
+    "map_ancient_ruins_caverns": {
+        "map_flying_fortress": {},
+        "map_world_near_talta_village": {}
+    },
+    "map_flying_fortress": {
+        "map_flying_fortress": {},
+        "map_mechat_crash_site": {},
+        "map_flying_fortress_2f": {}
+    },
+    "map_lot_wilderness_east": {
+        "map_world_near_mechat_crash_site": {},
+        "map_sheep_tribe_camp_wilderness": {}
+    },
+    "map_lot_wilderness_west": {
+        "map_sheep_tribe_camp_wilderness": {},
+        "map_world_eastern_lot_wilderness": {}
+    },
+    "map_drill_machine": {
+        "map_drill_machine_1f": {},
+        "map_world_eastern_lot_wilderness": {}
+    },
+    "map_drill_machine_1f": {
+        "map_ancient_hospital_ruins_entrance": {},
+        "map_drill_machine_2f": {},
+        "map_drill_machine_cockpit": {},
+        "map_lago_village": {}
+    },
+    "map_drill_machine_2f": {
+        "map_drill_machine_1f": {},
+        "map_drill_machine_3f": {}
+    },
+    "map_drill_machine_3f": {
+        "map_drill_machine_2f": {},
+        "map_drill_machine_cockpit": {}
+    },
+    "map_drill_machine_cockpit": {
+        "map_drill_machine_cockpit": {},
+        "map_drill_machine_1f": {},
+        "map_drill_machine_3f": {}
+    },
+    "map_ancient_hospital_ruins_1f": {
+        "map_ancient_hospital_ruins_2f": {},
+        "map_ancient_hospital_ruins_entrance": {},
+        "map_ancient_hospital_ruins_3f": {}
+    },
+    "map_ancient_hospital_ruins_2f": {
+        "map_ancient_hospital_ruins_1f": {},
+        "map_head_doctors_room": {},
+        "map_ancient_hospital_ruins_3f": {}
+    },
+    "map_head_doctors_room": {
+        "map_ancient_hospital_ruins_2f": {}
+    },
+    "map_ancient_hospital_ruins_3f": {
+        "map_ancient_hospital_ruins_2f": {},
+        "map_ancient_hospital_ruins_hall": {},
+        "map_ancient_hospital_ruins_1f": {}
+    },
+    "map_ancient_hospital_ruins_hall": {
+        "map_ancient_hospital_ruins_3f": {},
+        "map_ancient_hospital_ruins_urn_room": {}
+    },
+    "map_ancient_hospital_ruins_urn_room": {
+        "map_ancient_hospital_ruins_hall": {},
+        "map_drill_machine_cockpit": {}
+    },
+    "map_ancient_hospital_ruins_entrance": {
+        "map_drill_machine_1f": {},
+        "map_ancient_hospital_ruins_1f": {}
+    },
+    "map_undersea_caverns": {
+        "map_world_wetlands": {},
+        "map_world_island_of_the_dead": {}
+    },
+    "map_forest_of_the_dead": {
+        "map_forest_of_the_dead": {},
+        "map_world_island_of_the_dead": {}
+    },
+    "map_gul_mountains": {
+        "map_world_gul_mountains": {}
+    },
+    "map_mural_valley_west": {
+        "map_world_mural_valley": {},
+        "map_mural_town": {}
+    },
+    "map_mural_valley_east": {
+        "map_road_to_jibral": {},
+        "map_mural_town": {}
+    },
+    "map_road_to_jibral": {
+        "map_world_western_jibral_plains": {},
+        "map_mural_valley_east": {},
+        "map_talta_village_camp": {},
+        "map_world_coastal_road": {},
+        "map_jibral_castle_town_castle_gate": {}
+    },
+    "map_flying_fortress_deck": {
+        "map_flying_fortress_dock": {},
+        "map_flying_fortress_1f": {}
+    },
+    "map_flying_fortress_1f": {
+        "map_flying_fortress_2f": {}
+    },
+    "map_flying_fortress_2f": {
+        "map_flying_fortress_center_shaft": {},
+        "map_flying_fortress_warp_device_hall": {},
+        "map_flying_fortress_1f": {},
+        "map_flying_fortress": {}
+    },
+    "map_flying_fortress_engine_room_5": {
+        "map_flying_fortress_dock": {},
+        "map_flying_fortress_warp_device_hall": {}
+    },
+    "map_flying_fortress_center_shaft": {
+        "map_flying_fortress_2f": {}
+    },
+    "map_flying_fortress_dock": {
+        "map_flying_fortress_dock": {},
+        "map_flying_fortress_engine_room_5": {},
+        "map_jibral_castle_1f_great_hall": {},
+        "map_flying_fortress": {}
+    },
+    "map_flying_fortress_warp_device_hall": {
+        "map_flying_fortress_engine_room_5": {},
+        "map_flying_fortress_2f": {}
+    },
+    "map_laser_field": {
+        "map_baroy_town": {},
+        "map_world_jibral_highlands": {}
+    },
+    "map_underground_river": {
+        "map_ancient_factory": {},
+        "map_baroy_town_gate_room": {}
+    },
+    "map_ancient_factory": {
+        "map_wire_highlands": {},
+        "map_underground_river": {},
+        "map_ancient_factory": {}
+    },
+    "map_wire_highlands": {
+        "map_ancient_prison_moat": {},
+        "map_ancient_factory": {},
+        "map_world_wire_highlands": {},
+        "map_baroy_town_temple": {}
+    },
+    "map_ancient_prison_moat": {
+        "map_world_wire_highlands": {},
+        "map_world_near_ancient_prison": {},
+        "map_giant_snow_fields": {}
+    },
+    "map_pachess_town_underground": {
+        "map_lasercontrol_facility": {},
+        "map_pachess_town_underground": {},
+        "map_world_pachess_plateau": {}
+    },
+    "map_nenes_fortress_pit": {
+        "map_nenes_fortress_1f_hallway": {},
+        "map_world_northern_giant_ice_fields": {}
+    },
+    "map_nenes_fortress_1f_hallway": {
+        "map_nenes_fortress_1f_sand_chamber": {}
+    },
+    "map_nenes_fortress_2f_hallway": {
+        "map_nenes_fortress_2f_storm_chamber": {}
+    },
+    "map_nenes_fortress_3f_hallway": {
+        "map_nenes_fortress_3f_moon_chamber": {}
+    },
+    "map_nenes_fortress_4f_hallway": {
+        "map_nenes_fortress_4f_machine_chamber": {}
+    },
+    "map_nenes_fortress_5f_hallway": {
+        "map_nenes_fortress_5f_servant_chamber": {}
+    },
+    "map_nenes_fortress_1f_sand_chamber": {
+        "map_nenes_fortress_2f_hallway": {},
+        "map_nenes_fortress_1f_hallway": {}
+    },
+    "map_nenes_fortress_2f_storm_chamber": {
+        "map_nenes_fortress_2f_hallway": {},
+        "map_nenes_fortress_3f_hallway": {}
+    },
+    "map_nenes_fortress_3f_moon_chamber": {
+        "map_nenes_fortress_4f_hallway": {},
+        "map_nenes_fortress_3f_hallway": {}
+    },
+    "map_nenes_fortress_4f_machine_chamber": {
+        "map_nenes_fortress_5f_hallway": {},
+        "map_nenes_fortress_4f_hallway": {}
+    },
+    "map_nenes_fortress_5f_servant_chamber": {
+        "map_nenes_fortress_5f_hallway": {},
+        "map_nenes_fortress_top_floor": {}
+    },
+    "map_nenes_fortress_top_floor": {
+        "map_old_ladys_house_2f": {}
+    },
+    "map_devour_forest": {
+        "map_world_devour_forest": {}
+    },
+    "map_ancient_ruins_forest": {
+        "map_world_near_ancient_ruins_forest": {},
+        "map_ancient_ruins_forest": {}
+    },
+    "map_sea_cube_level_1": {
+        "map_sea_cube_level_2": {},
+        "map_world_sea": {}
+    },
+    "map_sea_cube_level_2": {
+        "map_sea_cube_level_1": {},
+        "map_sea_cube_level_3": {}
+    },
+    "map_sea_cube_level_3": {
+        "map_sea_cube_level_2": {},
+        "map_sea_cube_deepest_area": {}
+    },
+    "map_sea_cube_deepest_area": {
+        "map_sea_cube_hall": {},
+        "map_sea_cube_level_3": {}
+    },
+    "map_sea_cube_hall": {
+        "map_sea_cube_deepest_area": {}
+    },
+    "map_mecha_base_1f": {
+        "map_mecha_base_2f": {},
+        "map_world_southern_giant_ice_fields": {}
+    },
+    "map_mecha_base_2f": {
+        "map_mecha_base_1f": {},
+        "map_mecha_base_3f": {}
+    },
+    "map_mecha_base_3f": {
+        "map_mecha_base_2f": {},
+        "map_mecha_base_4f": {}
+    },
+    "map_mecha_base_4f": {
+        "map_mecha_base_top_floor": {},
+        "map_mecha_base_3f": {}
+    },
+    "map_mecha_base_top_floor": {
+        "map_mecha_base_4f": {}
+    },
+    "map_upper_mecha_base_1f": {
+        "map_world_sea": {},
+        "map_upper_mecha_base_2f": {}
+    },
+    "map_upper_mecha_base_2f": {
+        "map_upper_mecha_base_3f": {},
+        "map_upper_mecha_base_1f": {}
+    },
+    "map_upper_mecha_base_3f": {
+        "map_upper_mecha_base_2f": {},
+        "map_upper_mecha_base_4f": {}
+    },
+    "map_upper_mecha_base_4f": {
+        "map_upper_mecha_base_top_floor": {},
+        "map_upper_mecha_base_3f": {}
+    },
+    "map_upper_mecha_base_top_floor": {
+        "map_upper_mecha_base_4f": {}
+    },
+    "map_primitive_cube": {
+        "map_cube_worlds": {},
+        "map_primitive_cube_level_1": {}
+    },
+    "map_primitive_cube_level_1": {
+        "map_primitive_cube_level_2": {},
+        "map_primitive_cube_cauldron_chamber": {},
+        "map_primitive_cube": {}
+    },
+    "map_primitive_cube_level_2": {
+        "map_primitive_cube_sanctuary_chamber": {},
+        "map_primitive_cube_level_1": {}
+    },
+    "map_primitive_cube_cauldron_chamber": {
+        "map_primitive_cube_level_2": {},
+        "map_primitive_cube_sanctuary_chamber": {},
+        "map_primitive_cube_depths": {}
+    },
+    "map_primitive_cube_depths": {
+        "map_primitive_cube_depths": {},
+        "map_primitive_cube_controller_chamber": {}
+    },
+    "map_primitive_cube_controller_chamber": {
+        "map_mountain_cube": {}
+    },
+    "map_primitive_cube_sanctuary_chamber": {
+        "map_primitive_cube_level_2": {},
+        "map_primitive_cube_cauldron_chamber": {}
+    },
+    "map_aurora_ruins": {
+        "map_world_near_aurora_ruins": {}
+    },
+    "map_exile_forest": {
+        "map_world_exile_forest": {},
+        "map_exile_forest_caverns": {}
+    },
+    "map_exile_forest_caverns": {
+        "map_exile_forest_caverns": {},
+        "map_exile_forest": {},
+        "map_alumaru_village": {}
+    },
+    "map_treasure_storehouse_1b": {
+        "map_treasure_storehouse_2b": {},
+        "map_alumaru_village": {},
+        "map_treasure_storehouse": {}
+    },
+    "map_treasure_storehouse_2b": {
+        "map_treasure_storehouse_1b": {}
+    },
+    "map_treasure_storehouse": {
+        "map_jeelalas_manor": {},
+        "map_treasure_storehouse_1b": {}
+    },
+    "map_glass_spires": {
+        "map_world_great_desert": {}
+    },
+    "map_giant_snow_fields": {
+        "map_world_canyon_east": {}
+    },
+    "map_downloadable_content_map": {
+        "map_cube_worlds": {}
+    },
+    "map_village_chiefs_house_1f": {
+        "map_village_chiefs_house_basement": {},
+        "map_lago_village": {}
+    },
+    "map_village_chiefs_house_basement": {
+        "map_village_chiefs_house_1f": {}
+    },
+    "map_old_mans_house": {
+        "map_lago_village": {},
+        "map_noluta_village": {}
+    },
+    "map_young_couples_house": {
+        "map_lago_village": {}
+    },
+    "map_plantlovers_house_1f": {
+        "map_plantlovers_house_basement": {},
+        "map_lago_village": {}
+    },
+    "map_plantlovers_house_basement": {
+        "map_plantlovers_house_1f": {}
+    },
+    "map_item_shop": {
+        "map_lago_village": {},
+        "map_talta_village": {},
+        "map_jibral_castle_town": {},
+        "map_pachess_town": {},
+        "map_accessory_shop": {},
+        "map_noluta_village": {}
+    },
+    "map_accessory_shop": {
+        "map_lago_village": {},
+        "map_pachess_town": {},
+        "map_item_shop": {}
+    },
+    "map_town_hall": {
+        "map_lago_village": {},
+        "map_town_hall": {}
+    },
+    "map_marumaros_house_1f": {
+        "map_lago_village": {},
+        "map_marumaros_house_basement": {}
+    },
+    "map_marumaros_house_basement": {
+        "map_marumaros_house_1f": {}
+    },
+    "map_private_house": {
+        "map_talta_village": {},
+        "map_devour_village": {}
+    },
+    "map_shus_house": {
+        "map_talta_village": {}
+    },
+    "map_fushiras_workshop": {
+        "map_talta_village": {}
+    },
+    "map_jiros_house_1f": {
+        "map_jiros_house_2f": {},
+        "map_talta_village": {}
+    },
+    "map_jiros_house_2f": {
+        "map_jiros_house_1f": {}
+    },
+    "map_klukes_house_1f": {
+        "map_talta_village": {},
+        "map_klukes_house_2f": {}
+    },
+    "map_klukes_house_2f": {
+        "map_klukes_house_1f": {}
+    },
+    "map_tent": {
+        "map_talta_village_camp": {}
+    },
+    "map_item_merchants_tent": {
+        "map_talta_village_camp": {}
+    },
+    "map_jiros_family_tent": {
+        "map_talta_village_camp": {}
+    },
+    "map_shady_room": {
+        "map_jibral_castle_town": {}
+    },
+    "map_house_by_the_fountain": {
+        "map_jibral_castle_town": {}
+    },
+    "map_bodyguards_office": {
+        "map_jibral_castle_town": {}
+    },
+    "map_vase_workshop": {
+        "map_jibral_castle_town": {}
+    },
+    "map_spell_and_accessory_shop": {
+        "map_jibral_castle_town": {},
+        "map_noluta_village": {}
+    },
+    "map_inn_1f": {
+        "map_jibral_castle_town": {},
+        "map_inn_2f": {},
+        "map_alumaru_village": {},
+        "map_baroy_town": {}
+    },
+    "map_inn_2f": {
+        "map_inn_1f": {},
+        "map_jibral_castle_inner_courtyard": {},
+        "map_inn_2f": {},
+        "map_world_northern_jibral_plains": {}
+    },
+    "map_rare_accessory_shop": {
+        "map_jibral_castle_town": {},
+        "map_inn_2f": {}
+    },
+    "map_cafe_jibral": {
+        "map_jibral_castle_town": {}
+    },
+    "map_kitchen": {
+        "map_jibral_castle_1f_great_hall": {}
+    },
+    "map_guest_quarters": {
+        "map_jibral_castle_3f_hallway": {}
+    },
+    "map_blademasters_waiting_quarters": {
+        "map_jibral_castle_2f_hallway": {}
+    },
+    "map_minister_of_states_hall": {
+        "map_jibral_castle_2f_hallway": {}
+    },
+    "map_senior_ministers_hall": {
+        "map_jibral_castle_throne_room": {},
+        "map_jibral_castle_2f_hallway": {}
+    },
+    "map_zolas_quarters": {
+        "map_jibral_castle_2f_hallway": {}
+    },
+    "map_kings_quarters": {
+        "map_jibral_castle_3f_hallway": {}
+    },
+    "map_soldiers_waiting_quarters": {
+        "map_jibral_castle_basement_hallway": {}
+    },
+    "map_mechat_lab": {
+        "map_jibral_castle_basement_hallway": {},
+        "map_eternal_engine_lab": {}
+    },
+    "map_eternal_engine_lab": {
+        "map_mechat_lab": {},
+        "map_zolas_quarters": {}
+    },
+    "map_lounge": {
+        "map_jibral_castle_basement_hallway": {}
+    },
+    "map_surasuras_friends_house": {
+        "map_alumaru_village": {}
+    },
+    "map_scholars_house": {
+        "map_alumaru_village": {}
+    },
+    "map_shop": {
+        "map_alumaru_village": {}
+    },
+    "map_jeelalas_manor": {
+        "map_treasure_storehouse": {},
+        "map_alumaru_village": {}
+    },
+    "map_waiting_room_1f": {
+        "map_baroy_town": {},
+        "map_waiting_room_2f": {}
+    },
+    "map_waiting_room_2f": {
+        "map_waiting_room_1f": {}
+    },
+    "map_house_near_temple": {
+        "map_baroy_town": {}
+    },
+    "map_house_by_general_store": {
+        "map_baroy_town": {}
+    },
+    "map_rebuilding_garage": {
+        "map_baroy_town": {}
+    },
+    "map_general_store_1f": {
+        "map_general_store_2f": {},
+        "map_baroy_town": {}
+    },
+    "map_general_store_2f": {
+        "map_general_store_1f": {}
+    },
+    "map_maintenance_room": {
+        "map_baroy_town_gate_room": {}
+    },
+    "map_control_room": {
+        "map_baroy_town_gate_room": {}
+    },
+    "map_pacifists_house": {
+        "map_pachess_town": {}
+    },
+    "map_mr_bederays_house": {
+        "map_pachess_town": {}
+    },
+    "map_large_familys_house": {
+        "map_pachess_town": {}
+    },
+    "map_farmers_house": {
+        "map_pachess_town": {}
+    },
+    "map_inn": {
+        "map_pachess_town": {},
+        "map_devour_village": {},
+        "map_inn": {},
+        "map_noluta_village": {},
+        "map_kelaso_village_underground": {},
+        "map_talta_village": {}
+    },
+    "map_elders_house": {
+        "map_pachess_town": {}
+    },
+    "map_lasercontrol_facility": {
+        "map_pachess_town": {},
+        "map_pachess_town_underground": {}
+    },
+    "map_old_ladys_house_1f": {
+        "map_old_ladys_house_2f": {},
+        "map_devour_village": {}
+    },
+    "map_old_ladys_house_2f": {
+        "map_old_ladys_house_1f": {}
+    },
+    "map_item_and_accessory_shop": {
+        "map_devour_village": {}
+    },
+    "map_spell_shop": {
+        "map_devour_village": {}
+    },
+    "map_private_house_village_outskirts": {
+        "map_devour_village": {}
+    },
+    "map_frados_house": {
+        "map_noluta_village": {}
+    },
+    "map_feenus_house": {
+        "map_kelaso_village_underground": {}
+    },
+    "map_general_store": {
+        "map_kelaso_village_underground": {}
+    },
+    "map_kelaso_lodge": {
+        "map_kelaso_village": {},
+        "map_kelaso_village_underground": {}
+    },
+    "map_small_house": {
+        "map_village_cube": {}
+    },
+    "map_big_familys_house": {
+        "map_pachess_town": {}
+    },
+    "map_talta_village": {
+        "map_ancient_ruins_caverns": {},
+        "map_shus_house": {},
+        "map_klukes_house_1f": {},
+        "map_private_house": {},
+        "map_world_near_talta_village": {},
+        "map_jiros_house_1f": {},
+        "map_item_shop": {},
+        "map_fushiras_workshop": {},
+        "map_talta_village": {},
+        "map_inn": {}
+    },
+    "map_sheep_tribe_camp_wilderness": {
+        "map_lot_wilderness_west": {},
+        "map_sheep_tribe_camp_forest": {},
+        "map_lot_wilderness_east": {}
+    },
+    "map_lago_village": {
+        "map_marumaros_house_basement": {},
+        "map_town_hall": {},
+        "map_young_couples_house": {},
+        "map_village_chiefs_house_1f": {},
+        "map_plantlovers_house_1f": {},
+        "map_item_shop": {},
+        "map_world_near_lago_village": {},
+        "map_accessory_shop": {},
+        "map_marumaros_house_1f": {},
+        "map_old_mans_house": {},
+        "map_drill_machine_1f": {},
+        "map_undersea_caverns": {}
+    },
+    "map_sheep_tribe_camp_forest": {
+        "map_world_island_of_the_dead": {}
+    },
+    "map_mechat_crash_site": {
+        "map_world_near_mechat_crash_site": {}
+    },
+    "map_mural_town": {
+        "map_mural_valley_east": {},
+        "map_mural_valley_west": {}
+    },
+    "map_talta_village_camp": {
+        "map_tent": {},
+        "map_road_to_jibral": {},
+        "map_item_merchants_tent": {},
+        "map_jiros_family_tent": {}
+    },
+    "map_jibral_castle_town_bell_tower": {
+        "map_jibral_castle_1f_great_hall": {},
+        "map_cafe_jibral": {},
+        "map_jibral_castle_town": {}
+    },
+    "map_jibral_castle_town": {
+        "map_spell_and_accessory_shop": {},
+        "map_cafe_jibral": {},
+        "map_inn_1f": {},
+        "map_item_shop": {},
+        "map_house_by_the_fountain": {},
+        "map_rare_accessory_shop": {},
+        "map_jibral_castle_town_bell_tower": {},
+        "map_jibral_castle_town_castle_gate": {},
+        "map_vase_workshop": {},
+        "map_bodyguards_office": {},
+        "map_shady_room": {}
+    },
+    "map_jibral_castle_town_castle_gate": {
+        "map_world_northern_jibral_plains": {},
+        "map_jibral_castle_town": {}
+    },
+    "map_jibral_castle_1f_great_hall": {
+        "map_jibral_castle_throne_room": {},
+        "map_jibral_castle_town_bell_tower": {},
+        "map_jibral_castle_2f_hallway": {},
+        "map_kitchen": {},
+        "map_jibral_castle_basement_hallway": {}
+    },
+    "map_jibral_castle_2f_hallway": {
+        "map_jibral_castle_1f_great_hall": {},
+        "map_minister_of_states_hall": {},
+        "map_jibral_castle_3f_hallway": {},
+        "map_blademasters_waiting_quarters": {},
+        "map_senior_ministers_hall": {},
+        "map_zolas_quarters": {},
+        "map_jibral_castle_inner_courtyard": {}
+    },
+    "map_jibral_castle_3f_hallway": {
+        "map_jibral_castle_2f_hallway": {},
+        "map_jibral_castle_throne_room": {},
+        "map_jibral_castle_rooftop": {},
+        "map_kings_quarters": {},
+        "map_guest_quarters": {}
+    },
+    "map_jibral_castle_throne_room": {
+        "map_jibral_castle_3f_hallway": {}
+    },
+    "map_jibral_castle_rooftop": {
+        "map_jibral_castle_3f_hallway": {},
+        "map_flying_fortress_deck": {}
+    },
+    "map_jibral_castle_basement_hallway": {
+        "map_mechat_lab": {},
+        "map_jibral_castle_1f_great_hall": {},
+        "map_lounge": {},
+        "map_soldiers_waiting_quarters": {}
+    },
+    "map_jibral_castle_inner_courtyard": {
+        "map_jibral_castle_2f_hallway": {},
+        "map_jibral_castle_town": {}
+    },
+    "map_alumaru_village": {
+        "map_shop": {},
+        "map_scholars_house": {},
+        "map_world_near_alumaru_village": {},
+        "map_jeelalas_manor": {},
+        "map_treasure_storehouse_1b": {},
+        "map_inn_1f": {},
+        "map_surasuras_friends_house": {}
+    },
+    "map_baroy_town": {
+        "map_baroy_town_gate_room": {},
+        "map_house_by_general_store": {},
+        "map_rebuilding_garage": {},
+        "map_inn_1f": {},
+        "map_general_store_1f": {},
+        "map_house_near_temple": {},
+        "map_laser_field": {},
+        "map_waiting_room_1f": {},
+        "map_baroy_town_temple": {}
+    },
+    "map_baroy_town_gate_room": {
+        "map_maintenance_room": {},
+        "map_baroy_town": {},
+        "map_underground_river": {},
+        "map_control_room": {}
+    },
+    "map_baroy_town_temple": {
+        "map_baroy_town": {},
+        "map_wire_highlands": {},
+        "map_baroy_town_temple_basement": {}
+    },
+    "map_baroy_town_temple_basement": {
+        "map_baroy_town_temple": {}
+    },
+    "map_pachess_town": {
+        "map_elders_house": {},
+        "map_pacifists_house": {},
+        "map_lasercontrol_facility": {},
+        "map_pachess_town": {},
+        "map_item_shop": {},
+        "map_accessory_shop": {},
+        "map_world_near_pachess_town": {},
+        "map_farmers_house": {},
+        "map_large_familys_house": {},
+        "map_mr_bederays_house": {},
+        "map_inn": {},
+        "map_big_familys_house": {}
+    },
+    "map_devour_village": {
+        "map_private_house": {},
+        "map_item_and_accessory_shop": {},
+        "map_world_near_devour_village": {},
+        "map_devour_village": {},
+        "map_spell_shop": {},
+        "map_private_house_village_outskirts": {},
+        "map_old_ladys_house_1f": {},
+        "map_old_ladys_house_2f": {},
+        "map_inn": {}
+    },
+    "map_noluta_village": {
+        "map_spell_and_accessory_shop": {},
+        "map_old_mans_house": {},
+        "map_inn": {},
+        "map_world_near_noluta_village": {},
+        "map_item_shop": {},
+        "map_noluta_village": {},
+        "map_frados_house": {}
+    },
+    "map_kelaso_village": {
+        "map_world_near_kelaso_village": {},
+        "map_kelaso_lodge": {}
+    },
+    "map_kelaso_village_underground": {
+        "map_inn": {},
+        "map_kelaso_lodge": {},
+        "map_general_store": {},
+        "map_feenus_house": {}
+    },
+    "map_mechat_dock": {
+        "map_world_mechat_dock": {}
+    },
+    "map_mecha_robo_cube": {
+        "map_world_northern_giant_ice_fields": {},
+        "map_cube_worlds": {}
+    },
+    "map_mountain_cube": {
+        "map_castle_cube": {}
+    },
+    "map_castle_cube": {
+        "map_village_cube": {}
+    },
+    "map_village_cube": {
+        "map_small_house": {}
+    },
+    "map_sheep_tribe_camp_lal_mountains": {
+        "map_world_lal_highlands": {}
+    },
+    "map_world_jibral_mountains": {
+        "map_world_road_to_jibral": {},
+        "map_world_cliff_road": {},
+        "map_world_near_alumaru_village": {},
+        "map_world_exile_forest": {},
+        "map_world_sea": {},
+        "map_world_coastal_road": {},
+        "map_world_eastern_jibral_plains": {},
+        "map_world_near_exile_forest": {},
+        "map_world_southern_jibral_plains": {},
+        "map_world_near_jibral_castle": {},
+        "map_world_western_jibral_plains": {},
+        "map_world_mural_valley": {},
+        "map_world_near_talta_village": {},
+        "map_world_gul_mountains": {}
+    },
+    "map_world_devour_forest": {
+        "map_devour_forest": {},
+        "map_world_sea": {},
+        "map_world_giant_snow_fields": {},
+        "map_world_near_devour_village": {}
+    },
+    "map_world_southern_giant_ice_fields": {
+        "map_world_canyon_west": {},
+        "map_world_northern_giant_ice_fields": {},
+        "map_world_sea": {},
+        "map_world_gul_highlands": {}
+    },
+    "map_world_near_alumaru_village": {
+        "map_alumaru_village": {},
+        "map_world_jibral_mountains": {},
+        "map_world_sea": {},
+        "map_world_near_exile_forest": {}
+    },
+    "map_world_giant_ice_mountains": {
+        "map_world_near_pachess_town": {},
+        "map_world_pachess_plateau": {},
+        "map_world_heavy_snow_mountains": {},
+        "map_world_near_aurora_ruins": {},
+        "map_world_sea": {},
+        "map_world_northern_giant_ice_fields": {},
+        "map_world_canyon_west": {},
+        "map_world_near_kelaso_village": {}
+    },
+    "map_world_near_mechat_crash_site": {
+        "map_world_lago_village_south": {},
+        "map_world_eastern_lot_wilderness": {},
+        "map_world_sea": {},
+        "map_mechat_crash_site": {},
+        "map_lot_wilderness_east": {}
+    },
+    "map_world_western_jibral_plains": {
+        "map_world_road_to_jibral": {},
+        "map_world_northern_jibral_plains": {},
+        "map_road_to_jibral": {},
+        "map_world_jibral_highlands": {},
+        "map_world_jibral_mountains": {},
+        "map_world_near_jibral_castle": {},
+        "map_world_gul_mountains": {}
+    },
+    "map_world_near_aurora_ruins": {
+        "map_aurora_ruins": {},
+        "map_world_giant_ice_mountains": {}
+    },
+    "map_world_gul_mountains": {
+        "map_world_wire_highlands": {},
+        "map_world_jibral_highlands": {},
+        "map_world_near_ancient_prison": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_gul_mountains": {},
+        "map_world_jibral_mountains": {},
+        "map_world_gul_highlands": {},
+        "map_world_near_talta_village": {},
+        "map_world_western_jibral_plains": {}
+    },
+    "map_world_northern_lal_mountains": {
+        "map_world_noluta_village_west": {},
+        "map_world_near_noluta_village": {},
+        "map_world_sea": {},
+        "map_world_southern_lal_mountains": {},
+        "map_world_giant_snow_fields": {},
+        "map_world_mechat_dock": {},
+        "map_world_lal_highlands": {}
+    },
+    "map_world_coastal_road": {
+        "map_world_road_to_jibral": {},
+        "map_world_sea": {},
+        "map_world_jibral_mountains": {},
+        "map_world_near_talta_village": {},
+        "map_road_to_jibral": {},
+        "map_world_talta_mountains": {}
+    },
+    "map_world_near_devour_village": {
+        "map_devour_village": {},
+        "map_world_sea": {},
+        "map_world_devour_forest": {}
+    },
+    "map_world_cliff_road": {
+        "map_world_near_exile_forest": {},
+        "map_world_jibral_mountains": {},
+        "map_world_eastern_jibral_plains": {},
+        "map_world_sea": {}
+    },
+    "map_world_eastern_deserted_island": {
+        "map_world_sea": {}
+    },
+    "map_world_near_exile_forest": {
+        "map_world_cliff_road": {},
+        "map_world_exile_forest": {},
+        "map_world_jibral_mountains": {},
+        "map_world_sea": {},
+        "map_world_near_alumaru_village": {}
+    },
+    "map_world_heavy_snow_mountains": {
+        "map_world_noluta_village_west": {},
+        "map_world_giant_ice_mountains": {},
+        "map_world_near_noluta_village": {},
+        "map_world_sea": {},
+        "map_world_giant_snow_fields": {}
+    },
+    "map_world_near_talta_village": {
+        "map_world_mural_valley": {},
+        "map_talta_village": {},
+        "map_world_gul_mountains": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_world_coastal_road": {},
+        "map_world_jibral_mountains": {},
+        "map_ancient_ruins_caverns": {},
+        "map_world_talta_mountains": {}
+    },
+    "map_world_wire_highlands": {
+        "map_world_pachess_plateau": {},
+        "map_world_jibral_highlands": {},
+        "map_world_near_ancient_prison": {},
+        "map_world_canyon_east": {},
+        "map_wire_highlands": {},
+        "map_ancient_prison_moat": {},
+        "map_world_gul_mountains": {},
+        "map_world_laser_field": {}
+    },
+    "map_world_northern_giant_ice_fields": {
+        "map_cube_worlds": {},
+        "map_world_giant_ice_mountains": {},
+        "map_world_sea": {},
+        "map_world_southern_giant_ice_fields": {},
+        "map_mecha_robo_cube": {},
+        "map_world_canyon_west": {},
+        "map_nenes_fortress_pit": {}
+    },
+    "map_world_lago_village_south": {
+        "map_world_eastern_lot_wilderness": {},
+        "map_world_sea": {},
+        "map_world_western_lot_wilderness": {},
+        "map_world_wetlands": {},
+        "map_world_near_mechat_crash_site": {},
+        "map_world_near_lago_village": {}
+    },
+    "map_world_northern_jibral_plains": {
+        "map_world_jibral_highlands": {},
+        "map_world_sea": {},
+        "map_world_eastern_jibral_plains": {},
+        "map_world_near_jibral_castle": {},
+        "map_jibral_castle_town_castle_gate": {},
+        "map_world_western_jibral_plains": {}
+    },
+    "map_world_near_kelaso_village": {
+        "map_kelaso_village": {},
+        "map_world_noluta_village_west": {},
+        "map_world_sea": {},
+        "map_world_giant_ice_mountains": {}
+    },
+    "map_world_gul_highlands": {
+        "map_world_eastern_lot_wilderness": {},
+        "map_world_sea": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_world_near_ancient_prison": {},
+        "map_world_southern_giant_ice_fields": {},
+        "map_world_canyon_east": {},
+        "map_world_canyon_west": {},
+        "map_world_gul_mountains": {}
+    },
+    "map_world_island_of_the_dead": {
+        "map_forest_of_the_dead": {},
+        "map_world_sea": {},
+        "map_world_wetlands": {},
+        "map_undersea_caverns": {},
+        "map_sheep_tribe_camp_forest": {}
+    },
+    "map_world_mechat_dock": {
+        "map_world_northern_lal_mountains": {},
+        "map_world_lal_highlands": {},
+        "map_mechat_dock": {},
+        "map_world_southern_lal_mountains": {}
+    },
+    "map_world_near_slender_rock": {
+        "map_world_canyon_east": {},
+        "map_world_near_pachess_town": {},
+        "map_world_canyon_west": {}
+    },
+    "map_world_near_lago_village": {
+        "map_world_western_lot_wilderness": {},
+        "map_world_lago_village_south": {},
+        "map_lago_village": {},
+        "map_world_sea": {}
+    },
+    "map_world_eastern_jibral_plains": {
+        "map_world_cliff_road": {},
+        "map_world_northern_jibral_plains": {},
+        "map_world_jibral_mountains": {},
+        "map_world_sea": {},
+        "map_world_southern_jibral_plains": {},
+        "map_world_near_jibral_castle": {}
+    },
+    "map_world_giant_snow_fields": {
+        "map_world_heavy_snow_mountains": {},
+        "map_world_devour_forest": {},
+        "map_world_near_noluta_village": {},
+        "map_world_sea": {},
+        "map_world_northern_lal_mountains": {}
+    },
+    "map_world_exile_forest": {
+        "map_exile_forest": {},
+        "map_world_jibral_mountains": {},
+        "map_world_near_exile_forest": {},
+        "map_world_sea": {},
+        "map_world_exile_forest_north": {}
+    },
+    "map_world_mural_valley": {
+        "map_world_road_to_jibral": {},
+        "map_world_jibral_mountains": {},
+        "map_world_near_talta_village": {},
+        "map_mural_valley_west": {},
+        "map_world_talta_mountains": {}
+    },
+    "map_world_jibral_highlands": {
+        "map_world_northern_jibral_plains": {},
+        "map_laser_field": {},
+        "map_world_wire_highlands": {},
+        "map_world_sea": {},
+        "map_world_western_jibral_plains": {},
+        "map_world_gul_mountains": {},
+        "map_world_laser_field": {}
+    },
+    "map_world_eastern_lot_wilderness": {
+        "map_world_lago_village_south": {},
+        "map_world_sea": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_world_western_lot_wilderness": {},
+        "map_world_gul_highlands": {},
+        "map_lot_wilderness_west": {},
+        "map_world_near_mechat_crash_site": {}
+    },
+    "map_world_talta_mountains": {
+        "map_world_road_to_jibral": {},
+        "map_world_mural_valley": {},
+        "map_world_sea": {},
+        "map_world_coastal_road": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_world_near_talta_village": {}
+    },
+    "map_world_southwestern_deserted_island": {
+        "map_world_sea": {}
+    },
+    "map_world_southern_jibral_plains": {
+        "map_world_eastern_jibral_plains": {},
+        "map_world_jibral_mountains": {},
+        "map_world_near_jibral_castle": {}
+    },
+    "map_world_western_deserted_island": {
+        "map_world_wetlands": {},
+        "map_world_sea": {}
+    },
+    "map_world_canyon_east": {
+        "map_world_near_pachess_town": {},
+        "map_world_pachess_plateau": {},
+        "map_world_wire_highlands": {},
+        "map_world_near_ancient_prison": {},
+        "map_world_near_slender_rock": {},
+        "map_world_gul_highlands": {},
+        "map_world_canyon_west": {}
+    },
+    "map_world_southern_lal_mountains": {
+        "map_world_sea": {},
+        "map_world_northern_lal_mountains": {},
+        "map_world_mechat_dock": {},
+        "map_world_lal_highlands": {},
+        "map_world_great_desert": {}
+    },
+    "map_world_exile_forest_north": {
+        "map_world_sea": {},
+        "map_world_exile_forest": {}
+    },
+    "map_world_near_noluta_village": {
+        "map_noluta_village": {},
+        "map_world_noluta_village_west": {},
+        "map_world_heavy_snow_mountains": {},
+        "map_world_giant_snow_fields": {},
+        "map_world_northern_lal_mountains": {}
+    },
+    "map_world_noluta_village_west": {
+        "map_world_heavy_snow_mountains": {},
+        "map_world_near_noluta_village": {},
+        "map_world_sea": {},
+        "map_world_northern_lal_mountains": {},
+        "map_world_near_kelaso_village": {}
+    },
+    "map_world_pachess_plateau": {
+        "map_world_near_pachess_town": {},
+        "map_world_giant_ice_mountains": {},
+        "map_world_wire_highlands": {},
+        "map_pachess_town_underground": {},
+        "map_world_sea": {},
+        "map_world_canyon_east": {},
+        "map_world_laser_field": {}
+    },
+    "map_world_southern_deserted_island": {
+        "map_world_sea": {}
+    },
+    "map_world_western_lot_wilderness": {
+        "map_world_lago_village_south": {},
+        "map_world_eastern_lot_wilderness": {},
+        "map_drill_machine": {},
+        "map_world_sea": {},
+        "map_world_near_lago_village": {}
+    },
+    "map_world_near_jibral_castle": {
+        "map_world_northern_jibral_plains": {},
+        "map_world_jibral_mountains": {},
+        "map_world_eastern_jibral_plains": {},
+        "map_world_southern_jibral_plains": {},
+        "map_world_western_jibral_plains": {}
+    },
+    "map_world_near_ancient_prison": {
+        "map_world_wire_highlands": {},
+        "map_ancient_prison_moat": {},
+        "map_world_gul_highlands": {},
+        "map_world_canyon_east": {},
+        "map_world_gul_mountains": {}
+    },
+    "map_world_lal_highlands": {
+        "map_world_northern_lal_mountains": {},
+        "map_world_mechat_dock": {},
+        "map_world_southern_lal_mountains": {},
+        "map_sheep_tribe_camp_lal_mountains": {}
+    },
+    "map_world_near_ancient_ruins_forest": {
+        "map_world_eastern_lot_wilderness": {},
+        "map_world_sea": {},
+        "map_ancient_ruins_forest": {},
+        "map_world_gul_highlands": {},
+        "map_world_near_talta_village": {},
+        "map_world_gul_mountains": {},
+        "map_world_talta_mountains": {}
+    },
+    "map_world_canyon_west": {
+        "map_world_near_pachess_town": {},
+        "map_world_giant_ice_mountains": {},
+        "map_world_near_slender_rock": {},
+        "map_world_southern_giant_ice_fields": {},
+        "map_world_northern_giant_ice_fields": {},
+        "map_world_gul_highlands": {},
+        "map_world_canyon_east": {}
+    },
+    "map_world_near_pachess_town": {
+        "map_world_pachess_plateau": {},
+        "map_world_giant_ice_mountains": {},
+        "map_world_near_slender_rock": {},
+        "map_pachess_town": {},
+        "map_world_canyon_east": {},
+        "map_world_canyon_west": {}
+    },
+    "map_world_laser_field": {
+        "map_world_wire_highlands": {},
+        "map_world_jibral_highlands": {},
+        "map_world_sea": {},
+        "map_world_pachess_plateau": {}
+    },
+    "map_world_wetlands": {
+        "map_world_lago_village_south": {},
+        "map_undersea_caverns": {},
+        "map_world_western_deserted_island": {},
+        "map_world_sea": {},
+        "map_world_island_of_the_dead": {}
+    },
+    "map_world_road_to_jibral": {
+        "map_world_mural_valley": {},
+        "map_world_jibral_mountains": {},
+        "map_world_coastal_road": {},
+        "map_world_western_jibral_plains": {},
+        "map_world_talta_mountains": {}
+    },
+    "map_world_great_desert": {
+        "map_glass_spires": {},
+        "map_world_sea": {},
+        "map_world_southern_lal_mountains": {}
+    },
+    "map_world_sea": {
+        "map_world_cliff_road": {},
+        "map_sea_cube_level_1": {},
+        "map_world_heavy_snow_mountains": {},
+        "map_world_exile_forest": {},
+        "map_world_near_ancient_ruins_forest": {},
+        "map_world_coastal_road": {},
+        "map_world_southern_lal_mountains": {},
+        "map_world_wetlands": {},
+        "map_world_near_alumaru_village": {},
+        "map_world_talta_mountains": {},
+        "map_world_giant_ice_mountains": {},
+        "map_mecha_base_1f": {},
+        "map_world_jibral_highlands": {},
+        "map_world_devour_forest": {},
+        "map_world_eastern_lot_wilderness": {},
+        "map_world_jibral_mountains": {},
+        "map_world_eastern_jibral_plains": {},
+        "map_world_giant_snow_fields": {},
+        "map_world_near_exile_forest": {},
+        "map_world_island_of_the_dead": {},
+        "map_world_near_lago_village": {},
+        "map_world_near_kelaso_village": {},
+        "map_world_lago_village_south": {},
+        "map_world_northern_jibral_plains": {},
+        "map_world_pachess_plateau": {},
+        "map_world_northern_giant_ice_fields": {},
+        "map_world_southern_deserted_island": {},
+        "map_world_southwestern_deserted_island": {},
+        "map_world_laser_field": {},
+        "map_world_exile_forest_north": {},
+        "map_world_near_devour_village": {},
+        "map_world_noluta_village_west": {},
+        "map_world_western_deserted_island": {},
+        "map_world_western_lot_wilderness": {},
+        "map_world_northern_lal_mountains": {},
+        "map_world_southern_giant_ice_fields": {},
+        "map_world_gul_highlands": {},
+        "map_world_near_mechat_crash_site": {},
+        "map_upper_mecha_base_1f": {},
+        "map_world_eastern_deserted_island": {},
+        "map_world_great_desert": {}
+    }
+}

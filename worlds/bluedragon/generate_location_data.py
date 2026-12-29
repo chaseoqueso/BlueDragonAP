@@ -162,7 +162,6 @@ def generate_location_data() -> None:
             else:
                 if id in area_names[area_type]:
                     name = area_names[area_type].pop(id)
-                    print(name)
                 else:
                     name = f"{area_type}{id}"
                     print(f"No name for {name}")
@@ -220,7 +219,7 @@ def generate_location_data() -> None:
                                         entry_loc = location_map[loc_id]
                                         for map_change in entry_loc.map_changes:
                                             if map_change.dest_area_type == AreaType.WORLD and map_change.dest_entry_point == entry_point_id:
-                                                print(f'Updated world MapChange {entry_loc.area_type}{entry_loc.id} - "{entry_loc.name}" from {map_change.dest_stage} to map ID {loc.id} - "{loc.name}"')
+                                                # print(f'Updated world MapChange {entry_loc.area_type}{entry_loc.id} - "{entry_loc.name}" from {map_change.dest_stage} to map ID {loc.id} - "{loc.name}"')
                                                 map_change.dest_stage = loc.id
                                                 break
 
@@ -240,11 +239,11 @@ def generate_location_data() -> None:
                                 continue
 
                             loc = location_map[(AreaType.WORLD, get_area_id_for_point(position[0], position[2]))]
-                            print(f'Map Change from {area_type}{loc.id} - "{loc.name}" to {map_change.dest_area_type}{map_change.dest_stage} - "{location_map[(map_change.dest_area_type, map_change.dest_stage)].name}" (entry point {map_change.dest_entry_point})')
+                            # print(f'Map Change from {area_type}{loc.id} - "{loc.name}" to {map_change.dest_area_type}{map_change.dest_stage} - "{location_map[(map_change.dest_area_type, map_change.dest_stage)].name}" (entry point {map_change.dest_entry_point})')
 
                         if map_change.dest_area_type == AreaType.WORLD:
                             # Need to update MapChange for this entry point to use correct map ID on world map
-                            print(f'Map Change from {area_type}{id} - "{loc.name}" to world (entry point {map_change.dest_entry_point})')
+                            # print(f'Map Change from {area_type}{id} - "{loc.name}" to world (entry point {map_change.dest_entry_point})')
                             if map_change.dest_entry_point not in wd_map_changes:
                                 wd_map_changes[map_change.dest_entry_point] = set()
                             wd_map_changes[map_change.dest_entry_point].add((area_type, id))
@@ -338,6 +337,7 @@ def generate_location_data() -> None:
 
                     f.write(f'\n            {{\n')
                     f.write(f'                "id" : {chest.id},\n')
+                    f.write(f'                "type" : {chest.chest_type.value},\n')
                     f.write(f'                "item_id" : {chest.item_id},\n')
                     f.write(f'                "item_qty" : {chest.item_qty}\n')
                     if chest.barrier != BarrierType.NONE:
@@ -420,7 +420,7 @@ def read_area_names():
                 if id and id < 0:
                     if AreaType.WORLD not in area_names:
                         area_names[AreaType.WORLD] = {}
-                    area_names[AreaType.WORLD][abs(id)] = row[name_field]
+                    area_names[AreaType.WORLD][abs(id)] = f'World - {row[name_field]}'
 
             # Cube Worlds
             if re_groups.group(1) == "wc":
@@ -441,7 +441,7 @@ def read_chest_data() -> None:
         item_qty_field = item_reader.fieldnames[3] #type: ignore
         for row in item_reader:
             if row[set_start_field] != "1" and row[chest_id_field] != "":
-                print(row)
+                # print(row)
                 if row[item_id_field] == "1000":
                     chest_type = ChestType.GOLD
                     item_id = 1000
