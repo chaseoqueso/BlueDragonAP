@@ -30,20 +30,25 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         default_item_classifications : dict[str, str] = {}
 
         item_dict = json.load(i_file)
-        entrance_dict: dict[str, dict[str, Any]] = json.load(entrance_json)
         location_dict: dict = json.load(location_data)
+        skill_dict = json.load(skills_json)
+
         if generate_chest_names:
             chest_name_dict: dict[str, dict[str, str]] = {}
         else:
             chest_name_dict: dict[str, dict[str, str]] = json.load(chest_json)
-        skill_dict = json.load(skills_json)
+
+        if generate_entrances_json:
+            entrance_dict: dict[str, dict[str, Any]] = {}
+        else:
+            entrance_dict: dict[str, dict[str, Any]] = json.load(entrance_json)
 
         chest_loc_table : bidict[str, str] = bidict()
         chest_id_table : dict[str, int] = {}
         regions_to_var_names : bidict[str, str] = bidict()
 
         # Chestsanity
-        condition = 'world.options.chestsanity == "true"'
+        condition = 'world.options.chestsanity'
         for map_id, location in location_dict.items():
             # Generate the region name for this treasure
             # ap_region_name = get_ap_region_name(location_dict, t_location_id, t_map_id)
@@ -53,7 +58,6 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
             #     ap_region_name = f'Missing Region {t_location_id} - {t_map_id}'
             #     print(f'Missing: {t_location_id} - {t_map_id}:')
 
-            # Add the region if it didn't exist or increment the number of chests found in that region already
             if SanityType.CHEST not in regions_by_sanity:
                 regions_by_sanity[SanityType.CHEST] = {}
                 regions_by_sanity[SanityType.CHEST][condition] = set()
@@ -187,7 +191,7 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
         item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for i in range(len(warp_points)):
-            location_name = f'Defeat Winking Patroller Boss Reward {i}'
+            location_name = f'Defeat Winking Patroller Boss Reward {i+1}'
             locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
 
         item_name = "Warp Key"
@@ -274,6 +278,22 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
                                 entrance_dict[source_var_name] = {}
                             entrance_dict[source_var_name][dest_var_name] = {}
 
+                for condition, regions in regions_by_sanity[SanityType.WARP].items():
+                    drill_machine_name = regions_to_var_names["Drill Machine - Cockpit"]
+                    if drill_machine_name not in entrance_dict:
+                        entrance_dict[drill_machine_name] = {}
+                    for region in regions:
+                        region_name = regions_to_var_names[region]
+                        entrance_dict[drill_machine_name][region_name] = { "condition" : condition }
+
+                for condition, regions in regions_by_sanity[SanityType.SKILL].items():
+                    lot_wilderness_name = regions_to_var_names["Lot Wilderness - East"]
+                    if lot_wilderness_name not in entrance_dict:
+                        entrance_dict[lot_wilderness_name] = {}
+                    for region in regions:
+                        region_name = regions_to_var_names[region]
+                        entrance_dict[lot_wilderness_name][region_name] = { "condition" : condition }
+
                 json.dump(entrance_dict, entrances_json, indent=4)
 
                 # entrance_map_ap_regions_only: dict[str, set[str]] = {}
@@ -347,32 +367,73 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
             if "# Generated Regions" in line:
                 for sanity_type, sanity_name in sanity_names.items():
                     for option_condition, regions_for_option in regions_by_sanity[sanity_type].items():
-                        regions_py.write(f'    if {option_condition}:\n')
+                        # chestsanity regions are always required
+                        if sanity_type != SanityType.CHEST:
+                            indentation = 8
+                            regions_py.write(f'    if {option_condition}:\n')
+                        else:
+                            indentation = 4
+
                         for region_name in regions_for_option:
-                            regions_py.write(f'        regions.add(Region("{region_name}", world.player, world.multiworld))\n')
+                            regions_py.write(f'{" "*indentation}regions.add(Region("{region_name}", world.player, world.multiworld))\n')
 
             if "def connect_regions" in line:
                 for sanity_type, sanity_name in sanity_names.items():
                     for option_condition, regions_for_option in regions_by_sanity[sanity_type].items():
-                        regions_py.write(f'    if {option_condition}:\n')
+                        # chestsanity regions are always required
+                        if sanity_type != SanityType.CHEST:
+                            indentation = 8
+                            regions_py.write(f'    if {option_condition}:\n')
+                        else:
+                            indentation = 4
+
                         for region_name in regions:
                             if region_name in regions_for_option:
-                                regions_py.write(f'        {regions_to_var_names[region_name]} = world.get_region("{region_name}")\n')
+                                regions_py.write(f'{" "*indentation}{regions_to_var_names[region_name]} = world.get_region("{region_name}")\n')
                         regions_py.write("\n")
                         # for region_abbr, entrance_list in entrance_dict.items():
+                conditional_connections: dict[frozenset[str], set[tuple[str, str]]] = {}
+                for sanity_type, sanity_name in sanity_names.items():
+                    for option_condition, regions_for_option in regions_by_sanity[sanity_type].items():
                         for region_name in regions_for_option:
-                            region_abbr = regions_to_var_names[region_name] 
+                            region_var = regions_to_var_names[region_name] 
 
-                            regions_py.write(f'        # {region_name}\n')
-                            if region_abbr not in entrance_dict:
+                            # regions_py.write(f'{" "*indentation}# {region_name}\n')
+                            if region_var not in entrance_dict:
                                 continue
 
-                            for dest_abbr, rules in entrance_dict[region_abbr].items():
-                                dest_name = regions_to_var_names.inv[dest_abbr] 
+                            for dest_var, rules in entrance_dict[region_var].items():
+                                dest_name = regions_to_var_names.inv[dest_var] 
 
-                                regions_py.write(f'        {region_abbr}.connect({dest_abbr}, "{region_name} to {dest_name}")\n')
+                                if "condition" in rules:
+                                    dest_condition = rules["condition"]
+                                else:
+                                    dest_condition = None
+
+                                if sanity_type != SanityType.CHEST and option_condition:
+                                    if dest_condition:
+                                        key = frozenset([option_condition, dest_condition])
+                                    else:
+                                        key = frozenset([option_condition])
+                                elif dest_condition:
+                                    key = frozenset([dest_condition])
+                                else:
+                                    regions_py.write(f'    {region_var}.connect({dest_var}, "{region_name} to {dest_name}")\n')
+                                    continue
+
+                                if key not in conditional_connections:
+                                    conditional_connections[key] = set()
+                                conditional_connections[key].add((region_name, dest_name))
+
                             regions_py.write("\n")
-                
+
+                for conditions, connections in conditional_connections.items():
+                    condition = " and ".join(conditions)
+                    regions_py.write(f'\n    if {condition}:\n')
+                    for connection in connections:
+                        source_var = regions_to_var_names[connection[0]]
+                        dest_var = regions_to_var_names[connection[1]]
+                        regions_py.write(f'        {source_var}.connect({dest_var}, "{connection[0]} to {connection[1]}")\n')
 
         # generate locations.py
         for line in locations_templ:

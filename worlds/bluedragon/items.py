@@ -1839,7 +1839,7 @@ def create_all_items(world: BlueDragonWorld) -> None:
 
     # Generated Items
 
-    if world.options.chestsanity == "true":
+    if world.options.chestsanity:
         itempool.append(world.create_item("Stone Necklace"))
         itempool.append(world.create_item("Stone Necklace"))
         itempool.append(world.create_item("Stone Necklace"))

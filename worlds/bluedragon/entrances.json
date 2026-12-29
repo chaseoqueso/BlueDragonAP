@@ -15,7 +15,169 @@
     },
     "map_lot_wilderness_east": {
         "map_world_near_mechat_crash_site": {},
-        "map_sheep_tribe_camp_wilderness": {}
+        "map_sheep_tribe_camp_wilderness": {},
+        "class_white_magic": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_sword_master": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_support_magic": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_guardian": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_barrier_magic": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_monk": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_black_magic": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_assassin": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_generalist": {
+            "condition": "world.options.skillsanity == \"requires_rank_global\""
+        },
+        "class_sword_master_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_support_magic_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_support_magic_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_generalist_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_white_magic_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_black_magic_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_guardian_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_barrier_magic_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_sword_master_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_monk_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_support_magic_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_monk_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_monk_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_white_magic_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_black_magic_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_generalist_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_sword_master_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_generalist_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_assassin_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_barrier_magic_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_white_magic_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_support_magic_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_monk_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_assassin_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_support_magic_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_generalist_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_white_magic_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_black_magic_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_black_magic_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_white_magic_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_generalist_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_black_magic_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_sword_master_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_assassin_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_barrier_magic_shu": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_barrier_magic_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_monk_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_guardian_jiro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_guardian_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_assassin_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_guardian_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_barrier_magic_marumaro": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_assassin_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_guardian_kluke": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        },
+        "class_sword_master_zola": {
+            "condition": "world.options.skillsanity == \"requires_rank_per_character\""
+        }
     },
     "map_lot_wilderness_west": {
         "map_sheep_tribe_camp_wilderness": {},
@@ -42,7 +204,10 @@
     "map_drill_machine_cockpit": {
         "map_drill_machine_cockpit": {},
         "map_drill_machine_1f": {},
-        "map_drill_machine_3f": {}
+        "map_drill_machine_3f": {},
+        "warps": {
+            "condition": "world.options.warpsanity == \"warp_points_and_keys\""
+        }
     },
     "map_ancient_hospital_ruins_1f": {
         "map_ancient_hospital_ruins_2f": {},

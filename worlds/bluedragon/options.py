@@ -53,7 +53,7 @@ class Shopsanity(OptionSet):
     - **Toripo:** Randomizes the items available in Toripo's medal shop. Items in this shop will not be able to be purchased repeatedly.
     """
 
-    display_name = "Warpsanity"
+    display_name = "Shopsanity"
     valid_keys = [
         "Items",
         "Spells",

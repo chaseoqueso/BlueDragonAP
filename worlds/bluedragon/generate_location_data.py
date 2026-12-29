@@ -11,13 +11,6 @@ from math import floor
 
 WORLD_SIZE: tuple[int, int] = (12000, 12000)
 
-area_world: BMP
-area_world_bytes: bytes
-world_connections: dict[int, list[int]] = {}
-area_names: dict[AreaType, dict[int, str]] = {}
-location_map: dict[tuple[AreaType, int], Location] = {}
-chest_lookup: dict[int, tuple[ChestType, int, int]] = {}
-
 class IntStrEnum(Enum):
     _string_: str
     def __new__(cls, ivalue: int, svalue: str):
@@ -114,6 +107,13 @@ class Location:
         self.map_changes = set()
         self.entry_points = {}
         self.chests = []
+
+area_world: BMP
+area_world_bytes: bytes
+world_connections: dict[int, list[int]] = {}
+area_names: dict[AreaType, dict[int, str]] = {}
+location_map: dict[tuple[AreaType, int], Location] = {}
+chest_lookup: dict[int, tuple[ChestType, int, int]] = {}
 
 def get_area_id_for_point(world_x: float, world_z: float) -> int:
     if len(area_names) == 0:
