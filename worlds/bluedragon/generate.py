@@ -27,7 +27,7 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         item_set : set[str] = set()
         item_quantities_by_sanity : dict[SanityType, dict[str, dict[str, int]]] = {}            # { SanityType: { option_condition: { item_name : quantity }}}
 
-        default_item_classifications : dict[str, str] = {}
+        default_item_classifications : dict[str, str] = { "Nothing" : "ItemClassification.filler"}
 
         item_dict = json.load(i_file)
         location_dict: dict = json.load(location_data)
@@ -49,48 +49,43 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
 
         # Chestsanity
         condition = 'world.options.chestsanity'
+        regions_by_sanity[SanityType.CHEST] = {}
+        regions_by_sanity[SanityType.CHEST][condition] = set()
+
+        previous_location_count = 0
+        previous_item_count = 0
         for map_id, location in location_dict.items():
-            # Generate the region name for this treasure
-            # ap_region_name = get_ap_region_name(location_dict, t_location_id, t_map_id)
             ap_region_name = location["name"]
 
-            # if ap_region_name == None:
-            #     ap_region_name = f'Missing Region {t_location_id} - {t_map_id}'
-            #     print(f'Missing: {t_location_id} - {t_map_id}:')
-
-            if SanityType.CHEST not in regions_by_sanity:
-                regions_by_sanity[SanityType.CHEST] = {}
-                regions_by_sanity[SanityType.CHEST][condition] = set()
-
-            if ap_region_name not in regions_by_sanity[SanityType.CHEST]:
+            # Some locations have multiple maps, so duplicates may exist
+            if ap_region_name in region_set:
+                print(f'Found duplicate region "{ap_region_name}"')
+            else:
                 region_set.add(ap_region_name)
                 regions_by_sanity[SanityType.CHEST][condition].add(ap_region_name)
-                # regions_with_chest_count[ap_region_name] = 1
                 regions_to_var_names[ap_region_name] = create_var_name(ap_region_name, "map")
 
             if "chests" in location:
                 for chest in location["chests"]:
-                    # Generate the item name for this treasure
                     chest_type = ChestType(int(chest["type"]))
                     if chest_type == ChestType.MEDALS:
-                        t_item_name = "Medals"
+                        item_name = "Medals"
                         # if we want medals to be a single AP item with a randomized amount when received
                         # t_qty = 1
                     elif chest_type == ChestType.GOLD:
-                        t_item_name = "Gold"
+                        item_name = "Gold"
                     else:
-                        t_item_id = chest["item_id"]
-                        t_item = item_dict["rows"][str(t_item_id)]
-                        t_item_name = t_item["name"]
+                        item_id = chest["item_id"]
+                        item = item_dict["rows"][str(item_id)]
+                        item_name = item["name"]
 
-                    ap_item_name = f'{t_item_name}{f' x {chest["item_qty"]}' if chest["item_qty"]>1 else ''}'
+                    ap_item_name = f'{item_name}{f' x {chest["item_qty"]}' if chest["item_qty"]>1 else ''}'
 
                     # Generate the correct location name
                     chest_id = chest["id"]
                     if int(location["area_type"]) == AreaType.WORLD.value:
-                        base_location_str = "World Map"
+                        base_location_str = f'World Map - {ap_region_name}'
                     else:
-                        # chest_id = regions_with_chest_count[ap_region_name]
                         base_location_str = f'{ap_region_name}'
 
                     if generate_chest_names or not(ap_region_name in chest_name_dict and str(chest_id) in chest_name_dict[ap_region_name]):
@@ -100,11 +95,14 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
                     
                     chest_name = chest_name_dict[ap_region_name][str(chest_id)]
 
-                    location_name = f'{base_location_str} {chest_name}'
+                    ap_location_name = f'{base_location_str} {chest_name}'
 
-                    # Add the location to the region dict
-                    if location_name not in location_set:
-                        location_set.add(location_name)
+                    # Because duplicate maps for the same region exist, chests may be duplicated, in which case 
+                    # both the location and item should only be added if this location (chest) hasn't been added yet
+                    if ap_location_name in location_set:
+                        print(f'Ignoring duplicate location "{ap_location_name}" containing item "{ap_item_name}"')
+                    else:
+                        location_set.add(ap_location_name)
                         
                         if SanityType.CHEST not in locations_by_region_and_sanity:
                             locations_by_region_and_sanity[SanityType.CHEST] = {}
@@ -113,21 +111,37 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
                         if ap_region_name not in locations_by_region_and_sanity[SanityType.CHEST][condition]:
                             locations_by_region_and_sanity[SanityType.CHEST][condition][ap_region_name] = set()
 
-                        locations_by_region_and_sanity[SanityType.CHEST][condition][ap_region_name].add(location_name)
-                        chest_loc_table[f'{AreaType(int(location["area_type"]))}{location["id"]}_{chest_id}'] = location_name
+                        locations_by_region_and_sanity[SanityType.CHEST][condition][ap_region_name].add(ap_location_name)
+                        chest_loc_table[f'{AreaType(int(location["area_type"]))}{location["id"]}_{chest_id}'] = ap_location_name
 
-                    # Add the item to the id dict if not present, or increment the number of copies of the item
-                    if SanityType.CHEST not in item_quantities_by_sanity:
-                        item_quantities_by_sanity[SanityType.CHEST] = {}
-                        item_quantities_by_sanity[SanityType.CHEST][condition] = {}
+                        # Add the item to the id dict if not present, or increment the number of copies of the item
+                        if SanityType.CHEST not in item_quantities_by_sanity:
+                            item_quantities_by_sanity[SanityType.CHEST] = {}
+                            item_quantities_by_sanity[SanityType.CHEST][condition] = {}
 
-                    if ap_item_name in item_set:
-                        item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] += 1
-                    else:
-                        item_set.add(ap_item_name)
-                        item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] = 1
-                        default_item_classifications[ap_item_name] = "ItemClassification.useful"
+                        if ap_item_name in item_set:
+                            item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] += 1
+                        else:
+                            item_set.add(ap_item_name)
+                            item_quantities_by_sanity[SanityType.CHEST][condition][ap_item_name] = 1
+                            default_item_classifications[ap_item_name] = "ItemClassification.useful"
 
+                location_count = 0
+                for region, locations in locations_by_region_and_sanity[SanityType.CHEST][condition].items():
+                    location_count += len(locations)
+
+                item_count = 0
+                for item_name, qty in item_quantities_by_sanity[SanityType.CHEST][condition].items():
+                    item_count += qty
+
+                print(f'{ap_region_name} added {location_count - previous_location_count} locations and {item_count - previous_item_count} items')
+                if location_count - previous_location_count != item_count - previous_item_count:
+                    print("LOCATION/ITEM MISMATCH")
+
+                previous_location_count = location_count
+                previous_item_count = item_count
+            
+        print(f'Found a total of {previous_location_count} chest locations and {previous_item_count} chest items')
 
         if generate_chest_names:
             with open("generated/chest_names.json", "w+") as chest_json:
@@ -176,8 +190,8 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
         item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for warp_point in warp_points:
-            location_name = f'Activate Warp Device - {warp_point}'
-            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
+            ap_location_name = f'Activate Warp Device - {warp_point}'
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(ap_location_name)
 
             item_name = f'Warp Point Unlock - {warp_point}'
             item_set.add(item_name)
@@ -191,8 +205,8 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
         item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for i in range(len(warp_points)):
-            location_name = f'Defeat Winking Patroller Boss Reward {i+1}'
-            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
+            ap_location_name = f'Defeat Winking Patroller Boss Reward {i+1}'
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(ap_location_name)
 
         item_name = "Warp Key"
         item_set.add(item_name)
@@ -206,8 +220,8 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
         locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"] = set()
         item_quantities_by_sanity[SanityType.WARP][condition] = {}
         for warp_point in warp_points:
-            location_name = f'Activate Warp Device - {warp_point}'
-            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(location_name)
+            ap_location_name = f'Activate Warp Device - {warp_point}'
+            locations_by_region_and_sanity[SanityType.WARP][condition]["Warp Points"].add(ap_location_name)
 
         item_name = "Warp Key"
         item_set.add(item_name)
@@ -441,7 +455,7 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
                 locations_py.write(line)
 
             if "LOCATION_NAME_TO_ID = {" in line:
-                id = 0
+                id = 1
                 visited = set()
                 for sanity_type, sanity_name in sanity_names.items():
                     sanity_header = f'# {sanity_name} #'
@@ -487,8 +501,9 @@ def generate_files(generate_entrances_json = False, generate_chest_names = False
                 items_py.write(line)
 
             if "ITEM_NAME_TO_ID = {" in line:
-                id = 0
+                id = 1
                 items = sorted(item_set)
+                items.insert(0, "Nothing")  # Nothings are filler
                 for item in items:
                     items_py.write(f'    "{item}" : {id},\n')
                     id += 1
